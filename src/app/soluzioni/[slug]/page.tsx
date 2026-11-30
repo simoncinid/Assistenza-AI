@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: { absolute: page.title },
     description: page.metaDescription,
     alternates: { canonical: page.url },
-    robots: { index: true, follow: true },
+    robots: { index: !page.retired, follow: true },
     openGraph: {
       type: "website",
       locale: "it_IT",

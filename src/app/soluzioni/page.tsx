@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { LeadBand } from "@/components/LeadBand";
-import { LONG_TAIL_PAGES, pathOf } from "@/lib/longTail";
+import { LIVE_LONG_TAIL_PAGES, pathOf } from "@/lib/longTail";
 import { getBreadcrumbJsonLd, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ export default function SoluzioniHubPage() {
             Una pagina per ogni problema concreto: chiamate perse, richieste fuori orario, WhatsApp da gestire.
           </p>
           <nav aria-label="Elenco soluzioni" className="mt-8 divide-y divide-line rounded-lg border border-line bg-raised">
-            {LONG_TAIL_PAGES.map((p) => (
+            {LIVE_LONG_TAIL_PAGES.map((p) => (
               <Link key={p.url} href={pathOf(p)} className="flex min-h-14 items-center justify-between gap-3 px-4 py-4 hover:bg-surface sm:px-6">
                 <span>
                   <span className="block font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">{p.eyebrow}</span>

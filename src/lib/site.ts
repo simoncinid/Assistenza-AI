@@ -777,5 +777,4 @@ export const LINK_LABELS: Record<string, string> = {
   "/contatti": "Richiedi una demo gratuita",
   "/guide/centralino-ai-idraulici-artigiani": "Centralino AI per idraulici e artigiani",
   "/soluzioni": "Tutte le soluzioni",
-  "/soluzioni/centralino-virtuale-idraulico": "Centralino virtuale per idraulici",
 };

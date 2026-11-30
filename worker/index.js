@@ -212,6 +212,13 @@ export default {
       return Response.redirect(`https://www.assistenza-ai.it${url.pathname}${url.search}`, 301);
     }
 
+    // Pagine ritirate -> 301
+    const RETIRED = { "/soluzioni/centralino-virtuale-idraulico": "/settori/idraulici" };
+    const cleanPath = url.pathname.replace(/\.html$/, "").replace(/\/+$/, "");
+    if (RETIRED[cleanPath]) {
+      return Response.redirect(`https://www.assistenza-ai.it${RETIRED[cleanPath]}`, 301);
+    }
+
     // Lead API
     if (url.pathname === "/api/leads") {
       if (request.method === "POST") {

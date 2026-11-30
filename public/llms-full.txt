@@ -28,7 +28,6 @@ Area servita: Italia (lingua italiana).
 - `/settori/pmi`: automazione processi d'ufficio ripetitivi (preventivi, documenti, email, CRM).
 
 ## Pagine Dedicate
-- Centralino virtuale per idraulici (https://www.assistenza-ai.it/soluzioni/centralino-virtuale-idraulico): risposta 24/7 sul numero esistente tramite deviazione di chiamata (nessun cambio numero), riconoscimento urgenze idrauliche (perdite attive, allagamenti, caldaie in blocco) marcate URGENTE con scheda WhatsApp (nome, indirizzo, problema, richiamo), preventivi con raccolta misure e foto, risposte su tariffe di uscita e zone servite. Attivazione in 5–7 giorni lavorativi con prova sul numero prima del go-live.
 
 ## Guide Pilar Pubblicate
 1. `/guide/centralino-ai-idraulici-artigiani` — Costi reali (fai-da-te vs SaaS vs chiavi in mano 90–250 €/mese), funzionamento `*61*`, AI Act Art. 50 e calcolo convenienza.

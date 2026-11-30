@@ -8,6 +8,8 @@ export type LeadNeed = (typeof LEAD_NEEDS)[number];
 export type TagTone = "urgente" | "appuntamento" | "neutro";
 
 export interface LongTailPage {
+  /** Pagina ritirata: resta nel build ma il Worker la redirige (301) e non compare in hub, link o sitemap. */
+  retired?: boolean;
   /** URL assoluto canonico, es. https://www.assistenza-ai.it/centralino-virtuale-idraulico */
   url: string;
   keyword: string;
@@ -64,6 +66,7 @@ export const STANDARD_PROOF: LongTailPage["proof"] = [
 
 export const LONG_TAIL_PAGES: LongTailPage[] = [
   {
+    retired: true,
     url: "https://www.assistenza-ai.it/soluzioni/centralino-virtuale-idraulico",
     keyword: "centralino virtuale idraulico",
     intent: "commerciale",
@@ -184,6 +187,8 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
   },
 ];
 
+export const LIVE_LONG_TAIL_PAGES = LONG_TAIL_PAGES.filter((p) => !p.retired);
+
 export const ORIGIN = "https://www.assistenza-ai.it";
 
 /** URL assoluto del sito → path interno ("/settori/idraulici"). */
@@ -254,7 +259,7 @@ export function getLongTailBySlug(slug: string): LongTailPage | undefined {
 }
 
 export function getLongTailLinkedFrom(path: string): LongTailPage[] {
-  return LONG_TAIL_PAGES.filter((p) => p.linkedFrom.some((u) => toPath(u) === path));
+  return LIVE_LONG_TAIL_PAGES.filter((p) => p.linkedFrom.some((u) => toPath(u) === path));
 }
 
 export function roiMonthly({ lostPerWeek, ticket }: LongTailPage["roiExample"]) {
