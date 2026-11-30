@@ -4,26 +4,9 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { LeadBand } from "@/components/LeadBand";
 import { getArticleJsonLd, getGuideBySlug, GUIDES } from "@/lib/guides";
-import { getBreadcrumbJsonLd, getFaqJsonLd } from "@/lib/site";
+import { getBreadcrumbJsonLd, getFaqJsonLd, LINK_LABELS } from "@/lib/site";
+import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 
-const LINK_LABELS: Record<string, string> = {
-  "/servizi/centralino-ai": "Centralino AI 24/7",
-  "/servizi/automazione-whatsapp-ai": "Automazione WhatsApp AI",
-  "/servizi/sviluppo-ai-pmi": "Sviluppo AI su misura per PMI",
-  "/servizi/assistenza-manutenzione-ai": "Assistenza e Manutenzione AI",
-  "/settori/idraulici": "Centralino AI per Idraulici",
-  "/settori/elettricisti": "Centralino AI per Elettricisti",
-  "/settori/officine": "Centralino AI per Autofficine",
-  "/settori/caldaie-climatizzazione": "Centralino AI Caldaie e Clima",
-  "/settori/studi-medici-dentistici": "Segreteria AI Studi Medici e Dentistici",
-  "/settori/studi-professionali": "Segreteria AI Studi Professionali",
-  "/settori/imprese-edili-ristrutturazioni": "Centralino AI Imprese Edili",
-  "/settori/pmi": "Automazione AI per PMI Italiane",
-  "/#simulatore": "Simulatore Centralino AI dal vivo",
-  "/#calcolatore-roi": "Calcolatore chiamate perse (ROI)",
-  "/faq": "Domande frequenti (20 FAQ)",
-  "/contatti": "Richiedi una demo gratuita",
-};
 
 function renderInlineLinks(text: string) {
   const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
@@ -242,6 +225,8 @@ export default async function GuideDetailPage({
                 ))}
               </div>
             </section>
+
+            <RelatedLongTail path={`/guide/${guide.slug}`} className="mt-6" />
 
             {/* Altre guide */}
             <section className="mt-10">

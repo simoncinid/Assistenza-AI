@@ -10,6 +10,9 @@ interface LeadBandProps {
   heading?: string;
   headingAccent?: string;
   lede?: string;
+  /** "flush": banda a tutta larghezza fusa col footer (landing long-tail) */
+  layout?: "card" | "flush";
+  tracking?: Record<string, string>;
 }
 
 export function LeadBand({
@@ -20,11 +23,27 @@ export function LeadBand({
   eyebrow = "Demo gratuita · 15 minuti",
   heading = "Parliamo del tuo caso,",
   headingAccent = "senza impegno.",
+  layout = "card",
+  tracking,
   lede = "Vediamo insieme quante chiamate o richieste perdi oggi, simuliamo l’assistente AI sul tuo settore e ti diciamo con onestà se si ripaga dal primo mese.",
 }: LeadBandProps) {
+  const flush = layout === "flush";
   return (
-    <section className="mt-16 mb-16 rounded-2xl bg-dark px-5 py-10 text-[#F7F6F3] sm:mb-24 sm:px-8 sm:py-12 lg:px-10 lg:py-14">
-      <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
+    <section
+      data-s="leadband"
+      className={
+        flush
+          ? "bg-dark py-14 text-[#F7F6F3] sm:py-24"
+          : "mt-16 mb-16 rounded-2xl bg-dark px-5 py-10 text-[#F7F6F3] sm:mb-24 sm:px-8 sm:py-12 lg:px-10 lg:py-14"
+      }
+    >
+      <div
+        className={
+          flush
+            ? "mx-auto grid max-w-[72rem] grid-cols-1 gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:items-start lg:gap-10"
+            : "grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start"
+        }
+      >
         <div className="min-w-0 lg:col-span-5">
           <p className="font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-[#E09B72]">
             {eyebrow}
@@ -37,7 +56,7 @@ export function LeadBand({
             {lede}
           </p>
 
-          <ul className="mt-6 space-y-3 border-t border-white/10 pt-6 text-[14px] text-[#E6E3DD]">
+          <ul className={`mt-6 space-y-3 ${flush ? "hidden sm:block" : ""}`.trim() + "  border-t border-white/10 pt-6 text-[14px] text-[#E6E3DD]"}>
             <li className="flex items-start gap-2.5">
               <span className="font-mono text-[#E09B72]">01</span>
               <span>Risposta entro 1 giorno lavorativo da un tecnico italiano</span>
@@ -52,7 +71,7 @@ export function LeadBand({
             </li>
           </ul>
 
-          <p className="mt-6 text-[13px] text-[#9E9B94]">
+          <p className={`mt-6 text-[13px] text-[#9E9B94] ${flush ? "hidden sm:block" : ""}`}>
             Preferisci scrivere via email?{" "}
             <a
               href={`mailto:${INFO_EMAIL}`}
@@ -69,6 +88,7 @@ export function LeadBand({
             defaultNeed={defaultNeed}
             title={title}
             subtitle={subtitle}
+            tracking={tracking}
           />
         </div>
       </div>

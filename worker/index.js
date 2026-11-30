@@ -2,14 +2,22 @@ const ALLOWED_SECTORS = new Set([
   "Idraulico",
   "Elettricista",
   "Officina",
-  "Caldaie e Climatizzazione",
+  "Gommista / Carrozzeria",
+  "Caldaie / Climatizzazione",
   "Studio Medico / Dentistico",
-  "Impresa Edile / Ristrutturazioni",
+  "Impresa Edile",
   "Studio Professionale",
+  "Veterinario",
   "PMI",
   "Artigiano",
   "Altro",
 ]);
+
+// valori vecchi del form → opzioni attuali del DB Notion
+const LEGACY_SECTORS = {
+  "Caldaie e Climatizzazione": "Caldaie / Climatizzazione",
+  "Impresa Edile / Ristrutturazioni": "Impresa Edile",
+};
 
 const ALLOWED_NEEDS = new Set([
   "Centralino AI",
@@ -75,7 +83,8 @@ async function handleLeadPost(request, env) {
   const name = String(body.name || "").trim();
   const email = String(body.email || "").trim();
   const phone = String(body.phone || "").trim();
-  const sector = ALLOWED_SECTORS.has(body.sector) ? body.sector : "Altro";
+  const rawSector = LEGACY_SECTORS[body.sector] || body.sector;
+  const sector = ALLOWED_SECTORS.has(rawSector) ? rawSector : "Altro";
   const need = ALLOWED_NEEDS.has(body.need) ? body.need : "Altro";
   const message = String(body.message || "").trim();
   const gdprConsent = Boolean(body.gdprConsent);
@@ -93,7 +102,7 @@ async function handleLeadPost(request, env) {
     );
   }
 
-  const pageUrl = String(body.page_url || body.source_url || "").trim();
+  const pageUrl = String(body.page_url || body.source_url || request.headers.get("referer") || "").trim().slice(0, 1900);
   const utmSource = String(body.utm_source || "").trim();
   const utmMedium = String(body.utm_medium || "").trim();
   const utmCampaign = String(body.utm_campaign || "").trim();

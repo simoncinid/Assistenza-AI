@@ -5,6 +5,7 @@ import { CallSimulator } from "@/components/CallSimulator";
 import { RoiCalculator } from "@/components/RoiCalculator";
 import { LeadBand } from "@/components/LeadBand";
 import { JsonLd } from "@/components/JsonLd";
+import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 import { getServiceJsonLd, VERTICALS } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -117,6 +118,8 @@ export default function CentralinoAiPage() {
             ))}
           </div>
         </div>
+
+        <RelatedLongTail path="/servizi/centralino-ai" className="mt-10" />
 
         <LeadBand defaultNeed="Centralino AI" />
       </div>

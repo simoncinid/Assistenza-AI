@@ -5,6 +5,7 @@ import { CallSimulator } from "@/components/CallSimulator";
 import { SectorWhatsAppCard } from "@/components/HeroVisuals";
 import { LeadForm } from "@/components/LeadForm";
 import { JsonLd } from "@/components/JsonLd";
+import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 import { getBreadcrumbJsonLd, getFaqJsonLd, getServiceJsonLd, getVerticalBySlug, VERTICALS } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -132,6 +133,8 @@ export default async function VerticalPage({
             ))}
           </ul>
         </section>
+
+        <RelatedLongTail path={`/settori/${vertical.slug}`} className="mt-6" />
 
         {/* FAQ + Form (G-08: blocco chiusura nella colonna FAQ + form sticky) */}
         <div id="richiedi-demo" className="mt-14 grid scroll-mt-24 grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start">

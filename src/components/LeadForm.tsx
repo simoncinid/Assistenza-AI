@@ -2,34 +2,22 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import { getAttributionFields, trackEvent } from "@/lib/analytics";
-import { QUOTES_EMAIL } from "@/lib/site";
+import { LEAD_NEEDS, LEAD_SECTORS, QUOTES_EMAIL } from "@/lib/site";
 
-const SECTORS = [
-  "Idraulico",
-  "Elettricista",
-  "Officina",
-  "Caldaie e Climatizzazione",
-  "Studio Medico / Dentistico",
-  "Impresa Edile / Ristrutturazioni",
-  "Studio Professionale",
-  "PMI",
-  "Artigiano",
-  "Altro",
-] as const;
-
-const NEEDS = [
-  "Centralino AI",
-  "WhatsApp AI",
-  "Automazione PMI",
-  "Assistenza AI",
-  "Altro",
-] as const;
+const SECTORS = LEAD_SECTORS;
+const NEEDS = LEAD_NEEDS;
 
 interface LeadFormProps {
   defaultSector?: string;
   defaultNeed?: string;
   title?: string;
   subtitle?: string;
+  /** "compact": 3 campi + consenso, per l'hero delle landing long-tail */
+  variant?: "full" | "compact";
+  /** prefisso degli id dei campi, per avere due form nella stessa pagina */
+  idPrefix?: string;
+  /** parametri extra inviati con lead_submit (es. page_type, keyword) */
+  tracking?: Record<string, string>;
 }
 
 export function LeadForm({
@@ -37,7 +25,12 @@ export function LeadForm({
   defaultNeed = "Centralino AI",
   title = "Richiedi una demo gratuita (15 min)",
   subtitle = "Raccontaci la tua attività: ti rispondiamo entro 1 giorno lavorativo con una proposta concreta.",
+  variant = "full",
+  idPrefix = "lead",
+  tracking,
 }: LeadFormProps) {
+  const isCompact = variant === "compact";
+  const fid = (name: string) => `${idPrefix}-${name}`;
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
@@ -65,6 +58,11 @@ export function LeadForm({
       setErrorMsg("Conferma il consenso al trattamento dei dati per inviare la richiesta.");
       return;
     }
+    if (isCompact && !phone.trim()) {
+      setStatus("error");
+      setErrorMsg("Inserisci un numero di telefono o WhatsApp per essere richiamato.");
+      return;
+    }
     if (!email.trim() && !phone.trim()) {
       setStatus("error");
       setErrorMsg("Inserisci almeno un numero di telefono/WhatsApp oppure un'email.");
@@ -73,7 +71,7 @@ export function LeadForm({
 
     setStatus("submitting");
     setErrorMsg("");
-    trackEvent("lead_submit", { verticale: sector, esigenza: need });
+    trackEvent("lead_submit", { verticale: sector, esigenza: need, form_variant: variant, ...tracking });
 
     const attribution = getAttributionFields();
 
@@ -116,6 +114,74 @@ export function LeadForm({
   const inputClass =
     "mt-1.5 h-11 w-full rounded-md border border-line bg-raised px-3.5 text-[16px] md:text-[16px] md:text-[15px] text-ink placeholder:text-ink-soft/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rame";
 
+  if (isCompact) {
+    const cInput =
+      "mt-1.5 h-12 w-full rounded-md border border-line bg-surface px-3.5 text-[16px] text-ink placeholder:text-ink-soft/70 focus:border-ink/40 focus:bg-raised focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rame";
+    return (
+      <form onSubmit={handleSubmit} className="flex flex-col rounded-xl bg-raised p-4 shadow-[var(--shadow-md)] sm:p-6">
+        <div className="flex items-center justify-between gap-3 font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-ink-soft">
+          <span className="text-rame">Demo gratuita · 15 min</span>
+          <span className="hidden sm:inline">Senza impegno</span>
+        </div>
+        <h2 className="mt-2 text-[19px] font-semibold leading-tight tracking-[-0.01em] text-ink sm:text-[22px]">
+          {title}
+        </h2>
+        {status === "success" ? (
+          <div role="status" className="mt-4 rounded-lg border border-whatsapp/25 bg-whatsapp-bg p-4 text-[14px] text-ink">
+            <p className="font-semibold text-whatsapp">Richiesta ricevuta.</p>
+            <p className="mt-1 text-ink-soft">Ti richiamiamo entro 1 giorno lavorativo per fissare la demo sul tuo numero.</p>
+          </div>
+        ) : (
+          <div>
+            <div className="hidden" aria-hidden="true">
+              <label htmlFor={fid("website")}>Website</label>
+              <input id={fid("website")} name="website" type="text" tabIndex={-1} autoComplete="off" value={websiteHoneypot} onChange={(e) => setWebsiteHoneypot(e.target.value)} />
+            </div>
+            <div className="mt-4 space-y-3">
+              <div>
+                <label htmlFor={fid("name")} className="block text-[14px] font-medium text-ink">Nome e azienda</label>
+                <input id={fid("name")} name="name" type="text" required minLength={2} autoComplete="organization" placeholder="Es. Termoidraulica Bianchi" value={name} onChange={(e) => setName(e.target.value)} className={cInput} />
+              </div>
+              <div className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2">
+                <div className="min-w-0">
+                  <label htmlFor={fid("phone")} className="block whitespace-nowrap text-[14px] font-medium text-ink">Telefono / WhatsApp</label>
+                  <input id={fid("phone")} name="phone" type="tel" required autoComplete="tel" inputMode="tel" placeholder="333 1234567" value={phone} onChange={(e) => setPhone(e.target.value)} className={cInput} />
+                </div>
+                <div className="min-w-0">
+                  <label htmlFor={fid("sector")} className="block text-[14px] font-medium text-ink">Settore</label>
+                  <select id={fid("sector")} name="sector" value={sector} onChange={(e) => setSector(e.target.value)} className={`${cInput} pr-9`}>
+                    <option value="" disabled>Settore…</option>
+                    {SECTORS.map((s) => (<option key={s} value={s}>{s}</option>))}
+                  </select>
+                </div>
+              </div>
+              <label className="flex items-start gap-2.5 text-[13px] leading-snug text-ink-soft">
+                <input type="checkbox" required checked={gdprConsent} onChange={(e) => setGdprConsent(e.target.checked)} className="mt-[3px] h-4 w-4 shrink-0 accent-rame" />
+                <span>
+                  Acconsento al trattamento dei dati per essere ricontattato{" "}
+                  <span className="whitespace-nowrap">(<a href="/privacy-policy" className="-my-2 inline-block py-2 font-medium text-ink underline decoration-ink/30 underline-offset-2">Privacy Policy</a>).</span>
+                </span>
+              </label>
+            </div>
+            {status === "error" && (<p role="alert" className="mt-3 text-[14px] font-medium text-rame">{errorMsg}</p>)}
+            <button type="submit" data-cta="hero-submit" disabled={status === "submitting"} className="mt-4 inline-flex h-12 w-full items-center justify-center gap-1.5 rounded-md bg-rame px-5 text-[16px] font-semibold text-on-rame transition-colors hover:bg-rame-hover disabled:opacity-60">
+              {status === "submitting" ? "Invio in corso..." : (<>Prova la demo gratuita <span aria-hidden="true">→</span></>)}
+            </button>
+          </div>
+        )}
+        <p className="mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-[13px] text-ink-soft">
+          <span>Ti richiamiamo entro 1 giorno lavorativo.</span>
+          <a href="#simulatore" onClick={() => trackEvent("cta_click", { position: "hero-listen", ...tracking })} className="inline-flex min-h-11 items-center font-medium text-ink underline decoration-ink/30 underline-offset-2 sm:-my-2 sm:min-h-0 sm:py-2">o ascolta un esempio ↓</a>
+        </p>
+        <ol className="mt-5 hidden grid-cols-3 gap-3 border-t border-line pt-4 lg:grid">
+          <li><span className="font-mono text-[11px] text-rame">01</span><p className="mt-1 text-[13px] leading-snug text-ink-soft">Ti richiamiamo e capiamo come lavori</p></li>
+          <li><span className="font-mono text-[11px] text-rame">02</span><p className="mt-1 text-[13px] leading-snug text-ink-soft">Demo di 15 min sul tuo numero</p></li>
+          <li><span className="font-mono text-[11px] text-rame">03</span><p className="mt-1 text-[13px] leading-snug text-ink-soft">Attivi solo se ti convince</p></li>
+        </ol>
+      </form>
+    );
+  }
+
   return (
     <div
       id="contatti-form"
@@ -139,9 +205,9 @@ export function LeadForm({
       ) : (
         <form onSubmit={handleSubmit} className="mt-6 space-y-4">
           <div className="hidden" aria-hidden="true">
-            <label htmlFor="website">Website</label>
+            <label htmlFor={fid("website")}>Website</label>
             <input
-              id="website"
+              id={fid("website")}
               name="website"
               type="text"
               tabIndex={-1}
@@ -152,11 +218,11 @@ export function LeadForm({
           </div>
 
           <div>
-            <label htmlFor="lead-name" className="block text-[14px] font-medium text-ink">
+            <label htmlFor={fid("name")} className="block text-[14px] font-medium text-ink">
               Nome e Azienda *
             </label>
             <input
-              id="lead-name"
+              id={fid("name")}
               name="name"
               type="text"
               required
@@ -170,11 +236,11 @@ export function LeadForm({
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label htmlFor="lead-phone" className="block text-[14px] font-medium text-ink">
+              <label htmlFor={fid("phone")} className="block text-[14px] font-medium text-ink">
                 Telefono / WhatsApp *
               </label>
               <input
-                id="lead-phone"
+                id={fid("phone")}
                 name="phone"
                 type="tel"
                 placeholder="Es. 333 1234567"
@@ -185,11 +251,11 @@ export function LeadForm({
             </div>
 
             <div>
-              <label htmlFor="lead-email" className="block text-[14px] font-medium text-ink">
+              <label htmlFor={fid("email")} className="block text-[14px] font-medium text-ink">
                 Email aziendale
               </label>
               <input
-                id="lead-email"
+                id={fid("email")}
                 name="email"
                 type="email"
                 placeholder="nome@azienda.it"
@@ -202,11 +268,11 @@ export function LeadForm({
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label htmlFor="lead-sector" className="block text-[14px] font-medium text-ink">
+              <label htmlFor={fid("sector")} className="block text-[14px] font-medium text-ink">
                 Settore *
               </label>
               <select
-                id="lead-sector"
+                id={fid("sector")}
                 name="sector"
                 value={sector}
                 onChange={(e) => setSector(e.target.value)}
@@ -222,11 +288,11 @@ export function LeadForm({
             </div>
 
             <div>
-              <label htmlFor="lead-need" className="block text-[14px] font-medium text-ink">
+              <label htmlFor={fid("need")} className="block text-[14px] font-medium text-ink">
                 Esigenza principale *
               </label>
               <select
-                id="lead-need"
+                id={fid("need")}
                 name="need"
                 value={need}
                 onChange={(e) => setNeed(e.target.value)}
@@ -242,11 +308,11 @@ export function LeadForm({
           </div>
 
           <div>
-            <label htmlFor="lead-message" className="block text-[14px] font-medium text-ink">
+            <label htmlFor={fid("message")} className="block text-[14px] font-medium text-ink">
               Note (opzionale)
             </label>
             <textarea
-              id="lead-message"
+              id={fid("message")}
               name="message"
               rows={3}
               placeholder="Quante chiamate ricevi al giorno o cosa vorresti automatizzare?"

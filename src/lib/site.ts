@@ -9,6 +9,24 @@ export const LEGAL_OWNER_NAME = "Diego Simoncini";
 export const VAT_NUMBER = "02524780505";
 export const LEGAL_BUSINESS_ADDRESS = "Via Capecchi 28, 56026 Pontedera (PI)";
 
+/** Opzioni del campo Settore/Esigenza nei form lead (fonte unica). */
+export const LEAD_SECTORS = [
+  "Idraulico",
+  "Elettricista",
+  "Officina",
+  "Gommista / Carrozzeria",
+  "Caldaie / Climatizzazione",
+  "Studio Medico / Dentistico",
+  "Impresa Edile",
+  "Studio Professionale",
+  "Veterinario",
+  "PMI",
+  "Artigiano",
+  "Altro",
+] as const;
+
+export const LEAD_NEEDS = ["Centralino AI", "WhatsApp AI", "Automazione PMI", "Assistenza AI", "Altro"] as const;
+
 export type SimulatorSectorKey = "idraulici" | "elettricisti" | "officine" | "caldaie-climatizzazione" | "studi-medici-dentistici" | "studi-professionali" | "imprese-edili-ristrutturazioni" | "pmi";
 
 export interface Vertical {
@@ -531,7 +549,7 @@ export const VERTICALS: Vertical[] = [
         "answer": "Sì. Puoi attivarlo con deviazione su occupato (*67*) o mancata risposta (*61*), così interviene solo quando l'ufficio è saturo, in pausa pranzo o fuori orario."
       }
     ],
-    "defaultSector": "Caldaie e Climatizzazione",
+    "defaultSector": "Caldaie / Climatizzazione",
     "defaultNeed": "Centralino AI",
     "simulatorKey": "caldaie-climatizzazione"
   },
@@ -637,7 +655,7 @@ export const VERTICALS: Vertical[] = [
         "answer": "Mai. L'AI raccoglie i dati tecnici di base e, se vuoi, ti prepara una bozza interna sul tuo listino, ma ogni cifra verso il cliente passa sempre dalla tua approvazione."
       }
     ],
-    "defaultSector": "Impresa Edile / Ristrutturazioni",
+    "defaultSector": "Impresa Edile",
     "defaultNeed": "Centralino AI",
     "simulatorKey": "imprese-edili-ristrutturazioni"
   },
@@ -738,3 +756,26 @@ export function getServiceJsonLd(opts: { name: string; description: string; url:
     areaServed: { "@type": "Country", name: "Italy" },
   };
 }
+
+/** Etichette dei link interni (guide, long-tail, related). */
+export const LINK_LABELS: Record<string, string> = {
+  "/servizi/centralino-ai": "Centralino AI 24/7",
+  "/servizi/automazione-whatsapp-ai": "Automazione WhatsApp AI",
+  "/servizi/sviluppo-ai-pmi": "Sviluppo AI su misura per PMI",
+  "/servizi/assistenza-manutenzione-ai": "Assistenza e Manutenzione AI",
+  "/settori/idraulici": "Centralino AI per Idraulici",
+  "/settori/elettricisti": "Centralino AI per Elettricisti",
+  "/settori/officine": "Centralino AI per Autofficine",
+  "/settori/caldaie-climatizzazione": "Centralino AI Caldaie e Clima",
+  "/settori/studi-medici-dentistici": "Segreteria AI Studi Medici e Dentistici",
+  "/settori/studi-professionali": "Segreteria AI Studi Professionali",
+  "/settori/imprese-edili-ristrutturazioni": "Centralino AI Imprese Edili",
+  "/settori/pmi": "Automazione AI per PMI Italiane",
+  "/#simulatore": "Simulatore Centralino AI dal vivo",
+  "/#calcolatore-roi": "Calcolatore chiamate perse (ROI)",
+  "/faq": "Domande frequenti (20 FAQ)",
+  "/contatti": "Richiedi una demo gratuita",
+  "/guide/centralino-ai-idraulici-artigiani": "Centralino AI per idraulici e artigiani",
+  "/soluzioni": "Tutte le soluzioni",
+  "/soluzioni/centralino-virtuale-idraulico": "Centralino virtuale per idraulici",
+};
