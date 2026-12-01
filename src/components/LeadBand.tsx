@@ -33,7 +33,7 @@ export function LeadBand({
       data-s="leadband"
       className={
         flush
-          ? "bg-dark py-14 text-[#F7F6F3] sm:py-24"
+          ? "bg-dark py-8 text-[#F7F6F3] sm:py-24"
           : "mt-16 mb-16 rounded-2xl bg-dark px-5 py-10 text-[#F7F6F3] sm:mb-24 sm:px-8 sm:py-12 lg:px-10 lg:py-14"
       }
     >

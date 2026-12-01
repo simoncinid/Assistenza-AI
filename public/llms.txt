@@ -19,6 +19,9 @@
 - [PMI Italiane](https://www.assistenza-ai.it/settori/pmi): Riduzione data entry manuale (preventivi, fatture, DDT) e governance AI per aziende da 5 a 100 dipendenti.
 
 ## Pagine Dedicate (casi d'uso specifici)
+- [Segreteria AI per gommisti e carrozzerie](https://www.assistenza-ai.it/soluzioni/segreteria-ai-gommisti-carrozzerie): Risponde nei giorni di picco del cambio gomme, raccoglie targa e misura e gestisce il primo contatto sui sinistri.
+- [Quanto costa una segretaria AI](https://www.assistenza-ai.it/soluzioni/quanto-costa-segretaria-ai): Fascia indicativa 90–250 €/mese chiavi in mano, cosa incide sul canone e quando si ripaga.
+- [Risponditore automatico WhatsApp per officine](https://www.assistenza-ai.it/soluzioni/risponditore-automatico-whatsapp-officina): Prenota tagliandi con targa e modello, chiede la foto della spia e avvisa quando l'auto è pronta.
 
 ## Guide Pratiche (SEO / AEO / GEO)
 - [Centralino AI per idraulici e artigiani: costi reali, come funziona e quando conviene](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani)

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LeadForm } from "@/components/LeadForm";
 import { JsonLd } from "@/components/JsonLd";
+import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 import { FAQ_GROUPS, FAQ_ITEMS, getBreadcrumbJsonLd, getFaqJsonLd } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -50,6 +51,8 @@ export default function FaqPage() {
                 </div>
               </section>
             ))}
+
+            <RelatedLongTail path="/faq" className="mt-2" />
 
             <div className="pt-2">
               <Link href="/guide" className="inline-flex min-h-11 items-center text-[14px] font-semibold text-rame hover:text-rame-hover">

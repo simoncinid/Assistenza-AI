@@ -28,6 +28,9 @@ Area servita: Italia (lingua italiana).
 - `/settori/pmi`: automazione processi d'ufficio ripetitivi (preventivi, documenti, email, CRM).
 
 ## Pagine Dedicate
+- `/soluzioni/segreteria-ai-gommisti-carrozzerie` — Segreteria AI per gommisti e carrozzerie: prenotazione cambio gomme (targa, misura, deposito), preventivi pneumatici e primo contatto sinistri (senza consulenze assicurative), sul numero esistente con deviazione *61*.
+- `/soluzioni/quanto-costa-segretaria-ai` — Hub del prezzo: fascia indicativa 90–250 €/mese per un servizio chiavi in mano, fattori che fanno salire o scendere il canone, confronto fai-da-te vs assistenza inclusa, conformità AI Act Art. 50 e GDPR.
+- `/soluzioni/risponditore-automatico-whatsapp-officina` — Risponditore WhatsApp Business per officine: prenotazione tagliandi/revisioni, raccolta foto e vocali, prezzi solo se fissati dal titolare, promemoria e avviso «auto pronta». Non fa diagnosi.
 
 ## Guide Pilar Pubblicate
 1. `/guide/centralino-ai-idraulici-artigiani` — Costi reali (fai-da-te vs SaaS vs chiavi in mano 90–250 €/mese), funzionamento `*61*`, AI Act Art. 50 e calcolo convenienza.

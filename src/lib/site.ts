@@ -776,5 +776,9 @@ export const LINK_LABELS: Record<string, string> = {
   "/faq": "Domande frequenti (20 FAQ)",
   "/contatti": "Richiedi una demo gratuita",
   "/guide/centralino-ai-idraulici-artigiani": "Centralino AI per idraulici e artigiani",
+  "/guide/come-non-perdere-chiamate-cantiere-officina": "Come non perdere chiamate in cantiere o in officina",
   "/soluzioni": "Tutte le soluzioni",
+  "/soluzioni/segreteria-ai-gommisti-carrozzerie": "Segreteria AI per gommisti e carrozzerie",
+  "/soluzioni/quanto-costa-segretaria-ai": "Quanto costa una segretaria AI",
+  "/soluzioni/risponditore-automatico-whatsapp-officina": "Risponditore automatico WhatsApp per officine",
 };

@@ -106,6 +106,10 @@ export const GUIDES: GuideItem[] = [
           {
             "type": "p",
             "text": "Attenzione ai costi nascosti delle soluzioni \"a consumo puro\": alcune piattaforme fatturano separatamente numero VoIP italiano, minuti di trascrizione, sintesi vocale e invio WhatsApp Business. Chiedi sempre il costo totale stimato sui tuoi minuti medi mensili."
+          },
+          {
+            "type": "p",
+            "text": "Per un quadro più ampio, non solo per idraulici, abbiamo raccolto fascia di prezzo, cosa fa salire il canone e quando si ripaga in [quanto costa una segretaria AI](/soluzioni/quanto-costa-segretaria-ai)."
           }
         ]
       },
