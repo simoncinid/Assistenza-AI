@@ -554,6 +554,375 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
     },
     publishedAt: "2026-12-01",
   },
+  {
+    url: "https://www.assistenza-ai.it/soluzioni/segreteria-telefonica-ai",
+    keyword: "segreteria telefonica AI",
+    intent: "commerciale",
+    title: "Segreteria telefonica AI sul tuo numero attuale",
+    metaDescription:
+      "Una segreteria telefonica AI che parla con i clienti invece di registrare vocali: risponde quando non puoi, capisce l'urgenza e ti scrive su WhatsApp.",
+    eyebrow: "Segreteria telefonica AI",
+    h1: "Segreteria telefonica AI: risponde, capisce la richiesta, ti avvisa",
+    valueProp: "Parla con il cliente invece di registrare un vocale e ti manda la scheda su WhatsApp.",
+    formSector: "",
+    formNeed: "Centralino AI",
+    simulatorKey: "pmi",
+    heroExample: {
+      tag: "SCHEDA",
+      tone: "neutro",
+      strong: "Il cliente ha parlato, non ha lasciato un vocale",
+      text: ". Nome, recapito, richiesta e urgenza già in una scheda su WhatsApp.",
+      time: "18:12",
+    },
+    proof: STANDARD_PROOF,
+    beforeAfter: {
+      titleTop: "La segreteria classica",
+      titleBottom: "e quella AI, a confronto.",
+      lede: "Stessa chiamata, stesso cliente. Cambia solo chi risponde quando tu non puoi.",
+      beforeLabel: "Segreteria classica",
+      afterLabel: "Segreteria telefonica AI",
+      before: [
+        { time: "18:12", text: "Il cliente sente «lasci un messaggio dopo il segnale» e spesso riattacca." },
+        { time: "18:13", text: "Chi lascia il vocale dimentica indirizzo o numero." },
+        { time: "19:40", text: "Ascolti i messaggi. Il lavoro è già andato al prossimo." },
+      ],
+      beforeResult: "chiamata persa",
+      after: [
+        { time: "18:12", text: "L'assistente parla con il cliente e fa le domande giuste." },
+        { time: "18:13", text: "Capisce se è urgente, prende nome e recapito." },
+        { time: "18:13", text: "Ti arriva su WhatsApp una scheda scritta, già ordinata." },
+      ],
+      afterResult: "richiami chi ha priorità",
+    },
+    stepsTitleTop: "Come funziona",
+    stepsTitleBottom: "sul numero che hai già",
+    stepsLede: "Il telefono squilla prima a te. Se non rispondi, interviene l'assistente con la deviazione *61*.",
+    steps: [
+      { title: "Il telefono squilla a te", text: "Se rispondi, nulla cambia. Il tuo numero e il tuo telefono restano quelli di oggi." },
+      { title: "Se non rispondi", text: "La chiamata passa all'assistente con la deviazione su mancata risposta (*61*). Si spegne con ##61#." },
+      { title: "Ricevi la scheda", text: "Su WhatsApp: nome, recapito, richiesta e urgenza, già pronta da richiamare." },
+    ],
+    roiExample: { lostPerWeek: 3, ticket: 150 },
+    useCasesTitleTop: "Per chi è pensata",
+    useCasesTitleBottom: "questa segreteria",
+    useCasesLede: "Artigiani, officine, studi e PMI senza centralinista. Le regole le scriviamo con te.",
+    useCases: [
+      {
+        when: "01 · Cantiere",
+        tag: "Urgenza",
+        tone: "urgente",
+        title: "Idraulici, elettricisti, tecnici",
+        text: "Mentre sei in intervento raccoglie indirizzo e recapito e ti segnala subito le urgenze.",
+        outcome: "WhatsApp prioritario",
+      },
+      {
+        when: "02 · Officina",
+        tag: "Appuntamento",
+        tone: "appuntamento",
+        title: "Officine e carrozzerie",
+        text: "Prende la richiesta e, se colleghiamo il calendario, propone gli orari liberi.",
+        outcome: "Scheda in agenda",
+      },
+      {
+        when: "03 · Studio",
+        tag: "Info",
+        tone: "neutro",
+        title: "Studi e PMI",
+        text: "Risponde a orari, zone e domande frequenti con i testi che decidi tu.",
+        outcome: "Riepilogo ordinato",
+      },
+    ],
+    faqLede: "Le domande che ci fanno prima di sostituire la segreteria classica.",
+    faqs: [
+      {
+        question: "Che differenza c'è tra segreteria telefonica AI e segreteria classica?",
+        answer:
+          "La segreteria classica registra un messaggio. Quella AI parla con il cliente, fa domande, capisce se è urgente e ti invia una scheda scritta su WhatsApp con nome, recapito e richiesta.",
+      },
+      {
+        question: "Funziona sul mio cellulare?",
+        answer:
+          "Sì, sul cellulare o sul fisso che usi già, con la deviazione su mancata risposta *61*. Puoi disattivarla quando vuoi con ##61#.",
+      },
+      {
+        question: "Il cliente capisce che sta parlando con un'AI?",
+        answer:
+          "Sì: l'assistente si presenta sempre come assistente virtuale, come richiesto dall'Art. 50 dell'AI Act UE in vigore dal 2 agosto 2026.",
+      },
+      {
+        question: "Quanto costa una segreteria telefonica AI?",
+        answer:
+          "Per un servizio chiavi in mano con assistenza la fascia indicativa è 90–250 € al mese, in base a volume di chiamate e integrazioni.",
+      },
+    ],
+    related: {
+      settore: "https://www.assistenza-ai.it/settori/pmi",
+      servizio: "https://www.assistenza-ai.it/servizi/centralino-ai",
+      guida: "https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi",
+      extra: [
+        { label: "Chiamate in cantiere", url: "https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina" },
+      ],
+    },
+    linkedFrom: [
+      "https://www.assistenza-ai.it/servizi/centralino-ai",
+      "https://www.assistenza-ai.it",
+      "https://www.assistenza-ai.it/faq",
+      "https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi",
+      "https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina",
+    ],
+    anchor: "Segreteria telefonica AI",
+    breadcrumbParent: { name: "Soluzioni", path: "/soluzioni" },
+    breadcrumbName: "Segreteria telefonica AI",
+    leadBand: {
+      heading: "Sentila rispondere con il nome della tua attività.",
+      lede: "Demo di 15 minuti sul tuo numero. Se non fa per te, te lo diciamo noi.",
+    },
+    publishedAt: "2026-12-04",
+  },
+  {
+    url: "https://www.assistenza-ai.it/soluzioni/segreteria-ai-fabbri-serramentisti",
+    keyword: "segreteria telefonica AI per fabbri",
+    intent: "commerciale",
+    title: "Segreteria AI per fabbri e serramentisti",
+    metaDescription:
+      "Porta bloccata, serranda ferma, preventivo infissi: la segreteria AI risponde quando sei in intervento, separa le urgenze e ti manda la scheda su WhatsApp.",
+    eyebrow: "Segreteria AI · Fabbri e serramentisti",
+    h1: "Segreteria telefonica AI per fabbri e serramentisti",
+    valueProp: "Separa urgenze e preventivi mentre sei in intervento e ti scrive su WhatsApp.",
+    formSector: "Artigiano",
+    formNeed: "Centralino AI",
+    simulatorKey: "imprese-edili-ristrutturazioni",
+    heroExample: {
+      tag: "URGENTE",
+      tone: "urgente",
+      strong: "Persone chiuse fuori",
+      text: ", serratura bloccata. Indirizzo e recapito già in scheda. Richiamare subito.",
+      time: "08:14",
+    },
+    proof: STANDARD_PROOF,
+    beforeAfter: {
+      titleTop: "Porta bloccata, 08:14.",
+      titleBottom: "Due finali diversi.",
+      lede: "Chi è chiuso fuori chiama il primo fabbro su Google. Se squilla a vuoto, chiama il secondo.",
+      before: [
+        { time: "08:14", text: "Sei già in intervento o alla guida. Il telefono squilla a vuoto." },
+        { time: "08:16", text: "Il cliente non lascia messaggi: prova il fabbro successivo." },
+        { time: "09:00", text: "Vedi la chiamata persa. Il lavoro è già di un altro." },
+      ],
+      beforeResult: "intervento perso",
+      after: [
+        { time: "08:14", text: "L'assistente risponde e capisce che è un'urgenza." },
+        { time: "08:15", text: "Prende indirizzo e recapito, senza promettere orari di arrivo." },
+        { time: "08:15", text: "Ti arriva su WhatsApp la scheda, già segnalata come prioritaria." },
+      ],
+      afterResult: "decidi tu se uscire",
+    },
+    stepsTitleTop: "Come si attiva",
+    stepsTitleBottom: "senza cambiare numero",
+    stepsLede: "Call di 15 minuti, configurazione e test con te, attivazione in pochi giorni lavorativi.",
+    steps: [
+      { title: "Ci racconti le regole", text: "Cosa è urgente (persone chiuse fuori, serrande di negozi), zone coperte, eventuale costo dell'uscita." },
+      { title: "Attiviamo la deviazione", text: "Sul tuo numero, solo quando non rispondi (*61*). L'assistente si presenta come assistente virtuale." },
+      { title: "Ricevi le schede", text: "Su WhatsApp, con le urgenze in cima e i preventivi già ordinati." },
+    ],
+    roiExample: { lostPerWeek: 2, ticket: 180 },
+    useCasesTitleTop: "Pronto intervento e preventivi,",
+    useCasesTitleBottom: "gestiti in modo diverso",
+    useCasesLede: "Le regole le decidi tu: urgenze subito, preventivi per infissi raccolti con calma.",
+    useCases: [
+      {
+        when: "01 · Urgenza",
+        tag: "Priorità",
+        tone: "urgente",
+        title: "Porta o serranda bloccata",
+        text: "Persone chiuse fuori, chiavi spezzate, serrande di negozi: ti arrivano subito con indirizzo e recapito.",
+        outcome: "WhatsApp prioritario",
+      },
+      {
+        when: "02 · Preventivo",
+        tag: "Sopralluogo",
+        tone: "appuntamento",
+        title: "Infissi, porte, tapparelle",
+        text: "Prende misure indicative, tipo di intervento e disponibilità. Se vuoi, chiede foto su WhatsApp.",
+        outcome: "Richiesta ordinata",
+      },
+      {
+        when: "03 · Limiti",
+        tag: "Sicurezza",
+        tone: "neutro",
+        title: "Cosa non fa",
+        text: "Non spiega come aprire una porta, non conferma zone che non copri e, in caso di pericolo, indica il 112.",
+        outcome: "Regole tue, sempre",
+      },
+    ],
+    faqLede: "Le domande che ci fanno fabbri e serramentisti prima di attivarla.",
+    faqs: [
+      {
+        question: "La segreteria AI capisce quando è un'urgenza?",
+        answer:
+          "Sì, in base alle regole che definiamo con te: per esempio persone chiuse fuori o serrande di negozi bloccate. Queste chiamate ti arrivano subito su WhatsApp come prioritarie.",
+      },
+      {
+        question: "Può comunicare il costo dell'uscita?",
+        answer:
+          "Solo se lo decidi tu e solo con le cifre che ci indichi. Non promette orari di arrivo e non fa preventivi al telefono.",
+      },
+      {
+        question: "Funziona di notte e nei festivi?",
+        answer:
+          "Sì, risponde 24 ore su 24. Puoi decidere che fuori orario raccolga solo le urgenze e rimandi il resto al giorno dopo.",
+      },
+      {
+        question: "Devo cambiare numero?",
+        answer:
+          "No, resta il tuo numero: l'assistente risponde solo quando non rispondi tu, grazie alla deviazione *61*.",
+      },
+    ],
+    related: {
+      settore: "https://www.assistenza-ai.it/settori/imprese-edili-ristrutturazioni",
+      servizio: "https://www.assistenza-ai.it/servizi/centralino-ai",
+      guida: "https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina",
+      extra: [
+        { label: "Elettricisti", url: "https://www.assistenza-ai.it/settori/elettricisti" },
+      ],
+    },
+    linkedFrom: [
+      "https://www.assistenza-ai.it/servizi/centralino-ai",
+      "https://www.assistenza-ai.it/settori/imprese-edili-ristrutturazioni",
+      "https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina",
+    ],
+    anchor: "Segreteria AI per fabbri e serramentisti",
+    breadcrumbParent: { name: "Soluzioni", path: "/soluzioni" },
+    breadcrumbName: "Fabbri e serramentisti",
+    leadBand: {
+      heading: "Il prossimo cliente chiuso fuori sta già cercando un fabbro.",
+      lede: "Demo di 15 minuti con le tue zone e le tue urgenze. Se non fa per te, te lo diciamo noi.",
+    },
+    publishedAt: "2026-12-04",
+  },
+  {
+    url: "https://www.assistenza-ai.it/soluzioni/segreteria-ai-commercialisti",
+    keyword: "segreteria telefonica AI per commercialisti",
+    intent: "commerciale",
+    title: "Segreteria telefonica AI per studi commercialisti",
+    metaDescription:
+      "Scadenze F24, 730 e dichiarazioni: la segreteria AI dello studio risponde ai clienti, smista le richieste ai collaboratori e non dà consulenze fiscali.",
+    eyebrow: "Segreteria AI · Studi commercialisti",
+    h1: "Segreteria telefonica AI per lo studio commercialista",
+    valueProp: "Smista le richieste ai collaboratori, fissa appuntamenti e non dà consulenze fiscali.",
+    formSector: "Studio Professionale",
+    formNeed: "Centralino AI",
+    simulatorKey: "studi-professionali",
+    heroExample: {
+      tag: "SMISTAMENTO",
+      tone: "appuntamento",
+      strong: "Cliente per il 730",
+      text: ". Chiede quali documenti portare. Inviare la richiesta scritta alla collaboratrice.",
+      time: "11:20",
+    },
+    proof: STANDARD_PROOF,
+    beforeAfter: {
+      titleTop: "Il 16 del mese.",
+      titleBottom: "Le linee sono occupate.",
+      lede: "Intorno ai versamenti F24 e nella stagione dei 730 le chiamate si concentrano nelle stesse ore.",
+      beforeLabel: "Senza segreteria AI",
+      afterLabel: "Con la segreteria AI",
+      before: [
+        { time: "11:20", text: "Le linee sono occupate. I collaboratori vengono interrotti di continuo." },
+        { time: "11:22", text: "Un nuovo cliente trova occupato e chiama un altro studio." },
+        { time: "18:00", text: "Restano vocali da riascoltare e richieste già andate altrove." },
+      ],
+      beforeResult: "chiamate perse nei picchi",
+      after: [
+        { time: "11:20", text: "L'assistente risponde, anche se le linee dello studio sono occupate." },
+        { time: "11:21", text: "Identifica il motivo e smista la richiesta al collaboratore giusto." },
+        { time: "11:21", text: "Le domande fiscali restano allo studio: l'AI non dà consulenze." },
+      ],
+      afterResult: "richieste già smistate",
+    },
+    stepsTitleTop: "Come si attiva",
+    stepsTitleBottom: "sul numero dello studio",
+    stepsLede: "Call di 15 minuti, regole di smistamento, test e attivazione in pochi giorni lavorativi.",
+    steps: [
+      { title: "Definiamo lo smistamento", text: "Quale collaboratore per paghe, contabilità, dichiarazioni e nuovi clienti, e quali dati può raccogliere." },
+      { title: "Attiviamo la deviazione", text: "Su mancata risposta o su occupato, sul numero di sempre dello studio." },
+      { title: "Test e avvio", text: "Proviamo insieme le regole, poi attivazione in pochi giorni lavorativi." },
+    ],
+    roiExample: { lostPerWeek: 3, ticket: 200 },
+    useCasesTitleTop: "Cosa fa la segreteria AI",
+    useCasesTitleBottom: "nello studio",
+    useCasesLede: "Smista, fissa appuntamenti e risponde alle domande ripetitive. Non fa il commercialista.",
+    useCases: [
+      {
+        when: "01 · Smista",
+        tag: "Pratica",
+        tone: "neutro",
+        title: "La persona giusta",
+        text: "Capisce se è un cliente esistente o un nuovo contatto e invia la richiesta scritta al collaboratore giusto.",
+        outcome: "Email o WhatsApp interno",
+      },
+      {
+        when: "02 · Agenda",
+        tag: "Appuntamento",
+        tone: "appuntamento",
+        title: "Appuntamenti e richiami",
+        text: "Con il calendario collegato, propone gli orari liberi per un primo incontro o per la consegna documenti.",
+        outcome: "Slot già proposto",
+      },
+      {
+        when: "03 · Limiti",
+        tag: "Conformità",
+        tone: "urgente",
+        title: "Niente consulenze fiscali",
+        text: "Non dà pareri, non calcola imposte e non comunica dati di pratiche al telefono. Quello resta allo studio.",
+        outcome: "GDPR e AI Act",
+      },
+    ],
+    faqLede: "Le domande che ci fanno i titolari di studio prima di attivarla.",
+    faqs: [
+      {
+        question: "La segreteria AI dà informazioni fiscali ai clienti?",
+        answer:
+          "No. Risponde su orari, documenti da portare e appuntamenti con i testi forniti dallo studio. Domande fiscali e dati delle pratiche vengono passati a un collaboratore.",
+      },
+      {
+        question: "Può smistare le chiamate ai diversi collaboratori?",
+        answer:
+          "Sì: capisce il motivo della chiamata e invia la richiesta scritta alla persona giusta, oppure trasferisce la chiamata secondo le regole che definiamo insieme.",
+      },
+      {
+        question: "È conforme al GDPR?",
+        answer:
+          "Sì. Definiamo con lo studio quali dati raccogliere e come vengono trattati, e l'assistente dichiara di essere un sistema AI come richiesto dall'Art. 50 dell'AI Act.",
+      },
+      {
+        question: "Possiamo tenere il numero dello studio?",
+        answer:
+          "Sì. Si attiva con una deviazione su mancata risposta o su occupato: i clienti chiamano il numero di sempre.",
+      },
+    ],
+    related: {
+      settore: "https://www.assistenza-ai.it/settori/studi-professionali",
+      servizio: "https://www.assistenza-ai.it/servizi/centralino-ai",
+      guida: "https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi",
+      extra: [
+        { label: "Sviluppo AI", url: "https://www.assistenza-ai.it/servizi/sviluppo-ai-pmi" },
+      ],
+    },
+    linkedFrom: [
+      "https://www.assistenza-ai.it/settori/studi-professionali",
+      "https://www.assistenza-ai.it/servizi/centralino-ai",
+      "https://www.assistenza-ai.it/servizi/sviluppo-ai-pmi",
+    ],
+    anchor: "Segreteria telefonica AI per studi commercialisti",
+    breadcrumbParent: { name: "Soluzioni", path: "/soluzioni" },
+    breadcrumbName: "Commercialisti",
+    leadBand: {
+      heading: "Provate come risponderebbe ai vostri clienti nei giorni di scadenza.",
+      lede: "Demo di 15 minuti con le regole di smistamento dello studio. Se non fa per voi, ve lo diciamo noi.",
+    },
+    publishedAt: "2026-12-04",
+  },
 ];
 
 export const LIVE_LONG_TAIL_PAGES = LONG_TAIL_PAGES.filter((p) => !p.retired);

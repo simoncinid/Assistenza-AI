@@ -107,43 +107,56 @@ async function handleLeadPost(request, env) {
   const utmMedium = String(body.utm_medium || "").trim();
   const utmCampaign = String(body.utm_campaign || "").trim();
 
-  if (env.NOTION_TOKEN && env.NOTION_LEADS_DB_ID) {
-    const properties = {
-      "Nome / Azienda": { title: [{ text: { content: name.slice(0, 200) } }] },
-      Settore: { select: { name: sector } },
-      Esigenza: { select: { name: need } },
-      Qualifica: { select: { name: "Da qualificare" } },
-      "Consenso GDPR": { checkbox: true },
-      Messaggio: { rich_text: [{ text: { content: message.slice(0, 1500) } }] },
-      "UTM Source": { rich_text: [{ text: { content: utmSource.slice(0, 200) } }] },
-      "UTM Medium": { rich_text: [{ text: { content: utmMedium.slice(0, 200) } }] },
-      "UTM Campaign": { rich_text: [{ text: { content: utmCampaign.slice(0, 200) } }] },
-    };
-    if (email) properties.Email = { email };
-    if (phone) properties.Telefono = { phone_number: phone.slice(0, 50) };
-    if (pageUrl && pageUrl.startsWith("http")) {
-      properties["Pagina sorgente"] = { url: pageUrl };
-    }
+  const notionFail = () =>
+    Response.json(
+      { ok: false, error: "Non siamo riusciti a registrare la richiesta. Scrivi a info@assistenza-ai.it." },
+      { status: 502 }
+    );
 
-    try {
-      const notionRes = await fetch("https://api.notion.com/v1/pages", {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${env.NOTION_TOKEN}`,
-          "Notion-Version": "2022-06-28",
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          parent: { database_id: env.NOTION_LEADS_DB_ID },
-          properties,
-        }),
-      });
-      if (!notionRes.ok) {
-        console.error("[lead_submit] Notion HTTP error:", notionRes.status);
-      }
-    } catch (err) {
-      console.error("[lead_submit] Notion error:", err);
+  const leadsDbId = env.NOTION_LEADS_DB_ID || env.NOTION_DB_ID;
+  if (!env.NOTION_TOKEN || !leadsDbId) {
+    console.error("[lead_submit] Missing NOTION_TOKEN or database id");
+    return notionFail();
+  }
+
+  const properties = {
+    "Nome / Azienda": { title: [{ text: { content: name.slice(0, 200) } }] },
+    Settore: { select: { name: sector } },
+    Esigenza: { select: { name: need } },
+    Qualifica: { select: { name: "Da qualificare" } },
+    "Consenso GDPR": { checkbox: true },
+    Messaggio: { rich_text: [{ text: { content: message.slice(0, 1500) } }] },
+    "UTM Source": { rich_text: [{ text: { content: utmSource.slice(0, 200) } }] },
+    "UTM Medium": { rich_text: [{ text: { content: utmMedium.slice(0, 200) } }] },
+    "UTM Campaign": { rich_text: [{ text: { content: utmCampaign.slice(0, 200) } }] },
+  };
+  if (email) properties.Email = { email };
+  if (phone) properties.Telefono = { phone_number: phone.slice(0, 50) };
+  if (pageUrl && pageUrl.startsWith("http")) {
+    properties["Pagina sorgente"] = { url: pageUrl };
+  }
+
+  try {
+    const notionRes = await fetch("https://api.notion.com/v1/pages", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${env.NOTION_TOKEN}`,
+        "Notion-Version": "2022-06-28",
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        parent: { database_id: leadsDbId },
+        properties,
+      }),
+    });
+    if (!notionRes.ok) {
+      const errBody = await notionRes.text();
+      console.error("[lead_submit] Notion HTTP error:", notionRes.status, errBody);
+      return notionFail();
     }
+  } catch (err) {
+    console.error("[lead_submit] Notion error:", err);
+    return notionFail();
   }
 
   return Response.json({ ok: true });

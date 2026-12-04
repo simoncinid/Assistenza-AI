@@ -31,6 +31,9 @@ Area servita: Italia (lingua italiana).
 - `/soluzioni/segreteria-ai-gommisti-carrozzerie` — Segreteria AI per gommisti e carrozzerie: prenotazione cambio gomme (targa, misura, deposito), preventivi pneumatici e primo contatto sinistri (senza consulenze assicurative), sul numero esistente con deviazione *61*.
 - `/soluzioni/quanto-costa-segretaria-ai` — Hub del prezzo: fascia indicativa 90–250 €/mese per un servizio chiavi in mano, fattori che fanno salire o scendere il canone, confronto fai-da-te vs assistenza inclusa, conformità AI Act Art. 50 e GDPR.
 - `/soluzioni/risponditore-automatico-whatsapp-officina` — Risponditore WhatsApp Business per officine: prenotazione tagliandi/revisioni, raccolta foto e vocali, prezzi solo se fissati dal titolare, promemoria e avviso «auto pronta». Non fa diagnosi.
+- `/soluzioni/segreteria-telefonica-ai` — Segreteria telefonica AI sul numero esistente (*61*): parla con il cliente invece di registrare un vocale, capisce l'urgenza e invia una scheda scritta su WhatsApp. Fascia indicativa 90–250 €/mese.
+- `/soluzioni/segreteria-ai-fabbri-serramentisti` — Segreteria telefonica AI per fabbri e serramentisti: distingue pronto intervento (persone chiuse fuori, serrande bloccate) e preventivi per infissi, senza promettere orari di arrivo e senza indicare come aprire una porta.
+- `/soluzioni/segreteria-ai-commercialisti` — Segreteria telefonica AI per studi commercialisti: smista le chiamate ai collaboratori, fissa appuntamenti e risponde a orari/documenti. Non dà consulenze fiscali; conformità GDPR e AI Act Art. 50.
 
 ## Guide Pilar Pubblicate
 1. `/guide/centralino-ai-idraulici-artigiani` — Costi reali (fai-da-te vs SaaS vs chiavi in mano 90–250 €/mese), funzionamento `*61*`, AI Act Art. 50 e calcolo convenienza.
