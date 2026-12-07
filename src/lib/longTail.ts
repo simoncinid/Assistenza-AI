@@ -661,6 +661,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       guida: "https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi",
       extra: [
         { label: "Chiamate in cantiere", url: "https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina" },
+        { label: "Deviazione *61*", url: "https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai" },
       ],
     },
     linkedFrom: [
@@ -923,6 +924,250 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
     },
     publishedAt: "2026-12-04",
   },
+  {
+    url: "https://www.assistenza-ai.it/soluzioni/chatbot-whatsapp-studio-dentistico",
+    keyword: "chatbot per studio dentistico",
+    intent: "commerciale",
+    title: "Chatbot WhatsApp per studio dentistico",
+    metaDescription:
+      "Chatbot AI su WhatsApp per lo studio dentistico: prenotazioni, promemoria e richiami di igiene. Nessuna diagnosi, urgenze passate subito allo staff.",
+    eyebrow: "WhatsApp AI · Studi dentistici",
+    h1: "Chatbot WhatsApp per lo studio dentistico",
+    valueProp: "Risponde su WhatsApp, propone gli orari liberi e passa allo staff dolore e urgenze.",
+    formSector: "Studio Medico / Dentistico",
+    formNeed: "WhatsApp AI",
+    simulatorKey: "studi-medici-dentistici",
+    heroExample: {
+      tag: "PRENOTAZIONE",
+      tone: "appuntamento",
+      strong: "Richiesta di igiene",
+      text: ". Nome e recapito già raccolti. Proporre due orari liberi e confermare il promemoria.",
+      time: "21:14",
+    },
+    proof: STANDARD_PROOF,
+    beforeAfter: {
+      titleTop: "Un messaggio alle 21:14.",
+      titleBottom: "Due modi di rispondere.",
+      lede: "Molti pazienti preferiscono scrivere la sera invece di chiamare al mattino.",
+      beforeLabel: "Senza chatbot",
+      afterLabel: "Con il chatbot WhatsApp",
+      before: [
+        { time: "21:14", text: "Arriva un messaggio. Lo studio è chiuso e nessuno risponde." },
+        { time: "08:40", text: "L'ASO legge la chat mentre assiste alla poltrona." },
+        { time: "09:10", text: "Richiami. Il paziente ha già prenotato altrove." },
+      ],
+      beforeResult: "prenotazione persa",
+      after: [
+        { time: "21:14", text: "Il chatbot risponde, raccoglie il motivo e propone gli orari liberi." },
+        { time: "21:16", text: "Il paziente conferma. Dolore e urgenze passano subito allo staff." },
+        { time: "08:40", text: "In agenda c'è già l'appuntamento, senza diagnosi e senza consigli clinici." },
+      ],
+      afterResult: "posto già confermato",
+    },
+    stepsTitleTop: "Come si attiva",
+    stepsTitleBottom: "sul WhatsApp dello studio",
+    stepsLede: "Call di 15 minuti, collegamento del numero WhatsApp Business e del calendario, test con voi.",
+    steps: [
+      { title: "Ci raccontate lo studio", text: "Orari, tipi di visita, modelli di promemoria e richiami di igiene che approvate voi." },
+      { title: "Colleghiamo WhatsApp e agenda", text: "Numero WhatsApp Business dello studio e calendario (Google Calendar o gestionale collegabile)." },
+      { title: "Test e avvio", text: "Scriviamo e proviamo le risposte con voi, poi attivazione in pochi giorni lavorativi." },
+    ],
+    roiExample: { lostPerWeek: 3, ticket: 120 },
+    useCasesTitleTop: "Cosa gestisce il chatbot,",
+    useCasesTitleBottom: "e cosa no",
+    useCasesLede: "Prenota, sposta, ricorda. Non valuta sintomi e non dà indicazioni cliniche.",
+    useCases: [
+      {
+        when: "01 · Prenota",
+        tag: "Appuntamento",
+        tone: "appuntamento",
+        title: "Prime visite e igiene",
+        text: "Raccoglie nome, recapito e motivo generico (controllo, igiene, preventivo) e propone gli orari liberi.",
+        outcome: "Slot già proposto",
+      },
+      {
+        when: "02 · Ricorda",
+        tag: "Promemoria",
+        tone: "neutro",
+        title: "Promemoria e richiami",
+        text: "Conferma il giorno prima e richiama i pazienti per l'igiene, con i modelli che approvate voi.",
+        outcome: "Meno no-show",
+      },
+      {
+        when: "03 · Limiti",
+        tag: "Urgenza",
+        tone: "urgente",
+        title: "Niente diagnosi",
+        text: "Dolore, gonfiore o traumi passano subito allo staff. Per le emergenze indica di chiamare il 112.",
+        outcome: "Staff allertato",
+      },
+    ],
+    faqLede: "Le domande che ci fanno i titolari di studio prima di collegarlo.",
+    faqs: [
+      {
+        question: "Il chatbot può fare diagnosi o consigli?",
+        answer:
+          "No. Non valuta sintomi e non dà indicazioni cliniche: dolore e urgenze vengono passati subito allo staff dello studio.",
+      },
+      {
+        question: "Si collega alla nostra agenda?",
+        answer:
+          "Sì, con Google Calendar o con gestionali che offrono un collegamento; in demo verifichiamo cosa usate oggi e cosa è possibile.",
+      },
+      {
+        question: "Può mandare i richiami per l'igiene?",
+        answer:
+          "Sì, con modelli di messaggio approvati da voi e inviati alla scadenza che decidete.",
+      },
+      {
+        question: "È conforme a GDPR e AI Act?",
+        answer:
+          "Raccoglie solo i dati necessari alla prenotazione, senza informazioni cliniche, e si presenta come assistente virtuale come previsto dall'Art. 50 dell'AI Act.",
+      },
+    ],
+    related: {
+      settore: "https://www.assistenza-ai.it/settori/studi-medici-dentistici",
+      servizio: "https://www.assistenza-ai.it/servizi/automazione-whatsapp-ai",
+      guida: "https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi",
+      extra: [
+        { label: "Centralino AI", url: "https://www.assistenza-ai.it/servizi/centralino-ai" },
+        { label: "Fisioterapisti", url: "https://www.assistenza-ai.it/soluzioni/segreteria-ai-fisioterapisti" },
+      ],
+    },
+    linkedFrom: [
+      "https://www.assistenza-ai.it/settori/studi-medici-dentistici",
+      "https://www.assistenza-ai.it/servizi/automazione-whatsapp-ai",
+      "https://www.assistenza-ai.it/servizi/centralino-ai",
+    ],
+    anchor: "Chatbot WhatsApp per studio dentistico",
+    breadcrumbParent: { name: "Soluzioni", path: "/soluzioni" },
+    breadcrumbName: "Studio dentistico",
+    leadBand: {
+      heading: "Vediamo insieme quanti messaggi restano senza risposta la sera.",
+      lede: "Demo di 15 minuti con l'agenda e il WhatsApp dello studio. Se non fa per voi, ve lo diciamo noi.",
+    },
+    publishedAt: "2026-12-07",
+  },
+  {
+    url: "https://www.assistenza-ai.it/soluzioni/segreteria-ai-fisioterapisti",
+    keyword: "segreteria AI per fisioterapisti",
+    intent: "commerciale",
+    title: "Segreteria AI per fisioterapisti e centri di fisioterapia",
+    metaDescription:
+      "Rispondi ai pazienti anche in seduta: la segreteria AI raccoglie le richieste di prima visita, sposta gli appuntamenti e non dà indicazioni cliniche.",
+    eyebrow: "Segreteria AI · Fisioterapisti",
+    h1: "Segreteria AI per fisioterapisti: rispondi anche mentre sei in seduta",
+    valueProp: "Risponde in seduta, raccoglie le prime visite e non dà indicazioni cliniche.",
+    formSector: "Studio Medico / Dentistico",
+    formNeed: "Centralino AI",
+    simulatorKey: "studi-medici-dentistici",
+    heroExample: {
+      tag: "PRIMA VISITA",
+      tone: "appuntamento",
+      strong: "Richiesta di prima visita",
+      text: ". Mal di schiena, ha la prescrizione. Proporre due fasce orarie e inviare la scheda.",
+      time: "16:20",
+    },
+    proof: STANDARD_PROOF,
+    beforeAfter: {
+      titleTop: "Una seduta di 50 minuti.",
+      titleBottom: "Il telefono squilla lo stesso.",
+      lede: "Interrompere per rispondere non si può, e chi chiama per una prima visita dopo due tentativi va dal collega.",
+      before: [
+        { time: "16:20", text: "Sei in seduta. Il telefono squilla e va in segreteria." },
+        { time: "16:22", text: "Il paziente non lascia un vocale e prova un altro studio." },
+        { time: "19:30", text: "Ascolti i messaggi. Il posto in agenda è già di un altro." },
+      ],
+      beforeResult: "prima visita persa",
+      after: [
+        { time: "16:20", text: "L'assistente risponde e raccoglie nome, recapito e motivo generico." },
+        { time: "16:21", text: "Se l'agenda è collegata, propone un orario e libera eventuali disdette." },
+        { time: "16:21", text: "Ti arriva su WhatsApp la scheda, da leggere tra un paziente e l'altro." },
+      ],
+      afterResult: "richiesta già in agenda",
+    },
+    stepsTitleTop: "Come funziona",
+    stepsTitleBottom: "sul numero dello studio",
+    stepsLede: "Il telefono squilla prima a te o alla reception. Se nessuno risponde, interviene l'assistente con *61*.",
+    steps: [
+      { title: "Definiamo le regole", text: "Orari, prestazioni, cosa chiedere in prima visita e quali domande devono arrivare a te." },
+      { title: "Attiviamo la deviazione", text: "Su mancata risposta (*61*) sul numero che usi già. L'assistente si presenta come assistente virtuale." },
+      { title: "Ricevi le schede", text: "Su WhatsApp, già scritte, da leggere tra una seduta e l'altra." },
+    ],
+    roiExample: { lostPerWeek: 2, ticket: 80 },
+    useCasesTitleTop: "Cosa fa la segreteria AI",
+    useCasesTitleBottom: "in studio",
+    useCasesLede: "Raccoglie, sposta e risponde alle domande pratiche. Non dà indicazioni cliniche.",
+    useCases: [
+      {
+        when: "01 · Prime visite",
+        tag: "Appuntamento",
+        tone: "appuntamento",
+        title: "Nome, recapito, disponibilità",
+        text: "Motivo generico (mal di schiena, post-operatorio, sportivo), se ha una prescrizione, orari possibili.",
+        outcome: "Scheda in agenda",
+      },
+      {
+        when: "02 · Agenda",
+        tag: "Spostamenti",
+        tone: "neutro",
+        title: "Spostamenti e disdette",
+        text: "Con l'agenda collegata libera il posto e propone un nuovo orario al paziente.",
+        outcome: "Posto liberato",
+      },
+      {
+        when: "03 · Limiti",
+        tag: "Clinico",
+        tone: "urgente",
+        title: "Niente consigli o esercizi",
+        text: "Non valuta sintomi. Per dolore acuto o traumi indica di rivolgersi al medico o al 112.",
+        outcome: "La clinica resta tua",
+      },
+    ],
+    faqLede: "Le domande che ci fanno i fisioterapisti prima di attivarla.",
+    faqs: [
+      {
+        question: "La segreteria AI dà consigli ai pazienti?",
+        answer:
+          "No. Non valuta sintomi e non consiglia esercizi: raccoglie la richiesta e la passa a te. Per le emergenze indica di chiamare il 112.",
+      },
+      {
+        question: "Può spostare gli appuntamenti?",
+        answer:
+          "Sì, se colleghiamo la tua agenda (per esempio Google Calendar): libera il posto e propone un nuovo orario al paziente.",
+      },
+      {
+        question: "Devo cambiare numero dello studio?",
+        answer:
+          "No. Si attiva con la deviazione su mancata risposta *61* sul numero che usi già.",
+      },
+      {
+        question: "Quanto costa?",
+        answer:
+          "Per un servizio chiavi in mano la fascia indicativa è 90–250 € al mese, in base a volume di chiamate e integrazioni.",
+      },
+    ],
+    related: {
+      settore: "https://www.assistenza-ai.it/settori/studi-medici-dentistici",
+      servizio: "https://www.assistenza-ai.it/servizi/centralino-ai",
+      guida: "https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai",
+      extra: [
+        { label: "Chatbot dentistico", url: "https://www.assistenza-ai.it/soluzioni/chatbot-whatsapp-studio-dentistico" },
+      ],
+    },
+    linkedFrom: [
+      "https://www.assistenza-ai.it/settori/studi-medici-dentistici",
+      "https://www.assistenza-ai.it/servizi/centralino-ai",
+    ],
+    anchor: "Segreteria AI per fisioterapisti",
+    breadcrumbParent: { name: "Soluzioni", path: "/soluzioni" },
+    breadcrumbName: "Fisioterapisti",
+    leadBand: {
+      heading: "Ascolta come risponderebbe ai tuoi pazienti.",
+      lede: "Demo di 15 minuti con gli orari e le prestazioni dello studio. Se non fa per te, te lo diciamo noi.",
+    },
+    publishedAt: "2026-12-07",
+  },
 ];
 
 export const LIVE_LONG_TAIL_PAGES = LONG_TAIL_PAGES.filter((p) => !p.retired);
@@ -948,6 +1193,7 @@ const RESERVED_SLUGS = [
   "studi-professionali", "imprese-edili-ristrutturazioni", "pmi",
   "centralino-ai-idraulici-artigiani", "come-non-perdere-chiamate-cantiere-officina",
   "preventivi-automatici-ai-pmi-artigiani", "segreteria-ai-vs-call-center-pmi",
+  "deviazione-chiamate-61-segreteria-ai",
 ];
 
 function stem(word: string) {

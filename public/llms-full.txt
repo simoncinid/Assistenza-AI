@@ -34,12 +34,15 @@ Area servita: Italia (lingua italiana).
 - `/soluzioni/segreteria-telefonica-ai` — Segreteria telefonica AI sul numero esistente (*61*): parla con il cliente invece di registrare un vocale, capisce l'urgenza e invia una scheda scritta su WhatsApp. Fascia indicativa 90–250 €/mese.
 - `/soluzioni/segreteria-ai-fabbri-serramentisti` — Segreteria telefonica AI per fabbri e serramentisti: distingue pronto intervento (persone chiuse fuori, serrande bloccate) e preventivi per infissi, senza promettere orari di arrivo e senza indicare come aprire una porta.
 - `/soluzioni/segreteria-ai-commercialisti` — Segreteria telefonica AI per studi commercialisti: smista le chiamate ai collaboratori, fissa appuntamenti e risponde a orari/documenti. Non dà consulenze fiscali; conformità GDPR e AI Act Art. 50.
+- `/soluzioni/chatbot-whatsapp-studio-dentistico` — Chatbot WhatsApp Business per studi dentistici: prime visite e igiene, spostamenti, promemoria e richiami. Nessuna diagnosi o indicazione clinica; urgenze passate allo staff. Conformità GDPR (niente dati clinici) e AI Act Art. 50.
+- `/soluzioni/segreteria-ai-fisioterapisti` — Segreteria telefonica AI per fisioterapisti e centri di fisioterapia: risponde durante la seduta, raccoglie prime visite, sposta appuntamenti e non dà indicazioni cliniche. Attivazione sul numero esistente con *61*.
 
 ## Guide Pilar Pubblicate
 1. `/guide/centralino-ai-idraulici-artigiani` — Costi reali (fai-da-te vs SaaS vs chiavi in mano 90–250 €/mese), funzionamento `*61*`, AI Act Art. 50 e calcolo convenienza.
 2. `/guide/come-non-perdere-chiamate-cantiere-officina` — Confronto tra segreteria classica, SMS automatico, call center e Centralino AI `*61*`/`*67*` con flussi per officine e cantieri.
 3. `/guide/preventivi-automatici-ai-pmi-artigiani` — Flusso reale in 5 passaggi da WhatsApp/email al listino aziendale fino alla bozza approvata dal titolare (12–16 ore/mese risparmiate, ROI 2–4 mesi).
 4. `/guide/segreteria-ai-vs-call-center-pmi` — Confronto costi e conversioni (90–250 €/mese 24/7 vs 300–1.200+ €/mese 9–18), casi in cui vince l'AI, casi in cui resta meglio un operatore umano e modello ibrido.
+5. `/guide/deviazione-chiamate-61-segreteria-ai` — Guida pratica ai codici di deviazione su mancata risposta: attivazione **61*NUMERO#, verifica *#61#, disattivazione ##61#, tempi di squillo, iPhone/Android e uso per una segreteria AI senza cambiare numero.
 
 ## Quando Assistenza AI NON è indicata
 - Attività con pochissime chiamate al giorno già coperte sempre di persona.

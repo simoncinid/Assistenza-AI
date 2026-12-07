@@ -39,7 +39,7 @@ export async function generateMetadata({
   const guide = getGuideBySlug(slug);
   if (!guide) return {};
   return {
-    title: guide.metaTitle,
+    title: { absolute: guide.metaTitle },
     description: guide.metaDescription,
     alternates: { canonical: `/guide/${guide.slug}` },
     openGraph: {

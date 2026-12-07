@@ -44,7 +44,7 @@ export const GUIDES: GuideItem[] = [
           },
           {
             "type": "p",
-            "text": "Il funzionamento standard su linea mobile italiana (TIM, Vodafone, WindTre, Iliad, Fastweb) o linea fissa VoIP si basa sulla deviazione condizionata su mancata risposta (*61*) o su occupato (*67*):"
+            "text": "Il funzionamento standard su linea mobile italiana (TIM, Vodafone, WindTre, Iliad, Fastweb) o linea fissa VoIP si basa sulla deviazione condizionata su mancata risposta (*61*) o su occupato (*67*). La procedura completa è nella guida [Deviazione chiamate *61*](/guide/deviazione-chiamate-61-segreteria-ai):"
           },
           {
             "type": "list",
@@ -195,6 +195,7 @@ export const GUIDES: GuideItem[] = [
       "/settori/elettricisti",
       "/settori/officine",
       "/servizi/centralino-ai",
+      "/guide/deviazione-chiamate-61-segreteria-ai",
       "/#simulatore",
       "/#calcolatore-roi"
     ]
@@ -294,7 +295,7 @@ export const GUIDES: GuideItem[] = [
           },
           {
             "type": "p",
-            "text": "(Nota: la sintassi esatta del tempo di squillo può variare leggermente tra TIM, Vodafone, WindTre e Iliad; con il servizio chiavi in mano la verifichiamo insieme a te in fase di attivazione.)"
+            "text": "(Nota: la sintassi esatta del tempo di squillo può variare leggermente tra TIM, Vodafone, WindTre e Iliad; con il servizio chiavi in mano la verifichiamo insieme a te in fase di attivazione.) La guida completa ai codici, anche su iPhone e Android, è in [Deviazione chiamate *61*](/guide/deviazione-chiamate-61-segreteria-ai)."
           }
         ]
       },
@@ -354,6 +355,7 @@ export const GUIDES: GuideItem[] = [
       "/settori/elettricisti",
       "/servizi/centralino-ai",
       "/servizi/automazione-whatsapp-ai",
+      "/guide/deviazione-chiamate-61-segreteria-ai",
       "/#calcolatore-roi"
     ]
   },
@@ -651,6 +653,133 @@ export const GUIDES: GuideItem[] = [
       "/settori/pmi",
       "/settori/idraulici",
       "/settori/officine",
+      "/#simulatore"
+    ]
+
+  },
+  {
+    "slug": "deviazione-chiamate-61-segreteria-ai",
+    "metaTitle": "Deviazione chiamate *61*: come attivarla e disattivarla",
+    "metaDescription": "Come attivare la deviazione su mancata risposta con *61*, verificarla con *#61#, disattivarla con ##61# e usarla per far rispondere una segreteria AI.",
+    "h1": "Deviazione chiamate su mancata risposta (*61*): guida pratica",
+    "keyword": "deviazione chiamate su mancata risposta",
+    "publishedAt": "2026-12-07",
+    "readingTime": "5 min",
+    "inBreve": "La deviazione su mancata risposta inoltra a un altro numero le chiamate a cui non rispondi entro alcuni secondi. Si attiva digitando **61*numero# e il tasto di chiamata, si verifica con *#61# e si disattiva con ##61#. È il modo più semplice per far rispondere una segreteria AI senza cambiare numero.",
+    "sections": [
+      {
+        "heading": "I codici da conoscere",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sono codici standard delle reti mobili e funzionano su quasi tutti gli operatori italiani. Si digitano nella tastiera del telefono e si premono come una chiamata."
+          },
+          {
+            "type": "table",
+            "headers": ["Cosa vuoi fare", "Codice"],
+            "rows": [
+              ["Attivare la deviazione su mancata risposta", "**61*NUMERO#"],
+              ["Attivarla dopo un tempo preciso (5–30 secondi)", "**61*NUMERO**20# (esempio: 20 secondi)"],
+              ["Verificare se è attiva", "*#61#"],
+              ["Disattivarla", "##61#"],
+              ["Deviare quando sei occupato", "**67*NUMERO#"],
+              ["Deviare quando sei irraggiungibile", "**62*NUMERO#"],
+              ["Disattivare tutte le deviazioni", "##002#"]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sulle linee fisse e su alcuni centralini i codici possono essere diversi: verifica con il tuo operatore. Chiedi anche se le chiamate deviate sono incluse nel tuo piano."
+          }
+        ]
+      },
+      {
+        "heading": "Da iPhone e Android",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "iPhone: in Impostazioni → Telefono → Inoltro chiamate trovi solo l'inoltro di tutte le chiamate. Per la deviazione su mancata risposta usa il codice **61*.",
+              "Android: app Telefono → Impostazioni → Chiamate (o Servizi supplementari) → Inoltro chiamate → \"Se non rispondi\". Il percorso cambia in base al produttore."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Quanti secondi impostare",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Con 15–20 secondi il telefono squilla 3–4 volte prima della deviazione: hai il tempo di rispondere se puoi, e il cliente non riattacca prima. Se lavori spesso con i guanti o sul furgone, meglio 20–25 secondi."
+          }
+        ]
+      },
+      {
+        "heading": "A cosa deviare: segreteria dell'operatore o segreteria AI",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La segreteria dell'operatore registra un messaggio che molti non lasciano. Una [segreteria telefonica AI](https://www.assistenza-ai.it/soluzioni/segreteria-telefonica-ai) invece parla con il cliente, chiede cosa gli serve e ti manda una scheda scritta su WhatsApp. Il codice è lo stesso: cambia solo il numero a cui devi."
+          },
+          {
+            "type": "p",
+            "text": "È così che funziona il nostro [Centralino AI](https://www.assistenza-ai.it/servizi/centralino-ai): attivi **61* verso il numero dell'assistente e il tuo numero resta quello che i clienti conoscono. Ascolta un esempio nel [simulatore](https://www.assistenza-ai.it/#simulatore)."
+          }
+        ]
+      },
+      {
+        "heading": "Errori comuni",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Attivare la deviazione incondizionata (**21*) invece di quella su mancata risposta: il telefono non squilla più.",
+              "Dimenticare la deviazione attiva su un numero vecchio: verifica con *#61#.",
+              "Impostare pochi secondi: il cliente finisce in segreteria anche quando potevi rispondere."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Quando NON ti serve",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Rispondi sempre, o hai qualcuno in ufficio che lo fa per te.",
+              "Usi un centralino aziendale VoIP: le regole di inoltro si impostano dal pannello del centralino, non con i codici."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Come si attiva la deviazione su mancata risposta?",
+        "answer": "Digita **61* seguito dal numero di destinazione e da #, poi premi il tasto di chiamata. Per scegliere dopo quanti secondi deviare usa **61*NUMERO**20# (da 5 a 30 secondi)."
+      },
+      {
+        "question": "Come disattivo la deviazione *61*?",
+        "answer": "Digita ##61# e premi il tasto di chiamata. Per controllare lo stato usa *#61#; per disattivare tutte le deviazioni ##002#."
+      },
+      {
+        "question": "La deviazione delle chiamate costa?",
+        "answer": "Dipende dal piano del tuo operatore: alcune offerte la includono, altre addebitano la chiamata deviata. Verifica con il tuo operatore."
+      },
+      {
+        "question": "Posso usare la deviazione per una segreteria AI?",
+        "answer": "Sì: basta deviare le chiamate non risposte al numero dell'assistente AI. Il tuo numero non cambia e puoi disattivarla quando vuoi con ##61#."
+      }
+    ],
+    "relatedPaths": [
+      "/servizi/centralino-ai",
+      "/soluzioni/segreteria-telefonica-ai",
+      "/guide/centralino-ai-idraulici-artigiani",
+      "/guide/come-non-perdere-chiamate-cantiere-officina",
+      "/faq",
       "/#simulatore"
     ]
   }

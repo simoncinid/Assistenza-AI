@@ -784,4 +784,7 @@ export const LINK_LABELS: Record<string, string> = {
   "/soluzioni/segreteria-telefonica-ai": "Segreteria telefonica AI",
   "/soluzioni/segreteria-ai-fabbri-serramentisti": "Segreteria AI per fabbri e serramentisti",
   "/soluzioni/segreteria-ai-commercialisti": "Segreteria telefonica AI per studi commercialisti",
+  "/soluzioni/chatbot-whatsapp-studio-dentistico": "Chatbot WhatsApp per studio dentistico",
+  "/soluzioni/segreteria-ai-fisioterapisti": "Segreteria AI per fisioterapisti",
+  "/guide/deviazione-chiamate-61-segreteria-ai": "Deviazione chiamate *61*: come attivarla e disattivarla",
 };

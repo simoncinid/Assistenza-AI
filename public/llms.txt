@@ -25,12 +25,15 @@
 - [Segreteria telefonica AI](https://www.assistenza-ai.it/soluzioni/segreteria-telefonica-ai): Parla con i clienti invece di registrare vocali, capisce l'urgenza e invia una scheda su WhatsApp, sul numero già in uso.
 - [Segreteria AI per fabbri e serramentisti](https://www.assistenza-ai.it/soluzioni/segreteria-ai-fabbri-serramentisti): Separa urgenze (porta o serranda bloccata) e preventivi per infissi e ti manda la scheda su WhatsApp.
 - [Segreteria telefonica AI per studi commercialisti](https://www.assistenza-ai.it/soluzioni/segreteria-ai-commercialisti): Smista le richieste ai collaboratori, fissa appuntamenti e non dà consulenze fiscali.
+- [Chatbot WhatsApp per studio dentistico](https://www.assistenza-ai.it/soluzioni/chatbot-whatsapp-studio-dentistico): Prenotazioni, promemoria e richiami di igiene su WhatsApp. Nessuna diagnosi; le urgenze passano allo staff.
+- [Segreteria AI per fisioterapisti](https://www.assistenza-ai.it/soluzioni/segreteria-ai-fisioterapisti): Risponde durante la seduta, raccoglie le prime visite e sposta gli appuntamenti senza indicazioni cliniche.
 
 ## Guide Pratiche (SEO / AEO / GEO)
 - [Centralino AI per idraulici e artigiani: costi reali, come funziona e quando conviene](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani)
 - [Come non perdere chiamate in cantiere o in officina: guida pratica per artigiani](https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina)
 - [Preventivi automatici con AI per PMI e artigiani: flusso reale e tempi di ritorno](https://www.assistenza-ai.it/guide/preventivi-automatici-ai-pmi-artigiani)
 - [Segreteria AI vs call center esterno per PMI italiane: confronto costi e conversioni](https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi)
+- [Deviazione chiamate *61*: come attivarla e disattivarla](https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai)
 
 ## Strumenti Interattivi, FAQ e Contatti
 - [Simulatore Centralino AI e Calcolatore ROI](https://www.assistenza-ai.it/): Demo interattive gratuite senza registrazione in home page.
