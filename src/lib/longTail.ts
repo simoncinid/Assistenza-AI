@@ -326,7 +326,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       tone: "neutro",
       strong: "3 chiamate perse a settimana",
       text: ". Una su tre sarebbe un lavoro da 150 €: oltre 600 € al mese che vanno a un concorrente.",
-      time: "esempio",
+      time: "21:47",
     },
     proof: STANDARD_PROOF,
     beforeAfter: {
@@ -682,13 +682,13 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
   },
   {
     url: "https://www.assistenza-ai.it/soluzioni/segreteria-ai-fabbri-serramentisti",
-    keyword: "segreteria telefonica AI per fabbri",
+    keyword: "segreteria AI per fabbri",
     intent: "commerciale",
     title: "Segreteria AI per fabbri e serramentisti",
     metaDescription:
       "Porta bloccata, serranda ferma, preventivo infissi: la segreteria AI risponde quando sei in intervento, separa le urgenze e ti manda la scheda su WhatsApp.",
     eyebrow: "Segreteria AI · Fabbri e serramentisti",
-    h1: "Segreteria telefonica AI per fabbri e serramentisti",
+    h1: "Segreteria AI per fabbri e serramentisti",
     valueProp: "Separa urgenze e preventivi mentre sei in intervento e ti scrive su WhatsApp.",
     formSector: "Artigiano",
     formNeed: "Centralino AI",
@@ -1167,6 +1167,370 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       lede: "Demo di 15 minuti con gli orari e le prestazioni dello studio. Se non fa per te, te lo diciamo noi.",
     },
     publishedAt: "2026-12-07",
+  },
+  {
+    url: "https://www.assistenza-ai.it/soluzioni/promemoria-appuntamenti-whatsapp",
+    keyword: "promemoria appuntamenti WhatsApp",
+    intent: "commerciale",
+    title: "Promemoria appuntamenti WhatsApp automatici",
+    metaDescription:
+      "Promemoria automatici su WhatsApp collegati al tuo Google Calendar: il cliente conferma o sposta con un messaggio e i buchi in agenda si riducono.",
+    eyebrow: "WhatsApp AI · Promemoria appuntamenti",
+    h1: "Promemoria appuntamenti su WhatsApp, in automatico",
+    valueProp: "Ricorda l'appuntamento 24–48 ore prima dal tuo Google Calendar; il cliente conferma o sposta.",
+    formSector: "",
+    formNeed: "WhatsApp AI",
+    simulatorKey: "studi-medici-dentistici",
+    heroExample: {
+      tag: "PROMEMORIA",
+      tone: "appuntamento",
+      strong: "Appuntamento giovedì alle 15:30",
+      text: ". Rispondi «confermo» o «devo spostare». Il cliente ha risposto: confermo.",
+      time: "15:30",
+    },
+    proof: STANDARD_PROOF,
+    beforeAfter: {
+      titleTop: "Giovedì, 15:30.",
+      titleBottom: "Il cliente non si presenta.",
+      lede: "Non per cattiveria: il cliente se ne dimentica. Un SMS si perde tra le notifiche, una chiamata di conferma costa tempo.",
+      beforeLabel: "Senza promemoria",
+      afterLabel: "Con i promemoria WhatsApp",
+      before: [
+        { time: "Lunedì", text: "L'appuntamento è fissato in agenda." },
+        { time: "Mercoledì", text: "Nessun promemoria: l'SMS si perde tra le notifiche." },
+        { time: "Giovedì", text: "Il posto resta vuoto. Lo scopri quando il cliente non arriva." },
+      ],
+      beforeResult: "buco in agenda",
+      after: [
+        { time: "Martedì", text: "48 ore prima parte il promemoria WhatsApp con data, ora e indirizzo." },
+        { time: "Martedì", text: "Il cliente risponde «devo spostare»: l'assistente propone gli orari liberi." },
+        { time: "Giovedì", text: "Il posto è stato riassegnato. Tu vedi l'esito in agenda." },
+      ],
+      afterResult: "agenda più piena",
+    },
+    stepsTitleTop: "Come funziona",
+    stepsTitleBottom: "dal tuo calendario",
+    stepsLede: "L'appuntamento è nel tuo calendario; il messaggio parte 24–48 ore prima e l'assistente gestisce la risposta.",
+    steps: [
+      { title: "Leggiamo il calendario", text: "Google Calendar o il gestionale, se ha un collegamento." },
+      { title: "Parte il promemoria", text: "Messaggio WhatsApp con data, ora, indirizzo e cosa portare, con modelli approvati da Meta." },
+      { title: "Gestiamo la risposta", text: "«Confermo», «devo spostare» o una domanda: nuovo orario libero o disdetta segnalata a te." },
+    ],
+    roiExample: { lostPerWeek: 3, ticket: 80 },
+    useCasesTitleTop: "Chi lo usa,",
+    useCasesTitleBottom: "settore per settore",
+    useCasesLede: "Studi, officine e tecnici: ovunque ci siano appuntamenti che si possono dimenticare.",
+    useCases: [
+      {
+        when: "01 · Studi",
+        tag: "Promemoria",
+        tone: "appuntamento",
+        title: "Studi medici, dentistici, fisioterapisti",
+        text: "Conferma il giorno prima e riduce le poltrone vuote, con i modelli che approvate voi.",
+        outcome: "Meno no-show",
+      },
+      {
+        when: "02 · Officine",
+        tag: "Conferma",
+        tone: "neutro",
+        title: "Tagliandi e revisioni",
+        text: "Ricorda l'appuntamento e, se il cliente sposta, propone un nuovo orario libero.",
+        outcome: "Slot riassegnato",
+      },
+      {
+        when: "03 · Tecnici",
+        tag: "Programmato",
+        tone: "neutro",
+        title: "Manutenzioni caldaie e clima",
+        text: "Avvisa per le manutenzioni programmate e raccoglie la conferma su WhatsApp.",
+        outcome: "Conferme in agenda",
+      },
+    ],
+    faqLede: "Le domande che ci fanno prima di attivare i promemoria.",
+    faqs: [
+      {
+        question: "Si collega a Google Calendar?",
+        answer:
+          "Sì: legge gli appuntamenti dal calendario e invia il promemoria all'orario che decidi, per esempio 24 o 48 ore prima.",
+      },
+      {
+        question: "Il cliente può rispondere per spostare l'appuntamento?",
+        answer:
+          "Sì. L'assistente AI capisce la risposta, propone gli orari liberi e aggiorna l'agenda, oppure ti segnala la richiesta.",
+      },
+      {
+        question: "Serve WhatsApp Business?",
+        answer:
+          "Sì, il numero viene collegato alla piattaforma ufficiale WhatsApp Business di Meta. I modelli di messaggio li prepariamo e li facciamo approvare noi.",
+      },
+      {
+        question: "È in regola con la privacy?",
+        answer:
+          "Sì, se il cliente ha acconsentito a essere contattato su WhatsApp. Ti aiutiamo a impostare il consenso nel modo corretto.",
+      },
+    ],
+    related: {
+      settore: "https://www.assistenza-ai.it/settori/studi-medici-dentistici",
+      servizio: "https://www.assistenza-ai.it/servizi/automazione-whatsapp-ai",
+      guida: "https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina",
+      extra: [
+        { label: "Caldaie e clima", url: "https://www.assistenza-ai.it/settori/caldaie-climatizzazione" },
+      ],
+    },
+    linkedFrom: [
+      "https://www.assistenza-ai.it/servizi/automazione-whatsapp-ai",
+      "https://www.assistenza-ai.it/settori/studi-medici-dentistici",
+      "https://www.assistenza-ai.it/settori/caldaie-climatizzazione",
+    ],
+    anchor: "Promemoria appuntamenti WhatsApp",
+    breadcrumbParent: { name: "Soluzioni", path: "/soluzioni" },
+    breadcrumbName: "Promemoria WhatsApp",
+    leadBand: {
+      heading: "Quanti appuntamenti saltano ogni mese nella tua agenda?",
+      lede: "Demo di 15 minuti con il tuo calendario. Se non fa per te, te lo diciamo noi.",
+    },
+    publishedAt: "2026-12-09",
+  },
+  {
+    url: "https://www.assistenza-ai.it/soluzioni/segreteria-ai-veterinari",
+    keyword: "segreteria AI per veterinari",
+    intent: "commerciale",
+    title: "Segreteria AI per ambulatori veterinari",
+    metaDescription:
+      "La segreteria AI dell'ambulatorio veterinario risponde quando siete in visita: prenota vaccini e controlli, passa le urgenze, niente consigli clinici.",
+    eyebrow: "Segreteria AI · Ambulatori veterinari",
+    h1: "Segreteria AI per ambulatori veterinari",
+    valueProp: "Risponde durante le visite, prenota vaccini e controlli e segnala subito le urgenze.",
+    formSector: "Veterinario",
+    formNeed: "Centralino AI",
+    simulatorKey: "studi-medici-dentistici",
+    heroExample: {
+      tag: "PRENOTAZIONE",
+      tone: "appuntamento",
+      strong: "Richiamo vaccino, cane 6 anni",
+      text: ". Proporre due orari liberi in settimana. Recapito del proprietario già in scheda.",
+      time: "10:35",
+    },
+    proof: STANDARD_PROOF,
+    beforeAfter: {
+      titleTop: "In visita, 10:35.",
+      titleBottom: "Il telefono squilla.",
+      lede: "Durante una visita o un intervento nessuno può rispondere. Il proprietario preoccupato richiama due volte, poi chiama un'altra clinica.",
+      before: [
+        { time: "10:35", text: "Siete in visita. Il telefono squilla a vuoto." },
+        { time: "10:38", text: "Il proprietario richiama, poi prova un'altra clinica." },
+        { time: "13:00", text: "Vedete le chiamate perse. La prenotazione è andata altrove." },
+      ],
+      beforeResult: "prenotazione persa",
+      after: [
+        { time: "10:35", text: "L'assistente risponde e raccoglie proprietario, animale e motivo." },
+        { time: "10:36", text: "Se rientra nelle vostre regole di urgenza, la segnala come prioritaria." },
+        { time: "10:36", text: "Vi arriva la scheda su WhatsApp, leggibile in pochi secondi." },
+      ],
+      afterResult: "richiesta già raccolta",
+    },
+    stepsTitleTop: "Come si attiva",
+    stepsTitleBottom: "sul numero dell'ambulatorio",
+    stepsLede: "Call di 15 minuti, regole di urgenza con il direttore sanitario, test e attivazione in pochi giorni lavorativi.",
+    steps: [
+      { title: "Definiamo le urgenze", text: "Quali situazioni sono urgenti, quale numero di reperibilità comunicare fuori orario." },
+      { title: "Attiviamo la deviazione", text: "Su mancata risposta (*61*). L'assistente si presenta come assistente virtuale." },
+      { title: "Ricevete le schede", text: "Su WhatsApp o email: proprietario, animale, motivo, urgenza." },
+    ],
+    roiExample: { lostPerWeek: 3, ticket: 70 },
+    useCasesTitleTop: "Cosa fa la segreteria AI",
+    useCasesTitleBottom: "in ambulatorio",
+    useCasesLede: "Prenota, segnala le urgenze e risponde alle domande frequenti. Non dà consigli clinici.",
+    useCases: [
+      {
+        when: "01 · Prenota",
+        tag: "Appuntamento",
+        tone: "appuntamento",
+        title: "Controlli, vaccini, richiami",
+        text: "Raccoglie nome del proprietario, recapito, specie ed età dell'animale e motivo della visita.",
+        outcome: "Scheda in agenda",
+      },
+      {
+        when: "02 · Urgenze",
+        tag: "Priorità",
+        tone: "urgente",
+        title: "Situazioni urgenti",
+        text: "Se rientra nelle vostre regole, la chiamata arriva subito come prioritaria o viene trasferita.",
+        outcome: "WhatsApp prioritario",
+      },
+      {
+        when: "03 · Limiti",
+        tag: "Clinico",
+        tone: "neutro",
+        title: "Niente consigli o farmaci",
+        text: "Non valuta sintomi né dosaggi. Fuori orario comunica la reperibilità che indicate voi.",
+        outcome: "Regole vostre",
+      },
+    ],
+    faqLede: "Le domande che ci fanno gli ambulatori veterinari prima di attivarla.",
+    faqs: [
+      {
+        question: "La segreteria AI dà consigli sugli animali?",
+        answer:
+          "No. Non valuta sintomi e non consiglia farmaci: raccoglie la richiesta e segnala le urgenze secondo le regole dell'ambulatorio.",
+      },
+      {
+        question: "Come gestisce le emergenze fuori orario?",
+        answer:
+          "Comunica il numero di reperibilità o la struttura che indicate voi e, se volete, vi invia subito la scheda della chiamata.",
+      },
+      {
+        question: "Può prenotare vaccini e richiami?",
+        answer:
+          "Sì, con l'agenda collegata propone gli orari liberi e raccoglie i dati di proprietario e animale.",
+      },
+      {
+        question: "Dobbiamo cambiare numero?",
+        answer:
+          "No. L'assistente risponde solo quando nessuno risponde, grazie alla deviazione su mancata risposta *61*.",
+      },
+    ],
+    related: {
+      settore: "https://www.assistenza-ai.it/settori/studi-medici-dentistici",
+      servizio: "https://www.assistenza-ai.it/servizi/centralino-ai",
+      guida: "https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai",
+      extra: [
+        { label: "Promemoria", url: "https://www.assistenza-ai.it/soluzioni/promemoria-appuntamenti-whatsapp" },
+      ],
+    },
+    linkedFrom: [
+      "https://www.assistenza-ai.it/servizi/centralino-ai",
+      "https://www.assistenza-ai.it/settori/studi-medici-dentistici",
+    ],
+    anchor: "Segreteria AI per ambulatori veterinari",
+    breadcrumbParent: { name: "Soluzioni", path: "/soluzioni" },
+    breadcrumbName: "Veterinari",
+    leadBand: {
+      heading: "Sentite come risponderebbe ai vostri clienti.",
+      lede: "Demo di 15 minuti con le regole di urgenza dell'ambulatorio. Se non fa per voi, ve lo diciamo noi.",
+    },
+    publishedAt: "2026-12-09",
+  },
+  {
+    url: "https://www.assistenza-ai.it/soluzioni/software-gestionale-su-misura-pmi",
+    keyword: "software gestionale su misura per PMI",
+    intent: "commerciale",
+    title: "Software gestionale su misura per PMI",
+    metaDescription:
+      "Un gestionale su misura per PMI e artigiani copre solo i flussi che usi davvero e si collega a preventivi, WhatsApp e gli strumenti già in uso.",
+    eyebrow: "Sviluppo AI · Gestionale su misura",
+    h1: "Software gestionale su misura per PMI e artigiani: solo i flussi che usi davvero",
+    valueProp: "Richieste, preventivi, stato lavori e promemoria, collegati agli strumenti che usi già.",
+    formSector: "PMI",
+    formNeed: "Automazione PMI",
+    simulatorKey: "pmi",
+    heroExample: {
+      tag: "SCHEDA",
+      tone: "neutro",
+      strong: "Richiesta da WhatsApp",
+      text: ". Sopralluogo fatto, preventivo in bozza da approvare. Stato del lavoro aggiornato.",
+      time: "09:48",
+    },
+    proof: STANDARD_PROOF,
+    beforeAfter: {
+      titleTop: "La richiesta arriva.",
+      titleBottom: "Poi si perde tra chat e fogli.",
+      lede: "Molte PMI hanno già un programma per fatture, ma il buco è tra il primo contatto e il lavoro finito.",
+      beforeLabel: "Oggi, a mano",
+      afterLabel: "Con un gestionale su misura",
+      before: [
+        { time: "Lunedì", text: "La richiesta arriva da telefono o WhatsApp e finisce in una chat." },
+        { time: "Mercoledì", text: "Il preventivo va rifatto a mano copiando dati da un foglio." },
+        { time: "Venerdì", text: "Nessuno sa a che punto è il lavoro: si cerca tra messaggi e memoria." },
+      ],
+      beforeResult: "tempo perso e richieste dimenticate",
+      after: [
+        { time: "Lunedì", text: "La richiesta diventa una scheda: chi ha chiesto cosa, a che punto è." },
+        { time: "Mercoledì", text: "La bozza di preventivo parte dal listino, pronta da approvare." },
+        { time: "Venerdì", text: "Lo stato del lavoro è aggiornato e i promemoria partono da soli." },
+      ],
+      afterResult: "una scheda unica e un seguito",
+    },
+    stepsTitleTop: "Cosa significa",
+    stepsTitleBottom: "«su misura»",
+    stepsLede: "Solo i passaggi che fai ogni settimana, non un monolite da configurare per mesi.",
+    steps: [
+      { title: "Mappiamo i flussi", text: "Richiesta, sopralluogo, preventivo, intervento: vediamo dove perdi tempo." },
+      { title: "Costruiamo il pezzo che manca", text: "Schede chiare, bozze di preventivo e promemoria dove servono." },
+      { title: "Colleghiamo gli strumenti", text: "Integrazioni graduali con CRM, gestionale, email o WhatsApp, senza migrare tutto." },
+    ],
+    roiExample: { lostPerWeek: 3, ticket: 150 },
+    useCasesTitleTop: "I flussi che costruiamo,",
+    useCasesTitleBottom: "uno alla volta",
+    useCasesLede: "Non sostituiamo un gestionale già avviato se ti basta: aggiungiamo il pezzo che manca.",
+    useCases: [
+      {
+        when: "01 · Richieste",
+        tag: "Scheda",
+        tone: "neutro",
+        title: "Richieste da chat, form o chiamata",
+        text: "Una scheda unica con chi ha chiesto cosa, a che punto è e cosa manca.",
+        outcome: "Niente dati ripetuti",
+      },
+      {
+        when: "02 · Preventivi",
+        tag: "Bozza",
+        tone: "appuntamento",
+        title: "Bozze di preventivo",
+        text: "Preparate dal listino e lasciate alla tua approvazione prima dell'invio.",
+        outcome: "Ok finale tuo",
+      },
+      {
+        when: "03 · Seguito",
+        tag: "Stato lavori",
+        tone: "neutro",
+        title: "Stato lavori e promemoria",
+        text: "Avanzamento visibile e promemoria automatici per clienti e collaboratori.",
+        outcome: "Meno solleciti a mano",
+      },
+    ],
+    faqLede: "Le domande che ci fanno PMI e artigiani prima di partire.",
+    faqs: [
+      {
+        question: "Fate un gestionale completo al posto di quelli di mercato?",
+        answer:
+          "No, non sostituiamo un gestionale già avviato se ti basta. Costruiamo il pezzo che manca: flussi su misura (richieste, preventivi, stato lavori, promemoria) e collegamenti con gli strumenti che usi già.",
+      },
+      {
+        question: "Si collega a WhatsApp, email o al gestionale attuale?",
+        answer:
+          "Sì, dove ha senso: messaggi in arrivo, bozze di preventivo, lettura di documenti e invio di riepiloghi. Il dettaglio si definisce in demo, senza migrare tutto in un colpo.",
+      },
+      {
+        question: "Quanto ci vuole e quanto costa?",
+        answer:
+          "Tempi e costo dipendono dai flussi da coprire. La stima arriva in consulenza, dopo aver visto quali passaggi ha senso costruire.",
+      },
+      {
+        question: "È adatto anche a un artigiano, non solo a una PMI?",
+        answer:
+          "Sì, se hai passaggi ripetuti (richiesta → sopralluogo → preventivo → intervento) e oggi li gestisci a mano tra telefono, chat e fogli.",
+      },
+    ],
+    related: {
+      settore: "https://www.assistenza-ai.it/settori/pmi",
+      servizio: "https://www.assistenza-ai.it/servizi/sviluppo-ai-pmi",
+      guida: "https://www.assistenza-ai.it/guide/preventivi-automatici-ai-pmi-artigiani",
+    },
+    linkedFrom: [
+      "https://www.assistenza-ai.it/servizi/sviluppo-ai-pmi",
+      "https://www.assistenza-ai.it/settori/pmi",
+      "https://www.assistenza-ai.it/guide/preventivi-automatici-ai-pmi-artigiani",
+      "https://www.assistenza-ai.it/soluzioni",
+    ],
+    anchor: "Software gestionale su misura per PMI",
+    breadcrumbParent: { name: "Soluzioni", path: "/soluzioni" },
+    breadcrumbName: "Gestionale su misura",
+    leadBand: {
+      heading: "Hai flussi ripetuti ancora gestiti a mano?",
+      lede: "Demo di 15 minuti per vedere quali pezzi ha senso costruire. Se non fa per te, te lo diciamo noi.",
+    },
+    publishedAt: "2026-12-09",
   },
 ];
 

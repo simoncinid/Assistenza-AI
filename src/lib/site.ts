@@ -787,4 +787,7 @@ export const LINK_LABELS: Record<string, string> = {
   "/soluzioni/chatbot-whatsapp-studio-dentistico": "Chatbot WhatsApp per studio dentistico",
   "/soluzioni/segreteria-ai-fisioterapisti": "Segreteria AI per fisioterapisti",
   "/guide/deviazione-chiamate-61-segreteria-ai": "Deviazione chiamate *61*: come attivarla e disattivarla",
+  "/soluzioni/promemoria-appuntamenti-whatsapp": "Promemoria appuntamenti WhatsApp",
+  "/soluzioni/segreteria-ai-veterinari": "Segreteria AI per ambulatori veterinari",
+  "/soluzioni/software-gestionale-su-misura-pmi": "Software gestionale su misura per PMI",
 };

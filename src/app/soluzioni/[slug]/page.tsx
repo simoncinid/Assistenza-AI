@@ -90,7 +90,7 @@ function Hero({ page, tracking }: { page: LongTailPage; tracking: Record<string,
             / <span className="text-ink">{page.breadcrumbName}</span>
           </nav>
           <p className="font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-rame sm:mt-5">{page.eyebrow}</p>
-          <h1 className="mt-2 max-w-[22ch] text-balance text-[1.75rem] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[2.75rem] lg:text-[3rem] lg:leading-[1.04]">
+          <h1 className="mt-2 text-balance text-[1.5rem] font-semibold leading-[1.1] tracking-[-0.035em] text-ink sm:max-w-[22ch] sm:text-[2.75rem] sm:tracking-[-0.03em] lg:text-[3rem] lg:leading-[1.04]">
             {page.h1}
           </h1>
           <p className="mt-3 max-w-[52ch] text-[16px] leading-[1.5] text-ink-soft sm:mt-4 sm:text-[18px]">{page.valueProp}</p>
@@ -153,7 +153,7 @@ function BeforeAfter({ page }: { page: LongTailPage }) {
   const b = page.beforeAfter;
   const row = "grid grid-cols-[3.25rem_1fr] gap-3";
   return (
-    <section data-s="before-after" className="py-8 sm:py-20">
+    <section data-s="before-after" className="py-5 sm:py-20">
       <div className={container}>
         <SectionHead top={b.titleTop} bottom={b.titleBottom} lede={b.lede} />
         <div className="mt-6 grid grid-cols-1 overflow-hidden rounded-lg border border-line bg-raised sm:mt-8 md:grid-cols-2 md:divide-x md:divide-line">
@@ -187,7 +187,7 @@ function BeforeAfter({ page }: { page: LongTailPage }) {
 function HowItWorks({ page }: { page: LongTailPage }) {
   const roi = roiMonthly(page.roiExample).toLocaleString("it-IT");
   return (
-    <section data-s="how" className="bg-band py-8 sm:py-20">
+    <section data-s="how" className="bg-band py-5 sm:py-20">
       <div className={container}>
         <SectionHead top={page.stepsTitleTop} bottom={page.stepsTitleBottom} lede={page.stepsLede} />
         <div className="mt-6 grid grid-cols-1 gap-4 sm:mt-8 lg:grid-cols-12">
@@ -220,7 +220,7 @@ function HowItWorks({ page }: { page: LongTailPage }) {
 
 function UseCases({ page }: { page: LongTailPage }) {
   return (
-    <section data-s="use-cases" id="simulatore" className="scroll-mt-16 py-8 sm:py-20">
+    <section data-s="use-cases" id="simulatore" className="scroll-mt-16 py-5 sm:py-20">
       <div className={container}>
         <SectionHead top={page.useCasesTitleTop} bottom={page.useCasesTitleBottom} lede={page.useCasesLede} />
         <ul className="mt-6 divide-y divide-line rounded-lg border border-line bg-raised md:hidden">
@@ -278,7 +278,7 @@ function Faq({ page }: { page: LongTailPage }) {
     ...(page.related.extra ?? []).map((e) => ({ label: e.label, href: toPath(e.url) })),
   ];
   return (
-    <section data-s="faq" className="border-t border-line py-8 sm:py-20">
+    <section data-s="faq" className="border-t border-line py-5 sm:py-20">
       <div className={`${container} grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-10`}>
         <div className="min-w-0 lg:col-span-4">
           <h2 className="text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.025em] text-ink sm:text-[2.25rem]">Domande frequenti</h2>

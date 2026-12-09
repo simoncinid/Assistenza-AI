@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { LeadBand } from "@/components/LeadBand";
 import { JsonLd } from "@/components/JsonLd";
 import { getServiceJsonLd } from "@/lib/site";
+import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 
 export const metadata: Metadata = {
   title: "Sviluppo AI su Misura per PMI Italiane",
@@ -60,6 +61,8 @@ export default function SviluppoAiPmiPage() {
             </p>
           </div>
         </div>
+
+        <RelatedLongTail path="/servizi/sviluppo-ai-pmi" className="mt-10" />
 
         <LeadBand defaultSector="PMI" defaultNeed="Automazione PMI" title="Parliamo del tuo progetto AI" />
       </div>

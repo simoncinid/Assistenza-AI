@@ -6,6 +6,7 @@ import { LeadForm } from "@/components/LeadForm";
 import { JsonLd } from "@/components/JsonLd";
 import { getFaqJsonLd, getServiceJsonLd, HOME_FAQS, VERTICALS } from "@/lib/site";
 import { GUIDES } from "@/lib/guides";
+import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 
 const VERTICAL_ICON: Record<string, string> = {
   idraulici: "idraulici",
@@ -304,6 +305,7 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
+          <RelatedLongTail path="/" className="mt-6" />
         </div>
       </section>
 

@@ -27,6 +27,9 @@
 - [Segreteria telefonica AI per studi commercialisti](https://www.assistenza-ai.it/soluzioni/segreteria-ai-commercialisti): Smista le richieste ai collaboratori, fissa appuntamenti e non dà consulenze fiscali.
 - [Chatbot WhatsApp per studio dentistico](https://www.assistenza-ai.it/soluzioni/chatbot-whatsapp-studio-dentistico): Prenotazioni, promemoria e richiami di igiene su WhatsApp. Nessuna diagnosi; le urgenze passano allo staff.
 - [Segreteria AI per fisioterapisti](https://www.assistenza-ai.it/soluzioni/segreteria-ai-fisioterapisti): Risponde durante la seduta, raccoglie le prime visite e sposta gli appuntamenti senza indicazioni cliniche.
+- [Promemoria appuntamenti WhatsApp](https://www.assistenza-ai.it/soluzioni/promemoria-appuntamenti-whatsapp): Promemoria automatici dal tuo Google Calendar; il cliente conferma o sposta con un messaggio.
+- [Segreteria AI per ambulatori veterinari](https://www.assistenza-ai.it/soluzioni/segreteria-ai-veterinari): Prenota vaccini e controlli quando siete in visita, segnala le urgenze, niente consigli clinici.
+- [Software gestionale su misura per PMI](https://www.assistenza-ai.it/soluzioni/software-gestionale-su-misura-pmi): Solo i flussi che usi davvero (richieste, preventivi, stato lavori), collegati agli strumenti già in uso.
 
 ## Guide Pratiche (SEO / AEO / GEO)
 - [Centralino AI per idraulici e artigiani: costi reali, come funziona e quando conviene](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani)

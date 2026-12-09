@@ -142,7 +142,7 @@ export function LeadForm({
                 <label htmlFor={fid("name")} className="block text-[14px] font-medium text-ink">Nome e azienda</label>
                 <input id={fid("name")} name="name" type="text" required minLength={2} autoComplete="organization" placeholder="Es. Termoidraulica Bianchi" value={name} onChange={(e) => setName(e.target.value)} className={cInput} />
               </div>
-              <div className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div className="min-w-0">
                   <label htmlFor={fid("phone")} className="block whitespace-nowrap text-[14px] font-medium text-ink">Telefono / WhatsApp</label>
                   <input id={fid("phone")} name="phone" type="tel" required autoComplete="tel" inputMode="tel" placeholder="333 1234567" value={phone} onChange={(e) => setPhone(e.target.value)} className={cInput} />
