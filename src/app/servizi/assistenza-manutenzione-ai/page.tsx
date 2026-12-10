@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { getServiceJsonLd } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Assistenza e Manutenzione Sistemi AI per Aziende",
+  title: "Assistenza e manutenzione AI per aziende",
   description:
     "Supporto tecnico continuativo in italiano per centralini AI, chatbot WhatsApp e automazioni aziendali: monitoraggio, aggiornamenti e controllo costi.",
   alternates: { canonical: "/servizi/assistenza-manutenzione-ai" },

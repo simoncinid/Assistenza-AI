@@ -1,3 +1,4 @@
+import { CuratedLinks } from "@/components/CuratedLinks";
 import { CallAnatomyCard } from "@/components/HeroVisuals";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -9,7 +10,7 @@ import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 import { getServiceJsonLd, VERTICALS } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Centralino AI 24/7 per Artigiani, Studi e PMI",
+  title: "Centralino AI 24/7 per artigiani e PMI",
   description:
     "Segretaria AI vocale in italiano sul tuo numero attuale (*61*). Risponde in meno di 1 secondo, filtra urgenze e invia il riepilogo su WhatsApp.",
   alternates: { canonical: "/servizi/centralino-ai" },
@@ -120,6 +121,7 @@ export default function CentralinoAiPage() {
         </div>
 
         <RelatedLongTail path="/servizi/centralino-ai" className="mt-10" />
+        <CuratedLinks path="/servizi/centralino-ai" className="mt-6" />
 
         <LeadBand defaultNeed="Centralino AI" />
       </div>

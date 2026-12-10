@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { LeadBand } from "@/components/LeadBand";
-import { LIVE_LONG_TAIL_PAGES, pathOf } from "@/lib/longTail";
+import { LIVE_LONG_TAIL_PAGES, pathOf, slugOf } from "@/lib/longTail";
+import { GUIDES } from "@/lib/guides";
 import { getBreadcrumbJsonLd, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -12,6 +13,50 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/soluzioni` },
   robots: { index: true, follow: true },
 };
+
+const HUB_UPDATED = "10/12/2026";
+const HUB_ANSWER =
+  "Le soluzioni di Assistenza AI rispondono a problemi concreti di artigiani, studi e PMI: chiamate perse mentre lavori, richieste fuori orario e messaggi WhatsApp senza risposta. Ogni pagina spiega come funziona sul tuo numero attuale, a chi serve e come si attiva, con una demo gratuita di 15 minuti.";
+
+/** Una riga descrittiva per scheda, scritta per l'hub (non copiata dalle pagine figlie). */
+const HUB_LINES: Record<string, { group: "mestiere" | "whatsapp" | "costi"; line: string }> = {
+  "segreteria-ai-gommisti-carrozzerie": { group: "mestiere", line: "Per chi ha le mani sotto un'auto: richieste di gomme e preventivi raccolte senza fermare il lavoro." },
+  "segreteria-ai-fabbri-serramentisti": { group: "mestiere", line: "Sopralluoghi, urgenze e preventivi di serramenti filtrati prima che tu richiami." },
+  "segreteria-ai-commercialisti": { group: "mestiere", line: "Telefonate di clienti e scadenze smistate per lo studio, con riepilogo a fine giornata." },
+  "segreteria-ai-fisioterapisti": { group: "mestiere", line: "Risponde ai pazienti mentre sei in seduta e sposta appuntamenti, senza consigli clinici." },
+  "segreteria-ai-veterinari": { group: "mestiere", line: "Urgenze e prenotazioni dell'ambulatorio gestite anche a studio chiuso." },
+  "risponditore-automatico-whatsapp-officina": { group: "whatsapp", line: "Risposta immediata ai messaggi dei clienti dell'officina, con le informazioni essenziali raccolte." },
+  "chatbot-whatsapp-studio-dentistico": { group: "whatsapp", line: "Prenotazioni e domande frequenti dei pazienti su WhatsApp, anche la sera." },
+  "promemoria-appuntamenti-whatsapp": { group: "whatsapp", line: "Promemoria automatici per ridurre i no-show, con conferma o spostamento in un messaggio." },
+  "segreteria-telefonica-ai": { group: "costi", line: "Che cosa cambia rispetto alla segreteria classica e come si collega al numero che hai già." },
+  "quanto-costa-segretaria-ai": { group: "costi", line: "Da cosa dipende il costo e come stimare se conviene nel tuo caso." },
+  "software-gestionale-su-misura-pmi": { group: "costi", line: "Quando un gestionale su misura ha senso rispetto a un software standard." },
+};
+const GUIDE_LINES: Record<string, string> = {
+  "deviazione-chiamate-61-segreteria-ai": "Codici *61*, ##61# e *#61#: attivare, verificare e disattivare la deviazione.",
+  "come-non-perdere-chiamate-cantiere-officina": "Segreteria, SMS automatico, call center e centralino AI a confronto.",
+  "preventivi-automatici-ai-pmi-artigiani": "Dalla richiesta su WhatsApp o email alla bozza di preventivo da approvare.",
+  "segreteria-ai-vs-call-center-pmi": "Dove conviene una segreteria AI e dove resta meglio una persona.",
+  "centralino-ai-idraulici-artigiani": "Costi e funzionamento del centralino AI per chi lavora in cantiere.",
+};
+const GROUP_TITLES = { mestiere: "Segreteria e centralino per mestiere", whatsapp: "WhatsApp per prenotazioni e clienti", costi: "Costi, confronti e software" } as const;
+
+const HUB_GROUPS = [
+  ...(["mestiere", "whatsapp", "costi"] as const).map((g) => ({
+    id: g,
+    title: GROUP_TITLES[g],
+    items: LIVE_LONG_TAIL_PAGES.filter((p) => HUB_LINES[slugOf(p)]?.group === g).map((p) => ({
+      href: pathOf(p),
+      title: p.h1,
+      line: HUB_LINES[slugOf(p)].line,
+    })),
+  })),
+  {
+    id: "guide",
+    title: "Guide pratiche",
+    items: GUIDES.map((gd) => ({ href: `/guide/${gd.slug}`, title: gd.h1, line: GUIDE_LINES[gd.slug] ?? gd.metaDescription })),
+  },
+];
 
 export default function SoluzioniHubPage() {
   return (
@@ -34,18 +79,24 @@ export default function SoluzioniHubPage() {
           <p className="mt-3 max-w-[56ch] text-[16px] leading-[1.5] text-ink-soft sm:text-[18px]">
             Una pagina per ogni problema concreto: chiamate perse, richieste fuori orario, WhatsApp da gestire.
           </p>
-          <nav aria-label="Elenco soluzioni" className="mt-8 divide-y divide-line rounded-lg border border-line bg-raised">
-            {LIVE_LONG_TAIL_PAGES.map((p) => (
-              <Link key={p.url} href={pathOf(p)} className="flex min-h-14 items-center justify-between gap-3 px-4 py-4 hover:bg-surface sm:px-6">
-                <span>
-                  <span className="block font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">{p.eyebrow}</span>
-                  <span className="block text-[16px] font-semibold text-ink">{p.h1}</span>
-                  <span className="mt-0.5 block text-[14px] text-ink-soft">{p.valueProp}</span>
-                </span>
-                <span aria-hidden="true" className="shrink-0 text-rame">→</span>
-              </Link>
-            ))}
-          </nav>
+          <p className="mt-6 max-w-[62ch] text-[16px] leading-[1.55] text-ink sm:text-[17px]" data-answer="hub">{HUB_ANSWER}</p>
+          <p className="mt-2 text-[13px] text-ink-soft">Aggiornato il {HUB_UPDATED}</p>
+          {HUB_GROUPS.map((group) => (
+            <section key={group.title} aria-labelledby={`g-${group.id}`} className="mt-9">
+              <h2 id={`g-${group.id}`} className="text-[1.25rem] font-semibold tracking-[-0.02em] text-ink sm:text-[1.5rem]">{group.title}</h2>
+              <nav aria-label={group.title} className="mt-3 divide-y divide-line rounded-lg border border-line bg-raised">
+                {group.items.map((item) => (
+                  <Link key={item.href} href={item.href} className="flex min-h-14 items-center justify-between gap-3 px-4 py-4 hover:bg-surface sm:px-6">
+                    <span>
+                      <span className="block text-[16px] font-semibold text-ink">{item.title}</span>
+                      <span className="mt-0.5 block text-[14px] text-ink-soft">{item.line}</span>
+                    </span>
+                    <span aria-hidden="true" className="shrink-0 text-rame">→</span>
+                  </Link>
+                ))}
+              </nav>
+            </section>
+          ))}
         </section>
         <LeadBand />
       </div>

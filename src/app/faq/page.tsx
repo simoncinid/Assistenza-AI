@@ -1,3 +1,4 @@
+import { CuratedLinks } from "@/components/CuratedLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LeadForm } from "@/components/LeadForm";
@@ -6,7 +7,7 @@ import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 import { FAQ_GROUPS, FAQ_ITEMS, getBreadcrumbJsonLd, getFaqJsonLd } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Domande Frequenti (FAQ) su Centralino AI e Automazioni",
+  title: "FAQ: centralino AI e automazioni per PMI",
   description:
     "20 risposte chiare su funzionamento *61*, costi reali, conformità GDPR e AI Act Art. 50, integrazione WhatsApp e tempi di attivazione.",
   alternates: { canonical: "/faq" },
@@ -53,6 +54,7 @@ export default function FaqPage() {
             ))}
 
             <RelatedLongTail path="/faq" className="mt-2" />
+            <CuratedLinks path="/faq" />
 
             <div className="pt-2">
               <Link href="/guide" className="inline-flex min-h-11 items-center text-[14px] font-semibold text-rame hover:text-rame-hover">

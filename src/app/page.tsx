@@ -20,9 +20,9 @@ const VERTICAL_ICON: Record<string, string> = {
 };
 
 export const metadata: Metadata = {
-  title: { absolute: "Assistenza AI per PMI e Artigiani | Centralino AI e Automazioni" },
+  title: { absolute: "Assistenza AI: centralino AI e WhatsApp AI per PMI" },
   description:
-    "Centralino AI 24/7 sul tuo numero, WhatsApp AI e automazioni chiavi in mano per PMI, artigiani e studi italiani. Prova il simulatore interattivo.",
+    "Assistenza AI: centralino AI 24/7 sul tuo numero, WhatsApp AI e automazioni per PMI, artigiani e studi italiani. Prova il simulatore e chiedi una demo.",
   alternates: { canonical: "/" },
 };
 

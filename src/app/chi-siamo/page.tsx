@@ -6,7 +6,7 @@ import { INFO_EMAIL, SITE_NAME, VAT_NUMBER } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Chi siamo",
   description:
-    "Assistenza AI: sviluppo, configurazione e assistenza AI chiavi in mano per PMI, artigiani e studi professionali in tutta Italia.",
+    "Assistenza AI (Assistenza IA): chi siamo, cosa facciamo e come lavoriamo. Centralino AI, WhatsApp AI e sviluppo AI per PMI, artigiani e studi in Italia.",
   alternates: { canonical: "/chi-siamo" },
 };
 

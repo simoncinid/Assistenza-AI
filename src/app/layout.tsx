@@ -28,7 +28,7 @@ const ga4Id = process.env.NEXT_PUBLIC_GA4_ID || "G-VPF5GJ092Z";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Assistenza AI per PMI e Artigiani | Centralino AI e Automazioni",
+    default: "Assistenza AI: centralino AI e WhatsApp AI per PMI",
     template: "%s | Assistenza AI",
   },
   description:
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     locale: "it_IT",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Assistenza AI per PMI e Artigiani | Centralino AI e Automazioni",
+    title: "Assistenza AI: centralino AI e WhatsApp AI per PMI",
     description:
       "Centralino AI 24/7 sul tuo numero (*61*), WhatsApp AI e automazioni su misura per PMI e artigiani in Italia.",
     images: [
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Assistenza AI per PMI e Artigiani | Centralino AI e Automazioni",
+    title: "Assistenza AI: centralino AI e WhatsApp AI per PMI",
     description:
       "Centralino AI 24/7 sul tuo numero (*61*), WhatsApp AI e automazioni su misura per PMI e artigiani in Italia.",
     images: ["/og-image.png"],

@@ -202,8 +202,8 @@ export const GUIDES: GuideItem[] = [
   },
   {
     "slug": "come-non-perdere-chiamate-cantiere-officina",
-    "metaTitle": "Come non perdere chiamate in cantiere o officina: guida",
-    "metaDescription": "Perdi clienti mentre sei in cantiere o sotto un ponte in officina? Confronto pratico tra segreteria tradizionale, SMS automatico, call center e AI.",
+    "metaTitle": "Non perdere chiamate dei clienti: 4 soluzioni a confronto",
+    "metaDescription": "Non perdere chiamate dei clienti in cantiere o officina: segreteria, SMS automatico, call center e centralino AI a confronto, con costi indicativi.",
     "h1": "Come non perdere chiamate in cantiere o in officina: guida pratica per artigiani",
     "keyword": "non perdere chiamate in cantiere, gestire chiamate officina, chiamate perse artigiani, deviazione chiamata 61",
     "publishedAt": "2026-11-27",
@@ -362,7 +362,7 @@ export const GUIDES: GuideItem[] = [
   {
     "slug": "preventivi-automatici-ai-pmi-artigiani",
     "metaTitle": "Preventivi automatici con AI per PMI e artigiani: flusso",
-    "metaDescription": "Come preparare bozze di preventivi in 2 minuti con l'AI per PMI e artigiani: flusso reale da WhatsApp/email al PDF, errori da evitare e tempi di ritorno.",
+    "metaDescription": "Preventivi automatici con AI per PMI e artigiani: dalla richiesta su WhatsApp o email alla bozza PDF da approvare, con errori da evitare e tempi reali.",
     "h1": "Preventivi automatici con AI per PMI e artigiani: flusso reale e tempi di ritorno",
     "keyword": "preventivi automatici AI, automazione preventivi PMI, generare preventivi con AI artigiani, ridurre tempi preventivi",
     "publishedAt": "2026-11-27",
@@ -659,8 +659,8 @@ export const GUIDES: GuideItem[] = [
   },
   {
     "slug": "deviazione-chiamate-61-segreteria-ai",
-    "metaTitle": "Deviazione chiamate *61*: come attivarla e disattivarla",
-    "metaDescription": "Come attivare la deviazione su mancata risposta con *61*, verificarla con *#61#, disattivarla con ##61# e usarla per far rispondere una segreteria AI.",
+    "metaTitle": "##61#: come disattivare la deviazione chiamate (*61*)",
+    "metaDescription": "Come disattivare la deviazione ##61#, verificare *#61# e attivare *61* da iPhone e Android. Codici, secondi di squillo e quando serve una segreteria AI.",
     "h1": "Deviazione chiamate su mancata risposta (*61*): guida pratica",
     "keyword": "deviazione chiamate su mancata risposta",
     "publishedAt": "2026-12-07",

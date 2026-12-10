@@ -1,3 +1,4 @@
+import { CuratedLinks } from "@/components/CuratedLinks";
 import { PmiPipelineCard } from "@/components/HeroVisuals";
 import type { Metadata } from "next";
 import { LeadBand } from "@/components/LeadBand";
@@ -63,6 +64,7 @@ export default function SviluppoAiPmiPage() {
         </div>
 
         <RelatedLongTail path="/servizi/sviluppo-ai-pmi" className="mt-10" />
+        <CuratedLinks path="/servizi/sviluppo-ai-pmi" className="mt-6" />
 
         <LeadBand defaultSector="PMI" defaultNeed="Automazione PMI" title="Parliamo del tuo progetto AI" />
       </div>

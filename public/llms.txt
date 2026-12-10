@@ -36,7 +36,7 @@
 - [Come non perdere chiamate in cantiere o in officina: guida pratica per artigiani](https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina)
 - [Preventivi automatici con AI per PMI e artigiani: flusso reale e tempi di ritorno](https://www.assistenza-ai.it/guide/preventivi-automatici-ai-pmi-artigiani)
 - [Segreteria AI vs call center esterno per PMI italiane: confronto costi e conversioni](https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi)
-- [Deviazione chiamate *61*: come attivarla e disattivarla](https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai)
+- [Deviazione chiamate: attivare *61* e disattivare con ##61#](https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai)
 
 ## Strumenti Interattivi, FAQ e Contatti
 - [Simulatore Centralino AI e Calcolatore ROI](https://www.assistenza-ai.it/): Demo interattive gratuite senza registrazione in home page.

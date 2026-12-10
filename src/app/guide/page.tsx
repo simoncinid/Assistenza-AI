@@ -7,7 +7,7 @@ import { GUIDES } from "@/lib/guides";
 import { getBreadcrumbJsonLd, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Guide Pratiche su Centralino AI e Automazioni PMI",
+  title: "Guide pratiche su centralino AI e PMI",
   description:
     "Guide operative in italiano per artigiani e PMI: costi reali del centralino AI, deviazione *61*, preventivi automatici e confronto con i call center.",
   alternates: { canonical: "/guide" },

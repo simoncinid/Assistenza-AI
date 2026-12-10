@@ -1052,9 +1052,9 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
     url: "https://www.assistenza-ai.it/soluzioni/segreteria-ai-fisioterapisti",
     keyword: "segreteria AI per fisioterapisti",
     intent: "commerciale",
-    title: "Segreteria AI per fisioterapisti e centri di fisioterapia",
+    title: "Segreteria per fisioterapisti: risponde anche in seduta",
     metaDescription:
-      "Rispondi ai pazienti anche in seduta: la segreteria AI raccoglie le richieste di prima visita, sposta gli appuntamenti e non dà indicazioni cliniche.",
+      "Segreteria per fisioterapisti: risponde ai pazienti anche in seduta, raccoglie richieste di prima visita e sposta appuntamenti, senza consigli clinici.",
     eyebrow: "Segreteria AI · Fisioterapisti",
     h1: "Segreteria AI per fisioterapisti: rispondi anche mentre sei in seduta",
     valueProp: "Risponde in seduta, raccoglie le prime visite e non dà indicazioni cliniche.",

@@ -1,3 +1,4 @@
+import { CuratedLinks } from "@/components/CuratedLinks";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -335,6 +336,9 @@ export default async function LongTailLandingPage({ params }: Props) {
       <HowItWorks page={page} />
       <UseCases page={page} />
       <Faq page={page} />
+      <div className={`${container} pb-8`}>
+        <CuratedLinks path={path} />
+      </div>
       <LeadBand
         layout="flush"
         defaultSector={page.formSector}

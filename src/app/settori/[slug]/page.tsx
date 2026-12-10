@@ -1,3 +1,4 @@
+import { CuratedLinks } from "@/components/CuratedLinks";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -135,6 +136,7 @@ export default async function VerticalPage({
         </section>
 
         <RelatedLongTail path={`/settori/${vertical.slug}`} className="mt-6" />
+        <CuratedLinks path={`/settori/${vertical.slug}`} className="mt-6" />
 
         {/* FAQ + Form (G-08: blocco chiusura nella colonna FAQ + form sticky) */}
         <div id="richiedi-demo" className="mt-14 grid scroll-mt-24 grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start">
