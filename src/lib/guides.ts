@@ -1,4 +1,4 @@
-import { SITE_NAME, SITE_URL, type FaqItem } from "./site";
+import { SITE_NAME, SITE_URL, toIsoRome, type FaqItem } from "./site";
 
 export type GuideBlock =
   | { type: "p"; text: string }
@@ -24,6 +24,9 @@ export interface GuideItem {
   sections: GuideSection[];
   faqs: FaqItem[];
   relatedPaths: string[];
+  /** Preselezione del form lead. */
+  defaultSector?: string;
+  defaultNeed?: string;
 }
 
 export const GUIDES: GuideItem[] = [
@@ -832,6 +835,165 @@ export const GUIDES: GuideItem[] = [
       "/faq",
       "/#simulatore"
     ]
+  },
+  {
+    "slug": "messaggio-segreteria-telefonica-professionale",
+    "metaTitle": "Messaggio segreteria telefonica professionale: 12 esempi",
+    "metaDescription": "12 messaggi di segreteria telefonica professionale pronti da copiare per artigiani, officine e studi, più quando conviene passare a una segreteria AI.",
+    "h1": "Messaggio di segreteria telefonica professionale: 12 esempi pronti da copiare",
+    "keyword": "messaggio segreteria telefonica professionale",
+    "publishedAt": "2026-12-10",
+    "readingTime": "6 min",
+    "inBreve": "Un messaggio di segreteria telefonica professionale dice chi sei, quando sei raggiungibile e cosa lasciare: nome, motivo e numero, e quando richiamerai. Qui trovi 12 esempi pronti da copiare per artigiani, officine e studi, più le regole per tenerli brevi e quando conviene far rispondere una segreteria AI.",
+    "sections": [
+      {
+        "heading": "Regole in 5 punti",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Durata: tieni il messaggio breve, sotto i 20 secondi.",
+              "Orari: di' quando sei raggiungibile, se il messaggio vale anche fuori orario o per le ferie.",
+              "Richiamo: spiega cosa lasciare (nome, motivo e numero) e quando richiamerai.",
+              "Nessun dato personale: non chiedere dati sensibili; bastano quelli per richiamare.",
+              "Tono: presentati con il nome dell'attività e un tono professionale e chiaro."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "12 esempi pronti da copiare",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sostituisci [nome attività], [data] e [giorni e orari] con i tuoi dati."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Per chi",
+              "Messaggio"
+            ],
+            "rows": [
+              [
+                "Idraulico",
+                "Buongiorno, avete chiamato [nome attività], idraulico. In questo momento sono su un intervento e non posso rispondere. Lasciate nome, numero, comune e il tipo di guasto: vi richiamo appena possibile."
+              ],
+              [
+                "Elettricista",
+                "Buongiorno, sono [nome attività], elettricista. Al momento non posso rispondere. Lasciate nome, numero e di cosa avete bisogno: un guasto, un impianto nuovo o un preventivo. Vi richiamo appena possibile."
+              ],
+              [
+                "Officina",
+                "Buongiorno, avete chiamato l'officina [nome]. Siamo al lavoro sulle auto e non possiamo rispondere. Lasciate nome, numero, targa e il motivo della chiamata: vi richiamo appena possibile."
+              ],
+              [
+                "Gommista",
+                "Buongiorno, avete chiamato [nome attività], gommista. Siamo occupati in officina. Lasciate nome, numero, misura delle gomme se la conoscete e quando volete passare: vi richiamo appena possibile."
+              ],
+              [
+                "Caldaista",
+                "Buongiorno, avete chiamato [nome attività], assistenza caldaie. In questo momento non posso rispondere. Lasciate nome, numero, comune e marca della caldaia: vi richiamo appena possibile. Per fughe di gas chiamate il numero di pronto intervento del vostro fornitore."
+              ],
+              [
+                "Impresa edile",
+                "Buongiorno, avete chiamato [nome impresa]. Siamo in cantiere e non possiamo rispondere. Lasciate nome, numero, comune e il tipo di lavoro che vi serve: vi richiamo appena possibile."
+              ],
+              [
+                "Studio medico",
+                "Buongiorno, avete chiamato lo studio medico [nome]. In questo momento non possiamo rispondere. Lasciate nome, numero e motivo della chiamata: vi richiameremo appena possibile."
+              ],
+              [
+                "Studio dentistico",
+                "Buongiorno, avete chiamato lo studio dentistico [nome]. In questo momento siamo con un paziente. Lasciate nome, numero e se si tratta di una prima visita, un controllo o uno spostamento: vi richiameremo appena possibile."
+              ],
+              [
+                "Commercialista",
+                "Buongiorno, avete chiamato lo studio [nome]. In questo momento non possiamo rispondere. Lasciate nome, numero e l'argomento della richiesta: vi richiameremo appena possibile."
+              ],
+              [
+                "Ufficio chiuso / ferie",
+                "Buongiorno, [nome attività] è chiuso per ferie fino al [data]. Lasciate nome e numero: vi richiameremo al rientro."
+              ],
+              [
+                "Fuori orario",
+                "Buongiorno, [nome attività] è chiuso. Siamo aperti [giorni e orari]. Lasciate nome, numero e motivo della chiamata: vi richiameremo alla riapertura."
+              ],
+              [
+                "Urgenze",
+                "Buongiorno, avete chiamato [nome attività]. Al momento non posso rispondere. Se si tratta di un'urgenza, lasciate nome, numero e comune e ditelo chiaramente nel messaggio: vi richiamo con priorità."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Messaggio di segreteria telefonica per uno studio medico: esempi pronti",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un messaggio di segreteria telefonica per uno studio medico deve dire nome dello studio, orari, cosa fare se la richiesta è urgente e quando il paziente verrà richiamato. Evita di chiedere dettagli clinici in segreteria. Se molti pazienti riattaccano senza lasciare messaggi, una segreteria AI può rispondere e raccogliere solo i dati per fissare l'appuntamento."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Orario di apertura: «Buongiorno, avete chiamato lo studio medico [nome]. In questo momento non possiamo rispondere. Lasciate nome, numero e motivo della chiamata: vi richiameremo appena possibile.»",
+              "Fuori orario: «Buongiorno, lo studio medico [nome] è chiuso. Siamo aperti [giorni e orari]. Lasciate nome e numero: vi richiameremo alla riapertura. Per le urgenze rivolgetevi al servizio di continuità assistenziale o, in caso di emergenza, al 112.»",
+              "Chiusura per ferie: «Buongiorno, lo studio medico [nome] è chiuso per ferie fino al [data]. Lasciate nome e numero: vi richiameremo al rientro.»"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Per la segreteria degli studi medici e dentistici: [Segreteria AI per studi medici e dentistici](/settori/studi-medici-dentistici)."
+          }
+        ]
+      },
+      {
+        "heading": "Quando un messaggio non basta",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un messaggio registrato non raccoglie dati se il cliente riattacca senza parlare. Una segreteria AI risponde alla chiamata quando non puoi farlo, chiede il motivo e ti invia un riepilogo su WhatsApp o email, sul tuo numero attuale. Come funziona: [Segreteria telefonica AI](/soluzioni/segreteria-telefonica-ai)."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Cosa deve dire un buon messaggio di segreteria?",
+        "answer": "Nome dell'attività, orari, cosa fare (lasciare nome, motivo e numero) e quando verrà richiamato. Brevi, sotto i 20 secondi."
+      },
+      {
+        "question": "Meglio un messaggio registrato o una segreteria AI?",
+        "answer": "Il messaggio registrato non raccoglie dati: molti clienti riattaccano. Una segreteria AI risponde e raccoglie il motivo: vedi la pagina «Segreteria telefonica AI» su assistenza-ai.it/soluzioni/segreteria-telefonica-ai."
+      },
+      {
+        "question": "Posso usare gli esempi così come sono?",
+        "answer": "Sì, adattando nome dell'attività e orari. Gli esempi non contengono dati personali."
+      },
+      {
+        "question": "Come lo imposto sul telefono?",
+        "answer": "Dipende da operatore e telefono; la deviazione su mancata risposta è spiegata nella guida alla deviazione chiamate di questo sito."
+      },
+      {
+        "question": "Cosa deve dire la segreteria di uno studio medico?",
+        "answer": "Nome dello studio, orari, come lasciare nome e numero e quando aspettarsi la richiamata. Meglio non chiedere sintomi o dettagli clinici: bastano i dati per richiamare."
+      },
+      {
+        "question": "Cosa dire ai pazienti per le urgenze?",
+        "answer": "Indicare il servizio di continuità assistenziale (guardia medica) e, per le emergenze, il 112. Non promettere un richiamo immediato se lo studio è chiuso."
+      }
+    ],
+    "relatedPaths": [
+      "/soluzioni/segreteria-telefonica-ai",
+      "/guide/deviazione-chiamate-61-segreteria-ai",
+      "/guide/come-non-perdere-chiamate-cantiere-officina",
+      "/settori/studi-medici-dentistici"
+    ],
+    "defaultSector": "Artigiano",
+    "defaultNeed": "Centralino AI"
   }
 ];
 
@@ -846,8 +1008,9 @@ export function getArticleJsonLd(guide: GuideItem) {
     headline: guide.h1,
     description: guide.metaDescription,
     inLanguage: "it-IT",
-    datePublished: guide.publishedAt,
-    dateModified: guide.updatedAt ?? guide.publishedAt,
+    image: [`${SITE_URL}/og-image.png`],
+    datePublished: toIsoRome(guide.publishedAt),
+    dateModified: toIsoRome(guide.updatedAt ?? guide.publishedAt),
     mainEntityOfPage: `${SITE_URL}/guide/${guide.slug}`,
     author: {
       "@type": "Organization",

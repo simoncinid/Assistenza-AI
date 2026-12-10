@@ -64,6 +64,19 @@ const toneClass: Record<TagTone, string> = {
 const container = "mx-auto max-w-[72rem] px-4 sm:px-6";
 const h2Class = "max-w-[20ch] text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.025em] text-ink sm:text-[2.25rem]";
 
+function renderInline(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, idx) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!m) return <span key={idx}>{part}</span>;
+    return (
+      <Link key={idx} href={m[2]} className="font-medium text-rame underline decoration-rame/40 underline-offset-2 hover:text-rame-hover">
+        {m[1]}
+      </Link>
+    );
+  });
+}
+
 function SectionHead({ top, bottom, lede }: { top: string; bottom: string; lede: string }) {
   return (
     <div className="grid grid-cols-1 gap-3 lg:grid-cols-[1fr_minmax(0,420px)] lg:items-end lg:gap-10">
@@ -277,6 +290,27 @@ function UseCases({ page }: { page: LongTailPage }) {
   );
 }
 
+function Topic({ page }: { page: LongTailPage }) {
+  const x = page.topic;
+  if (!x) return null;
+  return (
+    <section data-s="topic" className="border-t border-line py-8 sm:py-14">
+      <div className={container}>
+        <h2 className="text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.025em] text-ink sm:text-[2.25rem]">{x.heading}</h2>
+        <p className="mt-3 max-w-[68ch] text-[16px] leading-[1.55] text-ink-soft">{renderInline(x.answer)}</p>
+        <ul className="mt-4 space-y-2 text-[15px] leading-[1.55] text-ink-soft">
+          {x.items.map((it) => (
+            <li key={it.label}>
+              <span className="font-semibold text-ink">{it.label}:</span> {renderInline(it.text)}
+            </li>
+          ))}
+        </ul>
+        {x.after && <p className="mt-4 text-[15px] leading-[1.55] text-ink-soft">{x.after}</p>}
+      </div>
+    </section>
+  );
+}
+
 function Comparison({ page }: { page: LongTailPage }) {
   const c = page.comparison;
   if (!c) return null;
@@ -375,6 +409,7 @@ export default async function LongTailLandingPage({ params }: Props) {
       <BeforeAfter page={page} />
       <HowItWorks page={page} />
       <UseCases page={page} />
+      <Topic page={page} />
       <Comparison page={page} />
       <Faq page={page} />
       <div className={`${container} pb-8`}>

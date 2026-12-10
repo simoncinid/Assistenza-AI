@@ -8,9 +8,21 @@ const G61 = "/guide/deviazione-chiamate-61-segreteria-ai";
 const GCANT = "/guide/come-non-perdere-chiamate-cantiere-officina";
 const GPREV = "/guide/preventivi-automatici-ai-pmi-artigiani";
 const GCALL = "/guide/segreteria-ai-vs-call-center-pmi";
+const GMESS = "/guide/messaggio-segreteria-telefonica-professionale";
+const WMESS = "/soluzioni/messaggio-automatico-chiamata-persa-whatsapp";
 const S = "/soluzioni/";
 
 export const CURATED_LINKS: Record<string, CuratedLink[]> = {
+  "/guide/come-non-perdere-chiamate-cantiere-officina": [
+    { href: GMESS, label: "12 esempi di messaggio di segreteria telefonica professionale da copiare" },
+    { href: WMESS, label: "Messaggio automatico su WhatsApp dopo una chiamata persa" },
+    { href: G61, label: "Codici *61* e ##61#: attivare e disattivare la deviazione" },
+  ],
+  "/guide/deviazione-chiamate-61-segreteria-ai": [
+    { href: GMESS, label: "Cosa far dire alla segreteria: esempi di messaggio professionale" },
+    { href: `${S}segreteria-telefonica-ai`, label: "Segreteria telefonica AI sul tuo numero" },
+    { href: GCANT, label: "Quattro soluzioni per non perdere le chiamate dei clienti" },
+  ],
   "/servizi/centralino-ai": [
     { href: G61, label: "Guida ai codici: attivare *61* e disattivare la deviazione con ##61#" },
     { href: GCANT, label: "Quattro modi per non perdere le chiamate dei clienti, a confronto" },
@@ -45,6 +57,7 @@ export const CURATED_LINKS: Record<string, CuratedLink[]> = {
     { href: `${S}segreteria-ai-fisioterapisti`, label: "Segreteria per fisioterapisti che risponde anche in seduta" },
     { href: `${S}chatbot-whatsapp-studio-dentistico`, label: "Chatbot WhatsApp per lo studio dentistico" },
     { href: `${S}promemoria-appuntamenti-whatsapp`, label: "Promemoria appuntamenti WhatsApp contro i no-show" },
+    { href: GMESS, label: "Messaggio di segreteria per uno studio medico: esempi pronti" },
   ],
   [`${S}segreteria-ai-gommisti-carrozzerie`]: [
     { href: GCANT, label: "Guida: gestire le chiamate quando sei sotto un ponte" },
@@ -65,6 +78,7 @@ export const CURATED_LINKS: Record<string, CuratedLink[]> = {
     { href: G61, label: "Come attivare e disattivare la deviazione chiamate" },
     { href: `${S}quanto-costa-segretaria-ai`, label: "Quanto costa una segretaria AI" },
     { href: GCALL, label: "Confronto con un call center esterno" },
+    { href: GMESS, label: "Testi pronti: 12 esempi di messaggio di segreteria telefonica professionale" },
   ],
   [`${S}segreteria-ai-fabbri-serramentisti`]: [
     { href: GCANT, label: "Guida alle chiamate perse in cantiere" },

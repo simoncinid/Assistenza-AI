@@ -700,6 +700,16 @@ export function getOrganizationJsonLd() {
   };
 }
 
+/** AAAA-MM-GG -> datetime ISO con offset di Europe/Rome (CET +01:00, CEST +02:00). Ora fissa 09:00. */
+export function toIsoRome(date: string): string {
+  if (/T/.test(date)) return date;
+  const noon = new Date(`${date}T12:00:00Z`);
+  const tz = new Intl.DateTimeFormat("en-US", { timeZone: "Europe/Rome", timeZoneName: "shortOffset" }).formatToParts(noon).find((x) => x.type === "timeZoneName")?.value ?? "GMT+1";
+  const m = tz.match(/GMT([+-])(\d+)/);
+  const off = m ? `${m[1]}${m[2].padStart(2, "0")}:00` : "+01:00";
+  return `${date}T09:00:00${off}`;
+}
+
 export function getWebPageJsonLd({ name, url, dateModified }: { name: string; url: string; dateModified: string }) {
   return {
     "@context": "https://schema.org",
@@ -707,7 +717,7 @@ export function getWebPageJsonLd({ name, url, dateModified }: { name: string; ur
     name,
     url: url.startsWith("http") ? url : `${SITE_URL}${url}`,
     inLanguage: "it-IT",
-    dateModified,
+    dateModified: toIsoRome(dateModified),
     isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
   };
 }
@@ -821,4 +831,6 @@ export const LINK_LABELS: Record<string, string> = {
   "/soluzioni/promemoria-appuntamenti-whatsapp": "Promemoria appuntamenti WhatsApp",
   "/soluzioni/segreteria-ai-veterinari": "Segreteria AI per ambulatori veterinari",
   "/soluzioni/software-gestionale-su-misura-pmi": "Software gestionale su misura per PMI",
+  "/guide/messaggio-segreteria-telefonica-professionale": "Messaggio di segreteria telefonica professionale: 12 esempi",
+  "/soluzioni/messaggio-automatico-chiamata-persa-whatsapp": "Messaggio automatico su WhatsApp dopo una chiamata persa",
 };

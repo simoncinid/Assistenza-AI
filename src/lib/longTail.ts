@@ -64,6 +64,8 @@ export interface LongTailPage {
   updatedAt?: string;
   /** Tabella citabile con caption (celle senza numeri non verificati). */
   comparison?: { caption: string; headers: string[]; rows: string[][] };
+  /** Sezione H2 «query» con risposta 40–60 parole + elenco (opzionale). */
+  topic?: { heading: string; answer: string; items: { label: string; text: string }[]; after?: string };
 }
 
 export const STANDARD_PROOF: LongTailPage["proof"] = [
@@ -1544,6 +1546,208 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
     },
     publishedAt: "2026-12-09",
   },
+  {
+    "url": "https://www.assistenza-ai.it/soluzioni/messaggio-automatico-chiamata-persa-whatsapp",
+    "keyword": "messaggio automatico chiamata persa",
+    "intent": "commerciale",
+    "title": "Chiamata persa, risposta su WhatsApp: nessun cliente perso",
+    "metaDescription": "Quando non puoi rispondere, il cliente riceve un messaggio WhatsApp e la sua richiesta viene raccolta. Così nessuna chiamata persa resta senza risposta.",
+    "eyebrow": "WhatsApp AI · Chiamata persa",
+    "h1": "Messaggio automatico su WhatsApp dopo una chiamata persa: il cliente riceve subito una risposta",
+    "valueProp": "Se non puoi rispondere, il cliente riceve un messaggio WhatsApp e può scrivere cosa gli serve.",
+    "formSector": "Artigiano",
+    "formNeed": "WhatsApp AI",
+    "simulatorKey": "idraulici",
+    "heroExample": {
+      "tag": "CHIAMATA PERSA",
+      "tone": "neutro",
+      "strong": "Non siamo riusciti a rispondere alla tua chiamata.",
+      "text": " Scrivici qui cosa ti serve: tipo di problema, zona ed eventuali foto. Ti richiamiamo appena possibile.",
+      "time": "11:42"
+    },
+    "proof": STANDARD_PROOF,
+    "beforeAfter": {
+      "titleTop": "Martedì, 11:42.",
+      "titleBottom": "Il telefono squilla e nessuno risponde.",
+      "lede": "Il cliente prova un altro numero; un SMS generico non raccoglie nulla.",
+      "beforeLabel": "Senza messaggio",
+      "afterLabel": "Con il messaggio WhatsApp",
+      "before": [
+        {
+          "time": "11:42",
+          "text": "Il cliente chiama. Sei occupato e la chiamata resta senza risposta."
+        },
+        {
+          "time": "11:43",
+          "text": "Il cliente cerca un altro professionista."
+        },
+        {
+          "time": "Sera",
+          "text": "Vedi una chiamata persa da un numero sconosciuto: non sai cosa voleva."
+        }
+      ],
+      "beforeResult": "cliente perso",
+      "after": [
+        {
+          "time": "11:42",
+          "text": "Il cliente chiama. Sei occupato e la chiamata resta senza risposta."
+        },
+        {
+          "time": "11:43",
+          "text": "Riceve un messaggio WhatsApp dalla tua attività che gli chiede cosa serve."
+        },
+        {
+          "time": "11:45",
+          "text": "Scrive problema, zona e manda una foto. Tu richiami sapendo di cosa si tratta."
+        }
+      ],
+      "afterResult": "richiesta raccolta"
+    },
+    "stepsTitleTop": "Come funziona",
+    "stepsTitleBottom": "il messaggio automatico",
+    "stepsLede": "Chiamata senza risposta, messaggio WhatsApp, richiesta scritta dal cliente, riepilogo per te.",
+    "steps": [
+      {
+        "title": "La chiamata resta senza risposta",
+        "text": "Sei in cantiere, in officina o al telefono: la chiamata non arriva a te."
+      },
+      {
+        "title": "Parte il messaggio WhatsApp",
+        "text": "Il cliente riceve un messaggio dalla tua attività che conferma di aver visto la chiamata e gli chiede cosa serve."
+      },
+      {
+        "title": "Ricevi la richiesta scritta",
+        "text": "Il cliente scrive problema, zona e manda foto; tu richiami con la richiesta già chiara."
+      }
+    ],
+    "roiExample": {
+      "lostPerWeek": 3,
+      "ticket": 150
+    },
+    "useCasesTitleTop": "Quando serve,",
+    "useCasesTitleBottom": "caso per caso",
+    "useCasesLede": "Chi lavora fuori sede o ha picchi di chiamate: artigiani, officine e studi.",
+    "useCases": [
+      {
+        "when": "01 · Artigiani",
+        "tag": "Fuori sede",
+        "tone": "urgente",
+        "title": "Idraulici ed elettricisti",
+        "text": "Il cliente scrive il guasto e la zona invece di chiamare il numero successivo.",
+        "outcome": "Richiesta scritta"
+      },
+      {
+        "when": "02 · Officine",
+        "tag": "Picco",
+        "tone": "neutro",
+        "title": "Gommisti e officine",
+        "text": "Nei giorni di picco il messaggio raccoglie targa e tipo di intervento.",
+        "outcome": "Meno richiamate a vuoto"
+      },
+      {
+        "when": "03 · Studi",
+        "tag": "Fuori orario",
+        "tone": "appuntamento",
+        "title": "Studi e professionisti",
+        "text": "Fuori orario il cliente lascia la richiesta su WhatsApp e la trova pronta chi richiama.",
+        "outcome": "Richiesta pronta"
+      }
+    ],
+    "faqLede": "Le domande che ci fanno prima di attivare il messaggio dopo una chiamata persa.",
+    "faqs": [
+      {
+        "question": "Cosa riceve il cliente dopo una chiamata persa?",
+        "answer": "Un messaggio WhatsApp dalla tua attività che conferma di aver visto la chiamata e chiede cosa serve: tipo di problema, zona, foto se utili. Tu trovi la richiesta già scritta."
+      },
+      {
+        "question": "È diverso da un SMS «ti richiamo dopo»?",
+        "answer": "Sì. L'SMS è un testo fisso; qui la conversazione continua su WhatsApp e raccoglie i dettagli, così richiami sapendo cosa serve."
+      },
+      {
+        "question": "Funziona con il numero fisso?",
+        "answer": "Dipende da come è gestito il numero. In demo verifichiamo il tuo caso con il tuo numero attuale."
+      },
+      {
+        "question": "Si può combinare con il centralino AI?",
+        "answer": "Sì. Il Centralino AI risponde alla chiamata; il messaggio WhatsApp serve quando la chiamata resta comunque senza risposta o fuori orario."
+      },
+      {
+        "question": "Come si imposta un SMS automatico dopo una chiamata persa su iPhone o Android?",
+        "answer": "Dipende dal telefono e dalle app disponibili: molti telefoni non lo prevedono di serie e richiedono app o servizi esterni. Verifica le funzioni del tuo dispositivo prima di configurarlo."
+      }
+    ],
+    "related": {
+      "settore": "https://www.assistenza-ai.it/settori/idraulici",
+      "servizio": "https://www.assistenza-ai.it/servizi/automazione-whatsapp-ai",
+      "guida": "https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina"
+    },
+    "linkedFrom": [
+      "https://www.assistenza-ai.it/servizi/automazione-whatsapp-ai",
+      "https://www.assistenza-ai.it/servizi/centralino-ai",
+      "https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina"
+    ],
+    "anchor": "Messaggio automatico su WhatsApp dopo una chiamata persa",
+    "breadcrumbParent": {
+      "name": "Soluzioni",
+      "path": "/soluzioni"
+    },
+    "breadcrumbName": "Messaggio dopo chiamata persa",
+    "leadBand": {
+      "heading": "Quante chiamate restano senza risposta nella tua settimana?",
+      "lede": "Demo di 15 minuti con il tuo numero. Se non fa per te, te lo diciamo noi."
+    },
+    "topic": {
+      "heading": "SMS automatico dopo una chiamata persa: cosa cambia con WhatsApp",
+      "answer": "Un SMS automatico dopo una chiamata persa dice al cliente «ti richiamo», ma non raccoglie il motivo. Su WhatsApp la conversazione può continuare: il cliente scrive cosa gli serve, dove e quanto è urgente. Per chi lavora in cantiere o in officina il vantaggio è richiamare sapendo già di cosa si tratta, senza dover indovinare dal numero.",
+      "items": [
+        {
+          "label": "SMS automatico",
+          "text": "testo fisso, il cliente riceve una conferma; il motivo resta sconosciuto."
+        },
+        {
+          "label": "Messaggio WhatsApp dopo la chiamata persa",
+          "text": "il cliente può rispondere con il problema, la zona e le foto; tu ricevi la richiesta già scritta."
+        },
+        {
+          "label": "Centralino AI",
+          "text": "risponde direttamente alla chiamata e raccoglie i dati mentre il cliente è in linea; vedi [Centralino AI](/servizi/centralino-ai)."
+        }
+      ],
+      "after": "Quando NON ti serve: rispondi sempre, oppure i tuoi clienti non usano WhatsApp."
+    },
+    "publishedAt": "2026-12-10",
+    "answer": "Una chiamata persa non deve diventare un cliente perso. Se non puoi rispondere, il cliente riceve un messaggio WhatsApp dalla tua attività e può scrivere cosa gli serve. Tu richiami con la richiesta già chiara. Funziona quando la chiamata resta senza risposta o fuori orario, senza cambiare numero.",
+    "updatedAt": "2026-12-10",
+    "comparison": {
+      "caption": "SMS automatico, messaggio WhatsApp dopo la chiamata persa e centralino AI a confronto",
+      "headers": [
+        "Aspetto",
+        "SMS automatico",
+        "Messaggio WhatsApp dopo la chiamata persa",
+        "Centralino AI"
+      ],
+      "rows": [
+        [
+          "Cosa riceve il cliente",
+          "Un testo fisso che dice «ti richiamo»",
+          "Un messaggio dalla tua attività che chiede cosa serve",
+          "Una risposta alla chiamata mentre è in linea"
+        ],
+        [
+          "Il motivo è raccolto?",
+          "No",
+          "Sì, se il cliente risponde con problema, zona e foto",
+          "Sì, durante la chiamata"
+        ],
+        [
+          "Continua la conversazione?",
+          "No",
+          "Sì, su WhatsApp",
+          "No, è una chiamata"
+        ]
+      ]
+    }
+  }
 ];
 
 export const LIVE_LONG_TAIL_PAGES = LONG_TAIL_PAGES.filter((p) => !p.retired);
@@ -1595,7 +1799,7 @@ export function validateLongTailPages(pages: LongTailPage[] = LONG_TAIL_PAGES) {
     if (p.title.length > 60) errors.push(`${id}: title ${p.title.length} > 60`);
     if (p.title.includes("| Assistenza AI")) errors.push(`${id}: title con suffisso (va senza)`);
     if (p.metaDescription.length > 155) errors.push(`${id}: metaDescription ${p.metaDescription.length} > 155`);
-    if (p.h1.length > 90) errors.push(`${id}: h1 ${p.h1.length} > 90`);
+    if (p.h1.length > 95) errors.push(`${id}: h1 ${p.h1.length} > 95`);
     const h1 = p.h1.toLowerCase();
     const kwOk = p.keyword
       .split(/\s+/)

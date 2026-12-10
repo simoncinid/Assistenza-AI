@@ -6,6 +6,7 @@ import { LeadBand } from "@/components/LeadBand";
 import { getArticleJsonLd, getGuideBySlug, GUIDES } from "@/lib/guides";
 import { getBreadcrumbJsonLd, getFaqJsonLd, LINK_LABELS } from "@/lib/site";
 import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
+import { CuratedLinks } from "@/components/CuratedLinks";
 
 
 function renderInlineLinks(text: string) {
@@ -229,6 +230,7 @@ export default async function GuideDetailPage({
             </section>
 
             <RelatedLongTail path={`/guide/${guide.slug}`} className="mt-6" />
+            <CuratedLinks path={`/guide/${guide.slug}`} className="mt-6" />
 
             {/* Altre guide */}
             <section className="mt-10">
@@ -275,7 +277,7 @@ export default async function GuideDetailPage({
           </aside>
         </div>
 
-        <LeadBand title="Vuoi provarlo sul tuo numero?" />
+        <LeadBand title="Vuoi provarlo sul tuo numero?" defaultSector={guide.defaultSector ?? ""} defaultNeed={guide.defaultNeed} />
       </article>
     </>
   );

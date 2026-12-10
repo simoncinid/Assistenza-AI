@@ -91,4 +91,6 @@ Area servita: Italia (lingua italiana).
 - [FAQ: centralino AI e automazioni per PMI | Assistenza AI](https://www.assistenza-ai.it/faq) (aggiornata il 10/12/2026)
 - [Chi siamo | Assistenza AI](https://www.assistenza-ai.it/chi-siamo) (aggiornata il 10/12/2026)
 - [Contatti e Demo Gratuita | Assistenza AI](https://www.assistenza-ai.it/contatti) (aggiornata il 27/11/2026)
+- [Messaggio segreteria telefonica professionale: 12 esempi](https://www.assistenza-ai.it/guide/messaggio-segreteria-telefonica-professionale) (aggiornata il 10/12/2026)
+- [Chiamata persa, risposta su WhatsApp: nessun cliente perso](https://www.assistenza-ai.it/soluzioni/messaggio-automatico-chiamata-persa-whatsapp) (aggiornata il 10/12/2026)
 <!-- sitemap-index:end -->
