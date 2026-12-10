@@ -7,7 +7,7 @@ import { RoiCalculator } from "@/components/RoiCalculator";
 import { LeadBand } from "@/components/LeadBand";
 import { JsonLd } from "@/components/JsonLd";
 import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
-import { getServiceJsonLd, VERTICALS } from "@/lib/site";
+import { getServiceJsonLd, getWebPageJsonLd, VERTICALS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Centralino AI 24/7 per artigiani e PMI",
@@ -19,6 +19,7 @@ export const metadata: Metadata = {
 export default function CentralinoAiPage() {
   return (
     <>
+      <JsonLd data={getWebPageJsonLd({ name: "Centralino AI 24/7 per artigiani e PMI", url: "/servizi/centralino-ai", dateModified: "2026-12-10" })} />
       <JsonLd
         data={getServiceJsonLd({
           name: "Centralino AI 24/7 per PMI e Artigiani",
@@ -36,9 +37,10 @@ export default function CentralinoAiPage() {
         <h1 className="mt-2 max-w-[24ch] text-balance font-sans text-[2.125rem] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-5xl">
           Il centralino AI che risponde al tuo numero quando lavori
         </h1>
-        <p className="mt-4 max-w-[65ch] text-[17px] leading-[1.55] text-ink-soft">
-          Mantieni il tuo numero fisso o cellulare: grazie alla deviazione su mancata risposta (<span className="font-mono text-[15px] text-ink">*61*</span>), l&apos;assistente risponde solo quando non puoi farlo tu, raccoglie i dati del cliente e ti invia la scheda ordinata su WhatsApp.
+        <p data-answer="geo" className="mt-4 max-w-[65ch] text-[17px] leading-[1.55] text-ink-soft">
+          Un centralino AI è un assistente telefonico che risponde al tuo numero esistente quando non puoi farlo: capisce la richiesta in italiano, filtra le urgenze e ti invia il riepilogo su WhatsApp o email. Si attiva con la deviazione su mancata risposta, senza cambiare numero e senza apparecchi.
         </p>
+        <p className="mt-2 text-[13px] text-ink-soft">Aggiornato il 10/12/2026</p>
           </div>
           <div className="min-w-0 lg:col-span-5">
             <CallAnatomyCard />
@@ -68,6 +70,33 @@ export default function CentralinoAiPage() {
               Dichiara subito di essere un assistente virtuale (AI Act Art. 50) e tratta i dati nel rispetto del GDPR con conservazione controllata.
             </p>
           </div>
+        </div>
+
+        <div className="mt-12 overflow-x-auto rounded-lg border border-line bg-raised">
+          <table className="w-full min-w-[32rem] border-collapse text-left text-[14px]">
+            <caption className="px-4 py-3 text-left text-[15px] font-semibold text-ink">Quando risponde il centralino AI</caption>
+            <thead className="border-y border-line bg-surface">
+              <tr>
+                <th scope="col" className="px-4 py-3 font-semibold text-ink">Situazione</th>
+                <th scope="col" className="px-4 py-3 font-semibold text-ink">Chi risponde</th>
+                <th scope="col" className="px-4 py-3 font-semibold text-ink">Deviazione</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {[
+                ["Sei libero e rispondi", "Tu, come sempre", "Nessuna"],
+                ["Non rispondi entro alcuni secondi", "Il centralino AI", "*61* (mancata risposta)"],
+                ["Sei già al telefono", "Il centralino AI", "*67* (occupato)"],
+                ["Telefono spento o senza campo", "Il centralino AI", "*62* (irraggiungibile)"],
+              ].map((r) => (
+                <tr key={r[0]}>
+                  <th scope="row" className="px-4 py-3 font-medium text-ink">{r[0]}</th>
+                  <td className="px-4 py-3 text-ink-soft">{r[1]}</td>
+                  <td className="px-4 py-3 font-mono text-[13px] text-ink-soft">{r[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
 
         <div className="mt-12">

@@ -17,7 +17,7 @@ import {
   type LongTailPage,
   type TagTone,
 } from "@/lib/longTail";
-import { getBreadcrumbJsonLd, getFaqJsonLd, getServiceJsonLd, LINK_LABELS } from "@/lib/site";
+import { getBreadcrumbJsonLd, getFaqJsonLd, getServiceJsonLd, getWebPageJsonLd, LINK_LABELS } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -95,6 +95,12 @@ function Hero({ page, tracking }: { page: LongTailPage; tracking: Record<string,
             {page.h1}
           </h1>
           <p className="mt-3 max-w-[52ch] text-[16px] leading-[1.5] text-ink-soft sm:mt-4 sm:text-[18px]">{page.valueProp}</p>
+          {page.answer && (
+            <p data-answer="geo" className="mt-3 max-w-[60ch] text-[15px] leading-[1.55] text-ink">
+              {page.answer}
+              {page.updatedAt && <span className="mt-1 block text-[13px] text-ink-soft">Aggiornato il {page.updatedAt.split("-").reverse().join("/")}</span>}
+            </p>
+          )}
 
           <dl className="mt-6 hidden grid-cols-3 divide-x divide-line rounded-md border border-line bg-raised sm:grid">
             {page.proof.map((p) => (
@@ -271,6 +277,39 @@ function UseCases({ page }: { page: LongTailPage }) {
   );
 }
 
+function Comparison({ page }: { page: LongTailPage }) {
+  const c = page.comparison;
+  if (!c) return null;
+  return (
+    <section data-s="comparison" className="border-t border-line py-8 sm:py-14">
+      <div className={container}>
+        <div className="overflow-x-auto rounded-lg border border-line bg-raised">
+          <table className="w-full min-w-[34rem] border-collapse text-left text-[14px]">
+            <caption className="px-4 py-3 text-left text-[15px] font-semibold text-ink">{c.caption}</caption>
+            <thead className="border-y border-line bg-surface">
+              <tr>
+                {c.headers.map((h) => (
+                  <th key={h} scope="col" className="px-4 py-3 font-semibold text-ink">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {c.rows.map((r) => (
+                <tr key={r[0]}>
+                  <th scope="row" className="px-4 py-3 font-medium text-ink">{r[0]}</th>
+                  {r.slice(1).map((cell, i) => (
+                    <td key={i} className="px-4 py-3 text-ink-soft">{cell}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Faq({ page }: { page: LongTailPage }) {
   const rel = [
     { label: "Settore", href: toPath(page.related.settore) },
@@ -329,12 +368,14 @@ export default async function LongTailLandingPage({ params }: Props) {
         ])}
       />
       <JsonLd data={getFaqJsonLd(page.faqs)} />
+      {page.updatedAt && <JsonLd data={getWebPageJsonLd({ name: page.title, url: path, dateModified: page.updatedAt })} />}
       <JsonLd data={getServiceJsonLd({ name: page.anchor, description: page.metaDescription, url: path })} />
 
       <Hero page={page} tracking={tracking} />
       <BeforeAfter page={page} />
       <HowItWorks page={page} />
       <UseCases page={page} />
+      <Comparison page={page} />
       <Faq page={page} />
       <div className={`${container} pb-8`}>
         <CuratedLinks path={path} />

@@ -4,7 +4,7 @@ import { CallSimulator } from "@/components/CallSimulator";
 import { RoiCalculator } from "@/components/RoiCalculator";
 import { LeadForm } from "@/components/LeadForm";
 import { JsonLd } from "@/components/JsonLd";
-import { getFaqJsonLd, getServiceJsonLd, HOME_FAQS, VERTICALS } from "@/lib/site";
+import { getFaqJsonLd, getServiceJsonLd, getWebPageJsonLd, HOME_FAQS, VERTICALS } from "@/lib/site";
 import { GUIDES } from "@/lib/guides";
 import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 
@@ -30,6 +30,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={getFaqJsonLd(HOME_FAQS)} />
+      <JsonLd data={getWebPageJsonLd({ name: "Assistenza AI: centralino AI e WhatsApp AI per PMI", url: "/", dateModified: "2026-12-10" })} />
       <JsonLd
         data={getServiceJsonLd({
           name: "Centralino AI e Sviluppo AI per PMI e Artigiani",
@@ -70,7 +71,7 @@ export default function HomePage() {
 
             <div className="mt-7 border-l-2 border-rame pl-4 text-[14px] leading-relaxed text-ink-soft">
               <strong className="font-semibold text-ink">In breve:</strong>{" "}
-              Assistenza AI sviluppa e gestisce sistemi AI chiavi in mano per PMI e artigiani italiani — dal Centralino AI 24/7 (<span className="font-mono text-[13px] font-medium text-ink">*61*</span> sul tuo numero) all&apos;automazione WhatsApp — conformi GDPR e AI Act.
+              Assistenza AI sviluppa e gestisce sistemi AI chiavi in mano per PMI e artigiani italiani. Il Centralino AI 24/7 risponde sul tuo numero (<span className="font-mono text-[13px] font-medium text-ink">*61*</span>) quando non puoi farlo, raccoglie urgenze e appuntamenti e invia il riepilogo su WhatsApp. Seguono automazione WhatsApp e sviluppo su misura, conformi a GDPR e AI Act. <span className="block pt-1 text-[13px]">Aggiornato il 10/12/2026</span>
             </div>
           </div>
 
@@ -170,6 +171,38 @@ export default function HomePage() {
                 </div>
               </article>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* GEO: tabella citabile dei servizi */}
+      <section className="pb-10 lg:pb-14">
+        <div className="mx-auto max-w-[72rem] px-4 sm:px-6">
+          <div className="overflow-x-auto rounded-lg border border-line bg-raised">
+            <table className="w-full min-w-[36rem] border-collapse text-left text-[14px]">
+              <caption className="px-4 py-3 text-left text-[15px] font-semibold text-ink">I servizi di Assistenza AI in sintesi</caption>
+              <thead className="border-y border-line bg-surface">
+                <tr>
+                  <th scope="col" className="px-4 py-3 font-semibold text-ink">Servizio</th>
+                  <th scope="col" className="px-4 py-3 font-semibold text-ink">Cosa fa</th>
+                  <th scope="col" className="px-4 py-3 font-semibold text-ink">Come si attiva</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {[
+                  ["Centralino AI", "Risponde alle chiamate che non puoi prendere e invia il riepilogo su WhatsApp", "Deviazione su mancata risposta sul numero che hai già"],
+                  ["Automazione WhatsApp", "Risposte automatiche, richieste qualificate e promemoria appuntamenti", "Collegando il tuo numero WhatsApp Business"],
+                  ["Sviluppo AI su misura", "Automazioni per preventivi, fatture, email e gestionali", "Analisi del processo e integrazione con i tuoi strumenti"],
+                  ["Assistenza e manutenzione", "Monitoraggio, aggiornamento di regole e orari, supporto in italiano", "Assistenza continua dopo l'attivazione"],
+                ].map((r) => (
+                  <tr key={r[0]}>
+                    <th scope="row" className="px-4 py-3 font-medium text-ink">{r[0]}</th>
+                    <td className="px-4 py-3 text-ink-soft">{r[1]}</td>
+                    <td className="px-4 py-3 text-ink-soft">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </div>
       </section>

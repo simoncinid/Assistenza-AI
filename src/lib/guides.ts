@@ -17,6 +17,8 @@ export interface GuideItem {
   h1: string;
   keyword: string;
   publishedAt: string;
+  /** Data dell'ultima modifica reale del contenuto (GG/MM/AAAA visibile + dateModified). */
+  updatedAt?: string;
   readingTime: string;
   inBreve: string;
   sections: GuideSection[];
@@ -207,9 +209,28 @@ export const GUIDES: GuideItem[] = [
     "h1": "Come non perdere chiamate in cantiere o in officina: guida pratica per artigiani",
     "keyword": "non perdere chiamate in cantiere, gestire chiamate officina, chiamate perse artigiani, deviazione chiamata 61",
     "publishedAt": "2026-11-27",
+    "updatedAt": "2026-12-10",
     "readingTime": "6 min",
-    "inBreve": "Per non perdere chiamate mentre lavori in cantiere o in officina esistono 4 soluzioni pratiche: segreteria telefonica classica, SMS automatico su chiamata persa, segreteria umana in outsourcing o Centralino AI con deviazione *61*. La segreteria classica ha il tasso di abbandono più alto (oltre l'80% riattacca senza lasciare messaggi). La combinazione più efficace per artigiani e officine è la risposta immediata via Centralino AI seguita da un riepilogo strutturato su WhatsApp.",
+    "inBreve": "Per non perdere chiamate mentre lavori in cantiere o in officina ci sono 4 soluzioni: segreteria classica, SMS automatico dopo la chiamata persa, segreteria umana in outsourcing o centralino AI con deviazione *61*. La segreteria classica perde più contatti perché molti riattaccano senza lasciare un messaggio. Per artigiani e officine funziona meglio la risposta immediata con riepilogo su WhatsApp.",
     "sections": [
+      {
+        "heading": "Come non perdere le chiamate dei clienti: da dove partire",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per non perdere le chiamate dei clienti, inizia contandole per una settimana: quante restano senza risposta e quante erano lavori veri. Poi scegli tra segreteria classica, SMS automatico, una persona che risponde per te o un centralino AI sul tuo numero. Se lavori fuori sede o hai picchi stagionali, una risposta immediata evita che il cliente chiami il concorrente successivo."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Segna ogni chiamata persa per 7 giorni.",
+              "Richiama chi ha lasciato il numero e annota se era un lavoro.",
+              "Scegli la soluzione in base a quante chiamate perdi e a quanto vale un lavoro (il [calcolatore ROI](/#calcolatore-roi) è in home)."
+            ]
+          }
+        ]
+      },
       {
         "heading": "1. Il costo nascosto delle chiamate perse mentre lavori",
         "blocks": [
@@ -347,6 +368,18 @@ export const GUIDES: GuideItem[] = [
       {
         "question": "Posso rispondere io quando sono libero e usare l'AI solo quando sono occupato?",
         "answer": "Sì. Con la deviazione condizionata l'assistente entra in azione solo se non rispondi entro 4–5 squilli, se sei già in chiamata o negli orari serali e festivi che scegli tu."
+      },
+      {
+        "question": "Come faccio a sapere quante chiamate dei clienti perdo?",
+        "answer": "Controlla il registro chiamate del telefono per 7 giorni e segna quelle senza risposta; confrontale con i lavori effettivamente presi."
+      },
+      {
+        "question": "Qual è la soluzione più semplice per non perdere chiamate?",
+        "answer": "Dipende da quante ne perdi. Con poche chiamate basta la segreteria; con molte, o con urgenze, conviene una risposta immediata come un centralino AI con deviazione su mancata risposta."
+      },
+      {
+        "question": "Devo cambiare numero per usare un centralino AI?",
+        "answer": "No. Si attiva con la deviazione su mancata risposta sul numero che hai già; i codici per attivarla e disattivarla sono nella guida alla deviazione chiamate di questo sito."
       }
     ],
     "relatedPaths": [
@@ -664,6 +697,7 @@ export const GUIDES: GuideItem[] = [
     "h1": "Deviazione chiamate su mancata risposta (*61*): guida pratica",
     "keyword": "deviazione chiamate su mancata risposta",
     "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-10",
     "readingTime": "5 min",
     "inBreve": "La deviazione su mancata risposta inoltra a un altro numero le chiamate a cui non rispondi entro alcuni secondi. Si attiva digitando **61*numero# e il tasto di chiamata, si verifica con *#61# e si disattiva con ##61#. È il modo più semplice per far rispondere una segreteria AI senza cambiare numero.",
     "sections": [
@@ -686,6 +720,10 @@ export const GUIDES: GuideItem[] = [
               ["Deviare quando sei irraggiungibile", "**62*NUMERO#"],
               ["Disattivare tutte le deviazioni", "##002#"]
             ]
+          },
+          {
+            "type": "p",
+            "text": "Alcuni operatori (per esempio Fastweb mobile) indicano la forma con una sola stella: *61*NUMERO#. Entrambe le forme sono previste dallo standard delle reti mobili."
           },
           {
             "type": "p",
@@ -772,6 +810,18 @@ export const GUIDES: GuideItem[] = [
       {
         "question": "Posso usare la deviazione per una segreteria AI?",
         "answer": "Sì: basta deviare le chiamate non risposte al numero dell'assistente AI. Il tuo numero non cambia e puoi disattivarla quando vuoi con ##61#."
+      },
+      {
+        "question": "Deviazione chiamate «Voce: inoltro non effettuato»: cosa significa?",
+        "answer": "Su Android, nelle impostazioni di deviazione chiamate, la voce «Voce: inoltro non effettuato» indica che per le chiamate vocali non è impostata una deviazione: non è un errore. Se invece volevi attivarla, verifica lo stato con *#61# e riattivala con **61*NUMERO#. Su iPhone e su altri telefoni la dicitura può essere diversa. «Voce» indica il tipo di servizio (le chiamate vocali, distinte da dati o fax). Se sotto compare un numero, la deviazione è attiva verso quel numero; se compare «dopo N secondi», è indicato il tempo di squillo prima della deviazione. I codici completi sono nella tabella «I codici da conoscere»."
+      },
+      {
+        "question": "«Voce: inoltro non effettuato» vuol dire che c'è un guasto?",
+        "answer": "No. Vuol dire che per le chiamate vocali non è impostato alcun inoltro. Se volevi attivarlo, usa **61*NUMERO# per la mancata risposta."
+      },
+      {
+        "question": "Perché vedo messaggi diversi da un telefono all'altro?",
+        "answer": "Ogni produttore traduce e mostra gli stati a modo suo; il significato resta lo stesso."
       }
     ],
     "relatedPaths": [
@@ -797,7 +847,7 @@ export function getArticleJsonLd(guide: GuideItem) {
     description: guide.metaDescription,
     inLanguage: "it-IT",
     datePublished: guide.publishedAt,
-    dateModified: guide.publishedAt,
+    dateModified: guide.updatedAt ?? guide.publishedAt,
     mainEntityOfPage: `${SITE_URL}/guide/${guide.slug}`,
     author: {
       "@type": "Organization",

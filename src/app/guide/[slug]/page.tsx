@@ -61,7 +61,8 @@ export default async function GuideDetailPage({
   if (!guide) notFound();
 
   const otherGuides = GUIDES.filter((g) => g.slug !== guide.slug);
-  const formattedDate = new Intl.DateTimeFormat("it-IT", { day: "numeric", month: "short", year: "numeric" }).format(new Date(guide.publishedAt + "T00:00:00Z"));
+  const [uy, um, ud] = (guide.updatedAt ?? guide.publishedAt).split("-");
+  const formattedDate = `${ud}/${um}/${uy}`;
 
   return (
     <>
@@ -157,10 +158,11 @@ export default async function GuideDetailPage({
                           {/* Desktop responsive table */}
                           <div className="hidden overflow-x-auto rounded-lg border border-line bg-raised sm:block">
                           <table className="w-full border-collapse text-left text-[14px]">
+                            <caption className="sr-only">{section.heading}</caption>
                             <thead className="border-b border-line bg-surface">
                               <tr>
                                 {block.headers.map((h, hIdx) => (
-                                  <th key={hIdx} className="px-4 py-3 font-semibold text-ink">
+                                  <th key={hIdx} scope="col" className="px-4 py-3 font-semibold text-ink">
                                     {h}
                                   </th>
                                 ))}

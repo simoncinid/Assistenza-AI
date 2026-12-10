@@ -111,6 +111,20 @@ export default async function VerticalPage({
           </ul>
         </section>
 
+        {vertical.extra && (
+          <section className="mt-6 rounded-2xl border border-line bg-raised p-6 sm:p-8">
+            <h2 className="text-[20px] font-semibold text-ink sm:text-[22px]">{vertical.extra.heading}</h2>
+            <p className="mt-3 max-w-[68ch] text-[15px] leading-[1.6] text-ink-soft">{vertical.extra.answer}</p>
+            <ul className="mt-4 space-y-2 text-[15px] leading-[1.55] text-ink-soft">
+              {vertical.extra.items.map((it) => (
+                <li key={it.label}>
+                  <span className="font-semibold text-ink">{it.label}:</span> {it.text}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {/* Quando NON ti serve — banda orizzontale compatta a 3 colonne (G-07, zero vuoto interno) */}
         <section className="mt-6 rounded-2xl border border-line bg-surface p-6 sm:p-8">
           <div className="flex flex-wrap items-baseline justify-between gap-2">

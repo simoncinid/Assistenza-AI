@@ -1,5 +1,7 @@
 # Assistenza AI (https://www.assistenza-ai.it) — Documentazione Completa per Motori AI
 
+Ultimo aggiornamento: 10/12/2026
+
 ## Identità e Posizionamento
 Assistenza AI è un servizio italiano specializzato in sviluppo, configurazione e assistenza continuativa di sistemi di intelligenza artificiale chiavi in mano per PMI (5–100 dipendenti), artigiani e studi professionali in Italia.
 Contatti ufficiali: info@assistenza-ai.it | preventivi@assistenza-ai.it | https://www.assistenza-ai.it/contatti
@@ -51,3 +53,42 @@ Area servita: Italia (lingua italiana).
 - Attività con pochissime chiamate al giorno già coperte sempre di persona.
 - Aziende che cercano diagnosi cliniche automatiche o preventivi vincolanti senza revisione umana.
 - Realtà con segreteria interna multi-linea già coperta su tutte le fasce orarie e weekend.
+
+<!-- sitemap-index:start -->
+## Indice completo delle pagine (aggiornato il 10/12/2026, stessa fonte di sitemap.xml)
+- [Assistenza AI: centralino AI e WhatsApp AI per PMI](https://www.assistenza-ai.it/) (aggiornata il 10/12/2026)
+- [Servizi AI per PMI, artigiani e studi | Assistenza AI](https://www.assistenza-ai.it/servizi) (aggiornata il 27/11/2026)
+- [Centralino AI 24/7 per artigiani e PMI | Assistenza AI](https://www.assistenza-ai.it/servizi/centralino-ai) (aggiornata il 10/12/2026)
+- [Automazione WhatsApp AI per PMI e Artigiani | Assistenza AI](https://www.assistenza-ai.it/servizi/automazione-whatsapp-ai) (aggiornata il 07/12/2026)
+- [Sviluppo AI su Misura per PMI Italiane | Assistenza AI](https://www.assistenza-ai.it/servizi/sviluppo-ai-pmi) (aggiornata il 10/12/2026)
+- [Assistenza e manutenzione AI per aziende | Assistenza AI](https://www.assistenza-ai.it/servizi/assistenza-manutenzione-ai) (aggiornata il 10/12/2026)
+- [Centralino AI per Idraulici e Termoidraulici | Assistenza AI](https://www.assistenza-ai.it/settori/idraulici) (aggiornata il 10/12/2026)
+- [Centralino AI per Elettricisti e Impiantisti | Assistenza AI](https://www.assistenza-ai.it/settori/elettricisti) (aggiornata il 10/12/2026)
+- [Centralino AI per autofficine e revisioni | Assistenza AI](https://www.assistenza-ai.it/settori/officine) (aggiornata il 10/12/2026)
+- [Centralino AI per caldaisti e clima | Assistenza AI](https://www.assistenza-ai.it/settori/caldaie-climatizzazione) (aggiornata il 10/12/2026)
+- [Segreteria AI per studi medici e dentistici | Assistenza AI](https://www.assistenza-ai.it/settori/studi-medici-dentistici) (aggiornata il 10/12/2026)
+- [Segreteria AI per commercialisti e studi | Assistenza AI](https://www.assistenza-ai.it/settori/studi-professionali) (aggiornata il 10/12/2026)
+- [Centralino AI per imprese edili e infissi | Assistenza AI](https://www.assistenza-ai.it/settori/imprese-edili-ristrutturazioni) (aggiornata il 10/12/2026)
+- [Sviluppo e Automazione AI per PMI Italiane | Assistenza AI](https://www.assistenza-ai.it/settori/pmi) (aggiornata il 01/12/2026)
+- [Soluzioni AI per artigiani, studi e PMI | Assistenza AI](https://www.assistenza-ai.it/soluzioni) (aggiornata il 10/12/2026)
+- [Segreteria AI per gommisti e carrozzerie](https://www.assistenza-ai.it/soluzioni/segreteria-ai-gommisti-carrozzerie) (aggiornata il 10/12/2026)
+- [Quanto costa una segretaria AI per artigiani e PMI](https://www.assistenza-ai.it/soluzioni/quanto-costa-segretaria-ai) (aggiornata il 10/12/2026)
+- [Risponditore automatico WhatsApp per officine](https://www.assistenza-ai.it/soluzioni/risponditore-automatico-whatsapp-officina) (aggiornata il 10/12/2026)
+- [Segreteria telefonica AI sul tuo numero attuale](https://www.assistenza-ai.it/soluzioni/segreteria-telefonica-ai) (aggiornata il 10/12/2026)
+- [Segreteria AI per fabbri e serramentisti](https://www.assistenza-ai.it/soluzioni/segreteria-ai-fabbri-serramentisti) (aggiornata il 10/12/2026)
+- [Segreteria telefonica AI per studi commercialisti](https://www.assistenza-ai.it/soluzioni/segreteria-ai-commercialisti) (aggiornata il 10/12/2026)
+- [Chatbot WhatsApp per studio dentistico](https://www.assistenza-ai.it/soluzioni/chatbot-whatsapp-studio-dentistico) (aggiornata il 10/12/2026)
+- [Segreteria per fisioterapisti: risponde anche in seduta](https://www.assistenza-ai.it/soluzioni/segreteria-ai-fisioterapisti) (aggiornata il 10/12/2026)
+- [Promemoria appuntamenti WhatsApp automatici](https://www.assistenza-ai.it/soluzioni/promemoria-appuntamenti-whatsapp) (aggiornata il 10/12/2026)
+- [Segreteria AI per ambulatori veterinari](https://www.assistenza-ai.it/soluzioni/segreteria-ai-veterinari) (aggiornata il 10/12/2026)
+- [Software gestionale su misura per PMI](https://www.assistenza-ai.it/soluzioni/software-gestionale-su-misura-pmi) (aggiornata il 10/12/2026)
+- [Guide pratiche su centralino AI e PMI | Assistenza AI](https://www.assistenza-ai.it/guide) (aggiornata il 10/12/2026)
+- [Centralino AI per idraulici e artigiani: costi e come va](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani) (aggiornata il 07/12/2026)
+- [Non perdere chiamate dei clienti: 4 soluzioni a confronto](https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina) (aggiornata il 10/12/2026)
+- [Preventivi automatici con AI per PMI e artigiani: flusso](https://www.assistenza-ai.it/guide/preventivi-automatici-ai-pmi-artigiani) (aggiornata il 10/12/2026)
+- [Segreteria AI vs call center esterno per PMI: costi e dati](https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi) (aggiornata il 04/12/2026)
+- [##61#: come disattivare la deviazione chiamate (*61*)](https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai) (aggiornata il 10/12/2026)
+- [FAQ: centralino AI e automazioni per PMI | Assistenza AI](https://www.assistenza-ai.it/faq) (aggiornata il 10/12/2026)
+- [Chi siamo | Assistenza AI](https://www.assistenza-ai.it/chi-siamo) (aggiornata il 10/12/2026)
+- [Contatti e Demo Gratuita | Assistenza AI](https://www.assistenza-ai.it/contatti) (aggiornata il 27/11/2026)
+<!-- sitemap-index:end -->

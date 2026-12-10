@@ -40,6 +40,8 @@ export interface Vertical {
   situations: { title: string; detail: string }[];
   whenNotNeeded: string[];
   faqs: FaqItem[];
+  /** Sezione extra «query» dopo «Situazioni tipiche gestite»: H2 + risposta 40–60 parole + elenco. */
+  extra?: { heading: string; answer: string; items: { label: string; text: string }[] };
   defaultSector: string;
   defaultNeed: string;
   simulatorKey: SimulatorSectorKey;
@@ -427,7 +429,18 @@ export const VERTICALS: Vertical[] = [
         answer:
           "Sì, sempre all'inizio della telefonata in conformità all'Art. 50 dell'AI Act europeo.",
       },
+      {
+        question: "Una segreteria AI può sostituire una segretaria per uno studio legale?",
+        answer:
+          "Per le chiamate ripetitive e fuori orario sì; per trattative lunghe o rapporti delicati una persona resta più adatta. Spesso conviene combinarle.",
+      },
+      {
+        question: "La segreteria AI dà pareri legali?",
+        answer:
+          "No. Raccoglie nome, recapito e motivo della richiesta e ti invia un riepilogo; la consulenza resta al professionista.",
+      },
     ],
+    extra: { heading: "Segretaria virtuale per avvocati: umana o AI?", answer: "Una segretaria virtuale per avvocati può essere una persona a distanza, che risponde al telefono e gestisce l'agenda, oppure una segreteria AI che risponde alle chiamate quando lo studio non può farlo. La persona gestisce meglio casi complessi e relazioni; l'AI copre ogni orario e raccoglie i dati della richiesta. Molti studi usano entrambe.", items: [{ label: "Segretaria virtuale umana", text: "segue l'agenda, richiama i clienti, gestisce richieste articolate; lavora negli orari concordati." },{ label: "Segreteria AI", text: "risponde quando sei in udienza o fuori orario, qualifica la richiesta e ti manda un riepilogo; si presenta come assistente virtuale." },{ label: "Insieme", text: "l'AI raccoglie la richiesta, la persona la segue." }] },
     defaultSector: "Studio Professionale",
     defaultNeed: "Centralino AI",
     simulatorKey: "studi-professionali",
@@ -600,8 +613,14 @@ export const VERTICALS: Vertical[] = [
       {
         "question": "Riduce davvero i pazienti che non si presentano (no-show)?",
         "answer": "Abbinando la Segreteria AI ai promemoria automatici su WhatsApp 24 ore prima della visita con conferma/spostamento rapido, si recuperano gli slot scoperti prima che la poltrona resti vuota."
-      }
+      },
+      {
+        "question": "Funziona anche la sera e nel fine settimana?",
+        "answer":
+          "Sì, risponde anche fuori orario e raccoglie la richiesta, così la segreteria la trova pronta alla riapertura.",
+      },
     ],
+    "extra": { "heading": "Assistente virtuale per studio medico: cosa fa e cosa non fa", "answer": "Un assistente virtuale per studio medico è un assistente AI che risponde al telefono o su WhatsApp quando la segreteria è occupata: raccoglie nome, recapito e tipo di appuntamento, sposta o disdice visite e segnala le urgenze allo staff. Non dà consigli medici né fa triage clinico, e si presenta come assistente virtuale all'inizio della chiamata.", "items": [{ "label": "Fa", "text": "risponde quando la reception è occupata, raccoglie richieste di appuntamento, spostamenti e disdette, distingue le urgenze organizzative e invia un riepilogo." },{ "label": "Non fa", "text": "diagnosi, consigli clinici, lettura di referti. Per questi serve il personale sanitario." }] },
     "defaultSector": "Studio Medico / Dentistico",
     "defaultNeed": "Centralino AI",
     "simulatorKey": "studi-medici-dentistici"
@@ -678,6 +697,18 @@ export function getOrganizationJsonLd() {
       email: INFO_EMAIL,
       availableLanguage: ["Italian"],
     },
+  };
+}
+
+export function getWebPageJsonLd({ name, url, dateModified }: { name: string; url: string; dateModified: string }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name,
+    url: url.startsWith("http") ? url : `${SITE_URL}${url}`,
+    inLanguage: "it-IT",
+    dateModified,
+    isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
   };
 }
 

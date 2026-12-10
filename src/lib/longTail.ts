@@ -58,6 +58,12 @@ export interface LongTailPage {
   breadcrumbName: string;
   leadBand: { heading: string; lede: string };
   publishedAt: string;
+  /** GEO: risposta autonoma di 40–60 parole sotto l'H1 (verificata dal validatore). */
+  answer?: string;
+  /** Ultima modifica reale del contenuto (AAAA-MM-GG): «Aggiornato il» visibile + dateModified. */
+  updatedAt?: string;
+  /** Tabella citabile con caption (celle senza numeri non verificati). */
+  comparison?: { caption: string; headers: string[]; rows: string[][] };
 }
 
 export const STANDARD_PROOF: LongTailPage["proof"] = [
@@ -429,6 +435,9 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       lede: "Raccontaci quante chiamate perdi e che integrazioni ti servono: ti rispondiamo entro 1 giorno lavorativo.",
     },
     publishedAt: "2026-12-01",
+    answer: "Una segreteria AI costa indicativamente 90–250 € al mese nella formula chiavi in mano, in base a chiamate gestite, orari coperti e integrazioni. Il costo preciso si definisce in una demo gratuita di 15 minuti, dopo aver visto il volume di chiamate reali.",
+    updatedAt: "2026-12-10",
+    comparison: {"caption": "Cosa incide sul costo di una segreteria AI", "headers": ["Fattore", "Come incide"], "rows": [["Chiamate gestite", "Il volume di chiamate reali è il primo dato da guardare in demo"], ["Orari coperti", "Solo fuori orario o tutto il giorno: la copertura scelta cambia il canone"], ["Integrazioni", "WhatsApp, calendario o gestionale collegati vanno configurati"], ["Fascia indicativa", "90–250 € al mese, formula chiavi in mano"]]},
   },
   {
     url: "https://www.assistenza-ai.it/soluzioni/risponditore-automatico-whatsapp-officina",
@@ -679,6 +688,9 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       lede: "Demo di 15 minuti sul tuo numero. Se non fa per te, te lo diciamo noi.",
     },
     publishedAt: "2026-12-04",
+    answer: "Una segreteria telefonica AI risponde alle chiamate al posto tuo quando non puoi farlo: parla con il cliente in italiano invece di registrare un vocale, capisce l'urgenza e ti invia una scheda su WhatsApp. Funziona sul tuo numero attuale tramite la deviazione su mancata risposta, senza cambiare numero né installare apparecchi.",
+    updatedAt: "2026-12-10",
+    comparison: {"caption": "Segreteria classica, segreteria AI e segretaria umana a confronto", "headers": ["Aspetto", "Segreteria classica", "Segreteria AI", "Segretaria umana"], "rows": [["Cosa fa alla chiamata", "Registra un messaggio", "Dialoga con il cliente e raccoglie i dati", "Risponde e dialoga con il cliente"], ["Orari coperti", "Sempre attiva, ma nessuno risponde", "Anche sera e fine settimana", "Gli orari di lavoro concordati"], ["Cosa ricevi", "Vocali da riascoltare", "Scheda su WhatsApp o email", "Dipende da come lavora la persona"], ["Urgenze", "Non le distingue", "Le segnala come urgenti", "Le gestisce a voce"], ["Costo", "Varia", "Varia", "Varia"]]},
   },
   {
     url: "https://www.assistenza-ai.it/soluzioni/segreteria-ai-fabbri-serramentisti",
@@ -1579,6 +1591,7 @@ export function validateLongTailPages(pages: LongTailPage[] = LONG_TAIL_PAGES) {
     if (seen.has(slug)) errors.push(`${id}: slug duplicato`);
     if (RESERVED_SLUGS.includes(slug)) errors.push(`${id}: slug in conflitto con una route esistente`);
     seen.add(slug);
+    if (p.answer) { const n = p.answer.trim().split(/\s+/).length; if (n < 40 || n > 60) errors.push(`${id}: answer ${n} parole (40–60)`); }
     if (p.title.length > 60) errors.push(`${id}: title ${p.title.length} > 60`);
     if (p.title.includes("| Assistenza AI")) errors.push(`${id}: title con suffisso (va senza)`);
     if (p.metaDescription.length > 155) errors.push(`${id}: metaDescription ${p.metaDescription.length} > 155`);
