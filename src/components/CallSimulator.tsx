@@ -69,7 +69,7 @@ const SCENARIOS: Scenario[] = [
     badgeType: "urgente",
     badgeText: "URGENTE",
     summaryHeadline: "Salvavita scatta all'accensione del forno",
-    footerNote: "Zona coperta e tariffa uscita già comunicate al cliente.",
+    footerNote: "Zona coperta e condizioni di uscita già comunicate al cliente.",
     turns: [
       {
         speaker: "ai",
@@ -82,8 +82,8 @@ const SCENARIOS: Scenario[] = [
       },
       {
         speaker: "ai",
-        text: "Bergamo centro è nella nostra zona servita. L'uscita per pronto intervento parte da 60 € + IVA: vuole che prenoti un ricontatto urgente?",
-        extract: { label: "Tariffa uscita", value: "60 € + IVA comunicata · Ricontatto richiesto" },
+        text: "Bergamo centro è nella nostra zona servita. Per l'uscita di pronto intervento le condizioni le comunica il tecnico: vuole che prenoti un ricontatto urgente?",
+        extract: { label: "Uscita", value: "Condizioni da confermare · Ricontatto richiesto" },
       },
     ],
   },

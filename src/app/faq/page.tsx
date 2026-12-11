@@ -9,7 +9,7 @@ import { FAQ_GROUPS, FAQ_ITEMS, getBreadcrumbJsonLd, getFaqJsonLd } from "@/lib/
 export const metadata: Metadata = {
   title: "FAQ: centralino AI e automazioni per PMI",
   description:
-    "20 risposte chiare su funzionamento *61*, costi reali, conformità GDPR e AI Act Art. 50, integrazione WhatsApp e tempi di attivazione.",
+    "20 risposte chiare su funzionamento *61*, preventivo su misura, conformità GDPR e AI Act Art. 50, integrazione WhatsApp e tempi di attivazione.",
   alternates: { canonical: "/faq" },
 };
 

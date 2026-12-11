@@ -117,7 +117,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     "items": [
       {
         "question": "Quanto costa un centralino AI per una piccola azienda o un artigiano?",
-        "answer": "Il costo dipende dal volume mensile di chiamate e dalle integrazioni scelte (WhatsApp, Google Calendar, CRM o gestionali). In Italia una soluzione chiavi in mano con assistenza continuativa parte tipicamente da fasce accessibili a un singolo artigiano (indicativamente 90–250 €/mese): basta recuperare 1–2 lavori persi al mese per ripagarla."
+        "answer": "Ogni soluzione è progettata e quotata su misura (preventivo su misura): il costo dipende da canali, volume mensile di chiamate, integrazioni scelte (WhatsApp, Google Calendar, CRM o gestionali) e flussi da coprire. Dopo una demo gratuita di 15 minuti ricevi una proposta chiara, senza listino fisso."
       },
       {
         "question": "Ci sono vincoli annuali obbligatori o hardware da comprare?",
@@ -125,7 +125,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         "question": "Meglio una segreteria AI o un call center esterno?",
-        "answer": "Una segreteria AI costa in media il 60–75% in meno di un call center esterno, copre 24/7 (inclusi sera e weekend) e segue regole tecniche precise sul tuo mestiere. Il call center umano resta preferibile solo se gestisci trattative complesse o reclami ad alta tensione emotiva che richiedono discrezionalità umana."
+        "answer": "Una segreteria AI, quotata su misura, copre 24/7 (inclusi sera e weekend) e segue regole tecniche precise sul tuo mestiere. Il call center umano resta preferibile solo se gestisci trattative complesse o reclami ad alta tensione emotiva che richiedono discrezionalità umana."
       },
       {
         "question": "Quanto tempo mi fa risparmiare l'automazione su WhatsApp e preventivi?",

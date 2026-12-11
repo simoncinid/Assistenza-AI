@@ -22,7 +22,7 @@ Ultimo aggiornamento: 11/12/2026
 
 ## Pagine Dedicate (casi d'uso specifici)
 - [Segreteria AI per gommisti e carrozzerie](https://www.assistenza-ai.it/soluzioni/segreteria-ai-gommisti-carrozzerie): Risponde nei giorni di picco del cambio gomme, raccoglie targa e misura e gestisce il primo contatto sui sinistri.
-- [Quanto costa una segretaria AI](https://www.assistenza-ai.it/soluzioni/quanto-costa-segretaria-ai): Fascia indicativa 90–250 €/mese chiavi in mano, cosa incide sul canone e quando si ripaga.
+- [Quanto costa una segretaria AI](https://www.assistenza-ai.it/soluzioni/quanto-costa-segretaria-ai): Ogni soluzione è quotata su misura: cosa incide sul preventivo e quando si ripaga.
 - [Risponditore automatico WhatsApp per officine](https://www.assistenza-ai.it/soluzioni/risponditore-automatico-whatsapp-officina): Prenota tagliandi con targa e modello, chiede la foto della spia e avvisa quando l'auto è pronta.
 - [Segreteria telefonica AI](https://www.assistenza-ai.it/soluzioni/segreteria-telefonica-ai): Parla con i clienti invece di registrare vocali, capisce l'urgenza e invia una scheda su WhatsApp, sul numero già in uso.
 - [Segreteria AI per fabbri e serramentisti](https://www.assistenza-ai.it/soluzioni/segreteria-ai-fabbri-serramentisti): Separa urgenze (porta o serranda bloccata) e preventivi per infissi e ti manda la scheda su WhatsApp.
@@ -34,7 +34,7 @@ Ultimo aggiornamento: 11/12/2026
 - [Software gestionale su misura per PMI](https://www.assistenza-ai.it/soluzioni/software-gestionale-su-misura-pmi): Solo i flussi che usi davvero (richieste, preventivi, stato lavori), collegati agli strumenti già in uso.
 
 ## Guide Pratiche (SEO / AEO / GEO)
-- [Centralino AI per idraulici e artigiani: costi reali, come funziona e quando conviene](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani)
+- [Centralino AI per idraulici e artigiani: come funziona, preventivo su misura e quando conviene](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani)
 - [Come non perdere chiamate in cantiere o in officina: guida pratica per artigiani](https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina)
 - [Preventivi automatici con AI per PMI e artigiani: flusso reale e tempi di ritorno](https://www.assistenza-ai.it/guide/preventivi-automatici-ai-pmi-artigiani)
 - [Segreteria AI vs call center esterno per PMI italiane: confronto costi e conversioni](https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi)
@@ -76,10 +76,10 @@ Ultimo aggiornamento: 11/12/2026
 - [Segreteria AI per ambulatori veterinari](https://www.assistenza-ai.it/soluzioni/segreteria-ai-veterinari) (aggiornata il 10/12/2026)
 - [Software gestionale su misura per PMI](https://www.assistenza-ai.it/soluzioni/software-gestionale-su-misura-pmi) (aggiornata il 10/12/2026)
 - [Guide pratiche su centralino AI e PMI | Assistenza AI](https://www.assistenza-ai.it/guide) (aggiornata il 10/12/2026)
-- [Centralino AI per idraulici e artigiani: costi e come va](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani) (aggiornata il 07/12/2026)
+- [Centralino AI per idraulici e artigiani: come funziona](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani) (aggiornata il 07/12/2026)
 - [Non perdere chiamate dei clienti: 4 soluzioni a confronto](https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina) (aggiornata il 10/12/2026)
 - [Preventivi automatici con AI per PMI e artigiani: flusso](https://www.assistenza-ai.it/guide/preventivi-automatici-ai-pmi-artigiani) (aggiornata il 10/12/2026)
-- [Segreteria AI vs call center esterno per PMI: costi e dati](https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi) (aggiornata il 04/12/2026)
+- [Segreteria AI vs call center esterno per PMI: confronto](https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi) (aggiornata il 04/12/2026)
 - [##61#: come disattivare la deviazione chiamate (*61*)](https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai) (aggiornata il 10/12/2026)
 - [FAQ: centralino AI e automazioni per PMI | Assistenza AI](https://www.assistenza-ai.it/faq) (aggiornata il 10/12/2026)
 - [Chi siamo | Assistenza AI](https://www.assistenza-ai.it/chi-siamo) (aggiornata il 10/12/2026)

@@ -45,7 +45,7 @@ const SERVICES = [
     forWho: "Aziende con sistemi AI già attivi che vogliono affidabilità nel tempo",
     whatItDoes:
       "Monitoraggio attivo, revisione mensile di trascrizioni e prompt, aggiornamenti normativi AI Act e supporto diretto in italiano.",
-    setup: "Canone mensile · SLA 1 gg",
+    setup: "Preventivo su misura · SLA 1 gg",
   },
 ];
 

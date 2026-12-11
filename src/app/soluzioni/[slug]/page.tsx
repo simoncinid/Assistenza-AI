@@ -10,7 +10,6 @@ import { StickyCta } from "@/components/longtail/StickyCta";
 import {
   getLongTailBySlug,
   LONG_TAIL_PAGES,
-  roiMonthly,
   pathOf,
   slugOf,
   toPath,
@@ -205,7 +204,7 @@ function BeforeAfter({ page }: { page: LongTailPage }) {
 }
 
 function HowItWorks({ page }: { page: LongTailPage }) {
-  const roi = roiMonthly(page.roiExample).toLocaleString("it-IT");
+  const missedMonthly = Math.round(page.roiExample.lostPerWeek * 4.33);
   return (
     <section data-s="how" className="bg-band py-5 sm:py-20">
       <div className={container}>
@@ -223,10 +222,10 @@ function HowItWorks({ page }: { page: LongTailPage }) {
           <Link href="/#calcolatore-roi" data-slot="roi" className="group flex flex-col rounded-lg bg-ink p-5 text-white sm:p-6 lg:col-span-4">
             <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-white/60">Calcolatore chiamate perse</p>
             <p className="mt-3 text-[15px] leading-[1.5] text-white/80">
-              Esempio: {page.roiExample.lostPerWeek} {page.roiExample.lostPerWeek === 1 ? "chiamata persa" : "chiamate perse"} a settimana × {page.roiExample.ticket} € a intervento
+              Esempio: {page.roiExample.lostPerWeek} {page.roiExample.lostPerWeek === 1 ? "chiamata persa" : "chiamate perse"} a settimana
             </p>
             <p className="mt-1 text-[28px] font-semibold tracking-[-0.02em]">
-              <span className="whitespace-nowrap">≈ {roi} €</span> <span className="text-[15px] font-medium text-white/60">al mese</span>
+              <span className="whitespace-nowrap">≈ {missedMonthly}</span> <span className="text-[15px] font-medium text-white/60">chiamate perse al mese</span>
             </p>
             <span className="mt-4 inline-flex min-h-11 items-center gap-1.5 border-t border-white/10 pt-3 text-[15px] font-semibold text-white group-hover:text-rame-subtle">
               Fai il conto con i tuoi numeri <span aria-hidden="true">→</span>

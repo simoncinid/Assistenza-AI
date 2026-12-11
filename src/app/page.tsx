@@ -317,7 +317,7 @@ export default function HomePage() {
                 Guide pratiche
               </p>
               <h2 className="mt-2 text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.03em] text-ink sm:text-[2rem]">
-                Costi reali, confronti e istruzioni operative
+                Confronti, preventivi su misura e istruzioni operative
               </h2>
             </div>
             <Link href="/guide" className="inline-flex min-h-11 items-center text-[14px] font-semibold text-rame hover:text-rame-hover">

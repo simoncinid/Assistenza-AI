@@ -32,13 +32,13 @@ export interface GuideItem {
 export const GUIDES: GuideItem[] = [
   {
     "slug": "centralino-ai-idraulici-artigiani",
-    "metaTitle": "Centralino AI per idraulici e artigiani: costi e come va",
-    "metaDescription": "Quanto costa un centralino AI per idraulici e artigiani, come funziona sul tuo numero con *61*, obbligo AI Act Art. 50 e quando conviene davvero.",
-    "h1": "Centralino AI per idraulici e artigiani: costi reali, come funziona e quando conviene",
-    "keyword": "centralino AI idraulici, segretaria AI artigiani, centralino automatico idraulico, costi centralino AI Italia",
+    "metaTitle": "Centralino AI per idraulici e artigiani: come funziona",
+    "metaDescription": "Come funziona un centralino AI per idraulici e artigiani con *61*, cosa incide sul preventivo su misura, AI Act Art. 50 e quando conviene davvero.",
+    "h1": "Centralino AI per idraulici e artigiani: come funziona, preventivo su misura e quando conviene",
+    "keyword": "centralino AI idraulici, segretaria AI artigiani, centralino automatico idraulico, preventivo centralino AI",
     "publishedAt": "2026-11-27",
     "readingTime": "6 min",
-    "inBreve": "Un centralino AI per idraulici e artigiani è un assistente vocale in italiano che risponde al tuo numero fisso o cellulare solo quando non puoi farlo (tramite deviazione *61*). Raccoglie tipo di guasto, indirizzo, marca dell'impianto e urgenza, poi ti invia un riepilogo su WhatsApp. In Italia il costo tipico di un servizio chiavi in mano con assistenza varia tra 90 e 250 €/mese, ripagato recuperando anche solo 1–2 interventi persi al mese.",
+    "inBreve": "Un centralino AI per idraulici e artigiani è un assistente vocale in italiano che risponde al tuo numero fisso o cellulare solo quando non puoi farlo (tramite deviazione *61*). Raccoglie tipo di guasto, indirizzo, marca dell'impianto e urgenza, poi ti invia un riepilogo su WhatsApp. Il servizio chiavi in mano si definisce con un preventivo su misura, in base a chiamate, integrazioni e flussi da coprire, e conviene quando recupera anche solo pochi interventi persi.",
     "sections": [
       {
         "heading": "1. Come funziona nella pratica (senza cambiare numero)",
@@ -69,7 +69,7 @@ export const GUIDES: GuideItem[] = [
         ]
       },
       {
-        "heading": "2. Costi reali in Italia nel 2026: fai-da-te, SaaS e servizio chiavi in mano",
+        "heading": "2. Fai-da-te, SaaS o chiavi in mano: cosa cambia e da cosa dipende il preventivo",
         "blocks": [
           {
             "type": "p",
@@ -79,30 +79,30 @@ export const GUIDES: GuideItem[] = [
             "type": "table",
             "headers": [
               "Soluzione",
-              "Costo indicativo mensile",
-              "Setup iniziale",
+              "Come si paga",
+              "Impegno iniziale",
               "Cosa devi fare tu",
               "Adatta a"
             ],
             "rows": [
               [
                 "Fai-da-te (API vocali + automazioni)",
-                "30–70 € (solo consumo minuti/API)",
-                "Tempo tecnico (15–30 ore)",
+                "Consumo di minuti e API, a carico tuo",
+                "Tempo tecnico a tuo carico",
                 "Configuri prompt, telefonia SIP, GDPR e manutenzione",
                 "Solo chi ha competenze tecniche interne"
               ],
               [
                 "Piattaforma SaaS self-service",
-                "50–120 €/mese",
-                "0–200 €",
+                "Abbonamento alla piattaforma",
+                "Configurazione a tuo carico",
                 "Scrivi gli script, aggiorni orari e risolvi problemi da solo",
                 "Micro-attività che hanno tempo di gestire il pannello"
               ],
               [
                 "Servizio chiavi in mano con assistenza (es. Assistenza AI)",
-                "90–250 €/mese (in base a volumi e integrazioni)",
-                "Setup personalizzato una tantum",
+                "Preventivo su misura, in base a volumi e integrazioni",
+                "Setup personalizzato incluso nel preventivo",
                 "Niente: call iniziale di 15 min, poi gestiamo e aggiorniamo noi",
                 "Idraulici, elettricisti, officine e PMI che vogliono zero pensieri"
               ]
@@ -114,7 +114,7 @@ export const GUIDES: GuideItem[] = [
           },
           {
             "type": "p",
-            "text": "Per un quadro più ampio, non solo per idraulici, abbiamo raccolto fascia di prezzo, cosa fa salire il canone e quando si ripaga in [quanto costa una segretaria AI](/soluzioni/quanto-costa-segretaria-ai)."
+            "text": "Per un quadro più ampio, non solo per idraulici, abbiamo spiegato da cosa dipende il preventivo su misura e quando il servizio si ripaga in [quanto costa una segretaria AI](/soluzioni/quanto-costa-segretaria-ai)."
           }
         ]
       },
@@ -123,16 +123,16 @@ export const GUIDES: GuideItem[] = [
         "blocks": [
           {
             "type": "p",
-            "text": "Un centralino AI conviene quando il valore di un singolo lavoro recuperato supera il canone mensile. Esempio concreto per un termoidraulico:"
+            "text": "Un centralino AI conviene quando il valore dei lavori recuperati supera il costo del servizio, definito con un preventivo su misura. Esempio per un termoidraulico:"
           },
           {
             "type": "list",
             "ordered": false,
             "items": [
-              "Valore medio di un intervento caldaia o riparazione perdita: 140–250 € (sostituzione caldaia: 1.800–2.800 €).",
+              "Un intervento caldaia, una riparazione perdita o una sostituzione di caldaia vale molto più di una chiamata persa a vuoto.",
               "Chiamate perse in cantiere o pausa pranzo: anche solo 2 al giorno = circa 40 chiamate perse al mese.",
               "Se anche solo il 10% di chi non riceve risposta chiama il numero successivo su Google (in realtà per le emergenze idrauliche la percentuale supera il 60%), stai perdendo almeno 4–10 lavori al mese.",
-              "Recuperando 1 solo intervento al mese il centralino è già in pari; dal secondo in poi è margine netto."
+              "Bastano pochi interventi recuperati per capire se il servizio si ripaga: lo calcoliamo insieme in una demo gratuita."
             ]
           },
           {
@@ -179,8 +179,8 @@ export const GUIDES: GuideItem[] = [
     ],
     "faqs": [
       {
-        "question": "Quanto costa al mese un centralino AI per un idraulico o un artigiano?",
-        "answer": "In Italia un centralino AI chiavi in mano configurato e seguito nel tempo costa indicativamente tra 90 e 250 € al mese in base al numero di chiamate e alle integrazioni (WhatsApp, Google Calendar). Le piattaforme self-service partono da 50–120 €/mese ma richiedono configurazione e manutenzione autonome."
+        "question": "Quanto costa un centralino AI per un idraulico o un artigiano?",
+        "answer": "Ogni soluzione è progettata e quotata su misura (preventivo su misura): il costo dipende da canali, numero di chiamate e integrazioni (WhatsApp, Google Calendar). Dopo una demo gratuita di 15 minuti ricevi una proposta chiara. Le piattaforme self-service richiedono invece configurazione e manutenzione autonome."
       },
       {
         "question": "Devo cambiare numero di telefono o operatore per attivare il centralino AI?",
@@ -208,7 +208,7 @@ export const GUIDES: GuideItem[] = [
   {
     "slug": "come-non-perdere-chiamate-cantiere-officina",
     "metaTitle": "Non perdere chiamate dei clienti: 4 soluzioni a confronto",
-    "metaDescription": "Non perdere chiamate dei clienti in cantiere o officina: segreteria, SMS automatico, call center e centralino AI a confronto, con costi indicativi.",
+    "metaDescription": "Non perdere chiamate dei clienti in cantiere o officina: segreteria, SMS automatico, call center e centralino AI a confronto, a confronto.",
     "h1": "Come non perdere chiamate in cantiere o in officina: guida pratica per artigiani",
     "keyword": "non perdere chiamate in cantiere, gestire chiamate officina, chiamate perse artigiani, deviazione chiamata 61",
     "publishedAt": "2026-11-27",
@@ -247,7 +247,7 @@ export const GUIDES: GuideItem[] = [
             "items": [
               "Per un guasto urgente (caldaia spenta, salvavita che scatta, auto ferma), il cliente non aspetta 2 ore: richiama il secondo numero della lista dopo 30 secondi.",
               "Per una richiesta di tagliando, revisione o preventivo, una parte dei clienti lascia perdere o scrive a un concorrente che risponde prima.",
-              "A fine giornata ti ritrovi 8–12 chiamate senza risposta con solo un numero sconosciuto: non sai chi era un'urgenza da 300 €, chi voleva solo sapere l'orario e chi era telemarketing."
+              "A fine giornata ti ritrovi 8–12 chiamate senza risposta con solo un numero sconosciuto: non sai chi era un'urgenza, chi voleva solo sapere l'orario e chi era telemarketing."
             ]
           },
           {
@@ -266,7 +266,7 @@ export const GUIDES: GuideItem[] = [
               "Il cliente ottiene risposta subito?",
               "Raccoglie i dati del lavoro (targa/guasto/zona)?",
               "Filtra lo spam?",
-              "Costo mensile tipico"
+              "Come si paga"
             ],
             "rows": [
               [
@@ -274,28 +274,28 @@ export const GUIDES: GuideItem[] = [
                 "No (messaggio registrato)",
                 "Quasi mai (la maggior parte riattacca)",
                 "No",
-                "0 €"
+                "Già nel tuo contratto telefonico"
               ],
               [
                 "SMS automatico \"ti richiamo dopo\"",
                 "Parziale (solo testo)",
                 "No, devi comunque richiamare alla cieca",
                 "No",
-                "0–15 €"
+                "Dipende dall'operatore o dall'app"
               ],
               [
                 "Segretaria part-time / Call center esterno",
                 "Solo in fascia oraria",
                 "Sì, ma spesso poco tecnica",
                 "Sì",
-                "350–1.200 €"
+                "A pacchetto o a chiamata, secondo il fornitore"
               ],
               [
                 "Centralino AI + WhatsApp (*61*)",
                 "Sì, 24/7 in 2 squilli dopo il mancato ascolto",
                 "Sì (targa, indirizzo, codice errore, urgenza)",
                 "Sì",
-                "90–250 €"
+                "Preventivo su misura"
               ]
             ]
           }
@@ -507,7 +507,7 @@ export const GUIDES: GuideItem[] = [
             "ordered": false,
             "items": [
               "Ha senso se: hai un listino o una logica ricorrente (es. installazione caldaie/climatizzatori, serramenti, manutenzione programmata, tagliandi, impianti elettrici standard, forniture B2B) e perdi ore ogni settimana a copiare dati tra WhatsApp, Excel e PDF.",
-              "Non ha senso se: ogni progetto è un'opera unica da 100.000 € che richiede sopralluogo ingegneristico complesso e computo metrico interamente su misura (in quel caso l'AI serve meglio per qualificare il cliente prima del sopralluogo, non per calcolare il preventivo)."
+              "Non ha senso se: ogni progetto è un'opera unica che richiede sopralluogo ingegneristico complesso e computo metrico interamente su misura (in quel caso l'AI serve meglio per qualificare il cliente prima del sopralluogo, non per calcolare il preventivo)."
             ]
           }
         ]
@@ -542,13 +542,13 @@ export const GUIDES: GuideItem[] = [
   },
   {
     "slug": "segreteria-ai-vs-call-center-pmi",
-    "metaTitle": "Segreteria AI vs call center esterno per PMI: costi e dati",
-    "metaDescription": "Confronto diretto tra segreteria AI 24/7 e call center esterno per PMI italiane: costi reali al mese, copertura serale, qualità tecnica e conversione lead.",
+    "metaTitle": "Segreteria AI vs call center esterno per PMI: confronto",
+    "metaDescription": "Segreteria AI 24/7 e call center esterno per PMI a confronto: copertura serale, preventivo su misura, qualità tecnica e conversione lead.",
     "h1": "Segreteria AI vs call center esterno per PMI italiane: confronto costi e conversioni",
     "keyword": "segreteria AI vs call center, segretaria virtuale AI o call center, costi segretaria a distanza PMI, centralino AI PMI",
     "publishedAt": "2026-11-27",
     "readingTime": "6 min",
-    "inBreve": "Una segreteria AI costa in media 90–250 €/mese con copertura 24/7 inclusi sera e weekend, risponde senza attese anche a più chiamate simultanee e invia trascrizioni strutturate su WhatsApp o CRM. Un call center esterno o segretariato telefonico umano in Italia costa 300–1.200+ €/mese (spesso con extra a chiamata e limiti orari 9–18 lun–ven), ma resta preferibile quando servono empatia complessa, trattative delicate o gestione di reclami critici che richiedono discrezionalità umana.",
+    "inBreve": "Una segreteria AI, quotata su misura, copre 24/7 anche sera e weekend, risponde senza attese anche a più chiamate simultanee e invia trascrizioni strutturate su WhatsApp o CRM. Un call center esterno o segretariato telefonico umano ha spesso limiti orari 9–18 lun–ven ed extra a chiamata, ma resta preferibile quando servono empatia complessa, trattative delicate o gestione di reclami critici che richiedono discrezionalità umana.",
     "sections": [
       {
         "heading": "1. Il confronto diretto punto per punto (dati mercato italiano 2026)",
@@ -563,10 +563,10 @@ export const GUIDES: GuideItem[] = [
             ],
             "rows": [
               [
-                "Costo mensile indicativo",
-                "90–250 €/mese",
-                "300–1.200+ €/mese (spesso a pacchetti chiamate)",
-                "900–1.400 €/mese (costo azienda lordo)"
+                "Come si paga",
+                "Preventivo su misura, in base a volumi e integrazioni",
+                "Di solito a pacchetti di chiamate, con eventuali extra",
+                "Costo del personale, comprese ferie e malattie"
               ],
               [
                 "Orario di copertura",
@@ -667,8 +667,8 @@ export const GUIDES: GuideItem[] = [
     ],
     "faqs": [
       {
-        "question": "Quanto fa risparmiare una segreteria AI rispetto a un call center esterno?",
-        "answer": "A parità di copertura base, una segreteria AI costa indicativamente 90–250 €/mese 24/7 contro i 300–1.200+ €/mese di un segretariato umano esterno (spesso limitato agli orari d'ufficio), con un risparmio tipico del 60–75% e copertura notturna e festiva inclusa."
+        "question": "Come si confronta una segreteria AI con un call center esterno?",
+        "answer": "Una segreteria AI copre anche notte e festivi e gestisce più chiamate insieme, mentre un segretariato umano esterno è spesso limitato agli orari d'ufficio. La segreteria AI è quotata su misura: il confronto economico si fa sul tuo volume reale di chiamate, in una demo gratuita di 15 minuti."
       },
       {
         "question": "I clienti italiani accettano di parlare con una segreteria AI invece di un operatore?",
@@ -1048,7 +1048,7 @@ export const GUIDES: GuideItem[] = [
               ],
               [
                 "6. Quanto costa davvero?",
-                "Canone, cosa include e quali costi extra esistono, per iscritto. Per il chiavi in mano la fascia indicativa è 90–250 €/mese.",
+                "Cosa include il servizio e quali costi extra esistono, per iscritto. Ogni soluzione chiavi in mano è quotata su misura: il preventivo deve dire cosa comprende.",
                 "Costi non scritti o che cambiano senza spiegazione."
               ],
               [
@@ -1129,7 +1129,7 @@ export const GUIDES: GuideItem[] = [
       },
       {
         "question": "Quanto costa una segreteria AI?",
-        "answer": "Fascia indicativa 90–250 €/mese per il chiavi in mano; i dettagli sono nella pagina «Quanto costa una segretaria AI» di questo sito."
+        "answer": "Ogni soluzione è quotata su misura, in base a canali, volume di chiamate, integrazioni e flussi. Come si costruisce il preventivo è spiegato nella pagina «Quanto costa una segretaria AI» di questo sito."
       },
       {
         "question": "Posso provarla prima?",

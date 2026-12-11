@@ -43,7 +43,7 @@ export interface LongTailPage {
   stepsTitleBottom: string;
   stepsLede: string;
   steps: { title: string; text: string }[];
-  roiExample: { lostPerWeek: number; ticket: number };
+  roiExample: { lostPerWeek: number };
   useCasesTitleTop: string;
   useCasesTitleBottom: string;
   useCasesLede: string;
@@ -122,7 +122,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Attiviamo la deviazione", text: "Su occupato o non risposta. Si spegne con un codice." },
       { title: "Ricevi le schede", text: "Su WhatsApp, già ordinate per urgenza." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 150 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "Le chiamate di un idraulico,",
     useCasesTitleBottom: "gestite una per una",
     useCasesLede: "Regole diverse per ogni tipo di richiesta. Le decidi tu in fase di attivazione.",
@@ -241,7 +241,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Attiviamo la deviazione", text: "Su occupato o non risposta (*61*). Si spegne con un codice." },
       { title: "Ricevi le schede", text: "Su WhatsApp: nome, targa, misura o tipo di danno, urgenza." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 120 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "Gommisti e carrozzerie,",
     useCasesTitleBottom: "chiamata per chiamata",
     useCasesLede: "Regole diverse per cambio gomme, preventivi e sinistri. Le scriviamo con te.",
@@ -291,7 +291,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       {
         question: "Quanto costa?",
         answer:
-          "Per un servizio chiavi in mano la fascia indicativa è 90–250 € al mese, in base al volume di chiamate e alle integrazioni.",
+          "Ogni soluzione è quotata su misura (preventivo su misura), in base a canali, volume di chiamate e integrazioni.",
       },
     ],
     related: {
@@ -322,10 +322,10 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
     intent: "commerciale",
     title: "Quanto costa una segretaria AI per artigiani e PMI",
     metaDescription:
-      "Segretaria AI telefonica chiavi in mano: fascia indicativa 90–250 €/mese, cosa incide sul prezzo e come capire se si ripaga. Demo gratuita in 15 minuti.",
+      "Segretaria AI telefonica chiavi in mano, quotata su misura: cosa incide sul preventivo e come capire se si ripaga. Demo gratuita in 15 minuti.",
     eyebrow: "Segretaria AI · Costi",
     h1: "Quanto costa una segretaria AI (e quando si ripaga davvero)",
-    valueProp: "Chiavi in mano: fascia 90–250 € al mese. Si ripaga se recupera anche un solo lavoro.",
+    valueProp: "Chiavi in mano, con preventivo su misura. Si ripaga se recupera anche un solo lavoro.",
     formSector: "",
     formNeed: "Centralino AI",
     simulatorKey: "idraulici",
@@ -333,38 +333,38 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       tag: "CONTO",
       tone: "neutro",
       strong: "3 chiamate perse a settimana",
-      text: ". Una su tre sarebbe un lavoro da 150 €: oltre 600 € al mese che vanno a un concorrente.",
+      text: ". Una su tre sarebbe un lavoro vero: molti clienti ogni mese che vanno a un concorrente.",
       time: "21:47",
     },
     proof: STANDARD_PROOF,
     beforeAfter: {
       titleTop: "La domanda giusta",
       titleBottom: "non è solo «quanto costa».",
-      lede: "Confronta il canone con il fatturato che perdi quando nessuno risponde.",
+      lede: "Confronta il costo del servizio con i lavori che perdi quando nessuno risponde.",
       beforeLabel: "Senza segretaria AI",
       afterLabel: "Con la segretaria AI",
       before: [
         { time: "Lunedì", text: "Perdi tre chiamate mentre sei in cantiere o in officina." },
         { time: "Mercoledì", text: "Richiami. Il lavoro è già stato assegnato a un altro." },
-        { time: "Fine mese", text: "Quattro interventi andati altrove, oltre 600 € di fatturato." },
+        { time: "Fine mese", text: "Quattro interventi andati altrove." },
       ],
-      beforeResult: "il canone «risparmiato» costa di più",
+      beforeResult: "il risparmio costa di più",
       after: [
         { time: "Lunedì", text: "L'assistente risponde sul tuo numero, anche se sei occupato." },
         { time: "Stesso giorno", text: "Ti arriva su WhatsApp la scheda: nome, richiesta, urgenza." },
-        { time: "Fine mese", text: "Anche un solo lavoro recuperato ripaga la fascia 90–250 €." },
+        { time: "Fine mese", text: "Anche un solo lavoro recuperato aiuta a ripagare il servizio." },
       ],
       afterResult: "decidi tu con i tuoi numeri",
     },
     stepsTitleTop: "Cosa fa salire",
-    stepsTitleBottom: "o scendere il canone",
-    stepsLede: "Il punto esatto nella fascia dipende da volume, integrazioni e da quanta assistenza vuoi.",
+    stepsTitleBottom: "o scendere il preventivo",
+    stepsLede: "Il preventivo su misura dipende da volume, integrazioni e da quanta assistenza vuoi.",
     steps: [
-      { title: "Quante chiamate arrivano", text: "Il canone si costruisce sul volume reale: quante richieste perdi oggi, non su un listino fisso uguale per tutti." },
-      { title: "Le integrazioni che ti servono", text: "La base manda la scheda su WhatsApp. Calendario, promemoria o gestionale spostano il canone verso l'alto." },
+      { title: "Quante chiamate arrivano", text: "Il preventivo si costruisce sul volume reale: quante richieste perdi oggi, non su un listino fisso uguale per tutti." },
+      { title: "Le integrazioni che ti servono", text: "La base manda la scheda su WhatsApp. Calendario, promemoria o gestionale spostano il preventivo verso l'alto." },
       { title: "Configurazione inclusa", text: "Scriviamo noi regole, zone e tariffe, le testiamo con te e le aggiorniamo quando cambi listino o orari." },
     ],
-    roiExample: { lostPerWeek: 1, ticket: 150 },
+    roiExample: { lostPerWeek: 1 },
     useCasesTitleTop: "Cosa è compreso",
     useCasesTitleBottom: "nel servizio chiavi in mano",
     useCasesLede: "Non ti diamo un pannello da riempire la sera. Configuriamo, testiamo e seguiamo il servizio con te.",
@@ -399,7 +399,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       {
         question: "Quanto costa al mese una segretaria AI?",
         answer:
-          "Per un servizio chiavi in mano con assistenza continuativa la fascia indicativa è 90–250 € al mese. Il punto esatto dipende dal volume di chiamate e dalle integrazioni (WhatsApp, Google Calendar, gestionale).",
+          "Ogni soluzione è progettata e quotata su misura (preventivo su misura). Il costo dipende da canali, volume di chiamate, integrazioni (WhatsApp, Google Calendar, gestionale) e flussi da coprire.",
       },
       {
         question: "Devo cambiare numero di telefono?",
@@ -409,7 +409,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       {
         question: "Come capisco se mi conviene?",
         answer:
-          "Moltiplica le chiamate perse al mese per la quota che diventerebbe lavoro e per il valore medio di un intervento. Se il risultato supera il canone, conviene. Il calcolatore sul sito fa il conto per te.",
+          "Moltiplica le chiamate perse al mese per la quota che diventerebbe lavoro e per il valore medio di un intervento. Se il risultato supera il costo del servizio, conviene. Il calcolatore sul sito fa il conto per te.",
       },
       {
         question: "La segretaria AI è in regola con l'AI Act?",
@@ -437,9 +437,9 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       lede: "Raccontaci quante chiamate perdi e che integrazioni ti servono: ti rispondiamo entro 1 giorno lavorativo.",
     },
     publishedAt: "2026-12-01",
-    answer: "Una segreteria AI costa indicativamente 90–250 € al mese nella formula chiavi in mano, in base a chiamate gestite, orari coperti e integrazioni. Il costo preciso si definisce in una demo gratuita di 15 minuti, dopo aver visto il volume di chiamate reali.",
+    answer: "Ogni segreteria AI è progettata e quotata su misura: il preventivo dipende da chiamate gestite, orari coperti, canali e integrazioni. Non esiste un prezzo fisso uguale per tutti: il preventivo si definisce in una demo gratuita di 15 minuti, dopo aver visto il volume di chiamate reali.",
     updatedAt: "2026-12-10",
-    comparison: {"caption": "Cosa incide sul costo di una segreteria AI", "headers": ["Fattore", "Come incide"], "rows": [["Chiamate gestite", "Il volume di chiamate reali è il primo dato da guardare in demo"], ["Orari coperti", "Solo fuori orario o tutto il giorno: la copertura scelta cambia il canone"], ["Integrazioni", "WhatsApp, calendario o gestionale collegati vanno configurati"], ["Fascia indicativa", "90–250 € al mese, formula chiavi in mano"]]},
+    comparison: {"caption": "Cosa incide sul preventivo di una segreteria AI", "headers": ["Fattore", "Come incide"], "rows": [["Chiamate gestite", "Il volume di chiamate reali è il primo dato da guardare in demo"], ["Orari coperti", "Solo fuori orario o tutto il giorno: la copertura scelta cambia il preventivo"], ["Integrazioni", "WhatsApp, calendario o gestionale collegati vanno configurati"], ["Preventivo", "Su misura, definito dopo una demo gratuita di 15 minuti"]]},
   },
   {
     url: "https://www.assistenza-ai.it/soluzioni/risponditore-automatico-whatsapp-officina",
@@ -489,7 +489,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Colleghiamo il numero", text: "WhatsApp Business sulla piattaforma ufficiale di Meta, con le tue risposte." },
       { title: "Test e avvio", text: "Proviamo insieme le conversazioni, poi attivazione in pochi giorni lavorativi." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 150 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "Cosa fa il risponditore,",
     useCasesTitleBottom: "in pratica",
     useCasesLede: "Prenota, raccoglie foto e vocali, ricorda gli appuntamenti. Non fa diagnosi e non inventa prezzi.",
@@ -613,7 +613,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Se non rispondi", text: "La chiamata passa all'assistente con la deviazione su mancata risposta (*61*). Si spegne con ##61#." },
       { title: "Ricevi la scheda", text: "Su WhatsApp: nome, recapito, richiesta e urgenza, già pronta da richiamare." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 150 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "Per chi è pensata",
     useCasesTitleBottom: "questa segreteria",
     useCasesLede: "Artigiani, officine, studi e PMI senza centralinista. Le regole le scriviamo con te.",
@@ -663,7 +663,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       {
         question: "Quanto costa una segreteria telefonica AI?",
         answer:
-          "Per un servizio chiavi in mano con assistenza la fascia indicativa è 90–250 € al mese, in base a volume di chiamate e integrazioni.",
+          "Ogni soluzione è quotata su misura (preventivo su misura), in base a volume di chiamate, canali e integrazioni.",
       },
     ],
     related: {
@@ -740,7 +740,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Attiviamo la deviazione", text: "Sul tuo numero, solo quando non rispondi (*61*). L'assistente si presenta come assistente virtuale." },
       { title: "Ricevi le schede", text: "Su WhatsApp, con le urgenze in cima e i preventivi già ordinati." },
     ],
-    roiExample: { lostPerWeek: 2, ticket: 180 },
+    roiExample: { lostPerWeek: 2 },
     useCasesTitleTop: "Pronto intervento e preventivi,",
     useCasesTitleBottom: "gestiti in modo diverso",
     useCasesLede: "Le regole le decidi tu: urgenze subito, preventivi per infissi raccolti con calma.",
@@ -863,7 +863,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Attiviamo la deviazione", text: "Su mancata risposta o su occupato, sul numero di sempre dello studio." },
       { title: "Test e avvio", text: "Proviamo insieme le regole, poi attivazione in pochi giorni lavorativi." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 200 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "Cosa fa la segreteria AI",
     useCasesTitleBottom: "nello studio",
     useCasesLede: "Smista, fissa appuntamenti e risponde alle domande ripetitive. Non fa il commercialista.",
@@ -986,7 +986,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Colleghiamo WhatsApp e agenda", text: "Numero WhatsApp Business dello studio e calendario (Google Calendar o gestionale collegabile)." },
       { title: "Test e avvio", text: "Scriviamo e proviamo le risposte con voi, poi attivazione in pochi giorni lavorativi." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 120 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "Cosa gestisce il chatbot,",
     useCasesTitleBottom: "e cosa no",
     useCasesLede: "Prenota, sposta, ricorda. Non valuta sintomi e non dà indicazioni cliniche.",
@@ -1108,7 +1108,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Attiviamo la deviazione", text: "Su mancata risposta (*61*) sul numero che usi già. L'assistente si presenta come assistente virtuale." },
       { title: "Ricevi le schede", text: "Su WhatsApp, già scritte, da leggere tra una seduta e l'altra." },
     ],
-    roiExample: { lostPerWeek: 2, ticket: 80 },
+    roiExample: { lostPerWeek: 2 },
     useCasesTitleTop: "Cosa fa la segreteria AI",
     useCasesTitleBottom: "in studio",
     useCasesLede: "Raccoglie, sposta e risponde alle domande pratiche. Non dà indicazioni cliniche.",
@@ -1158,7 +1158,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       {
         question: "Quanto costa?",
         answer:
-          "Per un servizio chiavi in mano la fascia indicativa è 90–250 € al mese, in base a volume di chiamate e integrazioni.",
+          "Ogni soluzione è quotata su misura (preventivo su misura), in base a volume di chiamate, canali e integrazioni.",
       },
     ],
     related: {
@@ -1230,7 +1230,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Parte il promemoria", text: "Messaggio WhatsApp con data, ora, indirizzo e cosa portare, con modelli approvati da Meta." },
       { title: "Gestiamo la risposta", text: "«Confermo», «devo spostare» o una domanda: nuovo orario libero o disdetta segnalata a te." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 80 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "Chi lo usa,",
     useCasesTitleBottom: "settore per settore",
     useCasesLede: "Studi, officine e tecnici: ovunque ci siano appuntamenti che si possono dimenticare.",
@@ -1351,7 +1351,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Attiviamo la deviazione", text: "Su mancata risposta (*61*). L'assistente si presenta come assistente virtuale." },
       { title: "Ricevete le schede", text: "Su WhatsApp o email: proprietario, animale, motivo, urgenza." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 70 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "Cosa fa la segreteria AI",
     useCasesTitleBottom: "in ambulatorio",
     useCasesLede: "Prenota, segnala le urgenze e risponde alle domande frequenti. Non dà consigli clinici.",
@@ -1473,7 +1473,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       { title: "Costruiamo il pezzo che manca", text: "Schede chiare, bozze di preventivo e promemoria dove servono." },
       { title: "Colleghiamo gli strumenti", text: "Integrazioni graduali con CRM, gestionale, email o WhatsApp, senza migrare tutto." },
     ],
-    roiExample: { lostPerWeek: 3, ticket: 150 },
+    roiExample: { lostPerWeek: 3 },
     useCasesTitleTop: "I flussi che costruiamo,",
     useCasesTitleBottom: "uno alla volta",
     useCasesLede: "Non sostituiamo un gestionale già avviato se ti basta: aggiungiamo il pezzo che manca.",
@@ -1621,8 +1621,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       }
     ],
     "roiExample": {
-      "lostPerWeek": 3,
-      "ticket": 150
+      "lostPerWeek": 3
     },
     "useCasesTitleTop": "Quando serve,",
     "useCasesTitleBottom": "caso per caso",
@@ -1823,8 +1822,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       }
     ],
     "roiExample": {
-      "lostPerWeek": 3,
-      "ticket": 150
+      "lostPerWeek": 3
     },
     "useCasesTitleTop": "Quando basta uno,",
     "useCasesTitleBottom": "quando serve l'altro",
@@ -1871,7 +1869,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
       },
       {
         "question": "Quanto costa il centralino AI?",
-        "answer": "Fascia indicativa 90–250 €/mese per il chiavi in mano. Il costo dei centralini virtuali dipende dall'operatore e dal piano."
+        "answer": "Ogni centralino AI è quotato su misura (preventivo su misura), in base a canali, volume di chiamate e integrazioni. Il costo dei centralini virtuali dipende dall'operatore e dal piano."
       }
     ],
     "related": {
@@ -1933,7 +1931,7 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
         [
           "Costo",
           "Dipende dall'operatore e dal piano",
-          "Fascia indicativa 90–250 €/mese, chiavi in mano"
+          "Preventivo su misura, chiavi in mano"
         ]
       ]
     },
@@ -2037,7 +2035,3 @@ export function getLongTailLinkedFrom(path: string): LongTailPage[] {
   return LIVE_LONG_TAIL_PAGES.filter((p) => p.linkedFrom.some((u) => toPath(u) === path));
 }
 
-export function roiMonthly({ lostPerWeek, ticket }: LongTailPage["roiExample"]) {
-  const raw = lostPerWeek * ticket * 4.33;
-  return Math.round(raw / 50) * 50;
-}

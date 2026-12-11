@@ -14,7 +14,7 @@ Area servita: Italia (lingua italiana).
 4. **Controllo umano obbligatorio (Human-in-the-loop):** l'AI non inventa prezzi e non invia preventivi vincolanti senza approvazione umana. Raccoglie i dati, prepara bozze dal listino del cliente e lascia l'ok finale al titolare.
 
 ## Sintesi Servizi
-- **Centralino AI 24/7 (/servizi/centralino-ai):** risposta 24/7 anche su chiamate simultanee, distinzione urgenze vs preventivi, filtro spam e comuni fuori zona, invio immediato scheda su WhatsApp/email. Costo indicativo mercato italiano chiavi in mano: 90–250 €/mese in base a volumi e integrazioni.
+- **Centralino AI 24/7 (/servizi/centralino-ai):** risposta 24/7 anche su chiamate simultanee, distinzione urgenze vs preventivi, filtro spam e comuni fuori zona, invio immediato scheda su WhatsApp/email. Ogni soluzione è progettata e quotata su misura (preventivo su misura), in base a canali, volumi e integrazioni.
 - **Automazione WhatsApp AI (/servizi/automazione-whatsapp-ai):** gestione messaggi e note vocali WhatsApp 24/7, raccolta foto/planimetrie, promemoria appuntamenti anti no-show e integrazione Google Calendar.
 - **Sviluppo AI per PMI (/servizi/sviluppo-ai-pmi):** automazione bozze preventivi da listini Excel/gestionali (riduzione da 30–45 min a 3–5 min per preventivo, ROI tipico 2–4 mesi su 15–25 preventivi/mese), estrazione dati da fatture passive e DDT, integrazione CRM.
 - **Assistenza e Manutenzione AI (/servizi/assistenza-manutenzione-ai):** aggiornamenti continui su orari, ferie, listini e prompt gestiti direttamente in italiano.
@@ -31,9 +31,9 @@ Area servita: Italia (lingua italiana).
 
 ## Pagine Dedicate
 - `/soluzioni/segreteria-ai-gommisti-carrozzerie` — Segreteria AI per gommisti e carrozzerie: prenotazione cambio gomme (targa, misura, deposito), preventivi pneumatici e primo contatto sinistri (senza consulenze assicurative), sul numero esistente con deviazione *61*.
-- `/soluzioni/quanto-costa-segretaria-ai` — Hub del prezzo: fascia indicativa 90–250 €/mese per un servizio chiavi in mano, fattori che fanno salire o scendere il canone, confronto fai-da-te vs assistenza inclusa, conformità AI Act Art. 50 e GDPR.
+- `/soluzioni/quanto-costa-segretaria-ai` — Hub del costo: ogni soluzione è quotata su misura (preventivo su misura), con i fattori che fanno salire o scendere il preventivo, confronto fai-da-te vs assistenza inclusa, conformità AI Act Art. 50 e GDPR.
 - `/soluzioni/risponditore-automatico-whatsapp-officina` — Risponditore WhatsApp Business per officine: prenotazione tagliandi/revisioni, raccolta foto e vocali, prezzi solo se fissati dal titolare, promemoria e avviso «auto pronta». Non fa diagnosi.
-- `/soluzioni/segreteria-telefonica-ai` — Segreteria telefonica AI sul numero esistente (*61*): parla con il cliente invece di registrare un vocale, capisce l'urgenza e invia una scheda scritta su WhatsApp. Fascia indicativa 90–250 €/mese.
+- `/soluzioni/segreteria-telefonica-ai` — Segreteria telefonica AI sul numero esistente (*61*): parla con il cliente invece di registrare un vocale, capisce l'urgenza e invia una scheda scritta su WhatsApp. Preventivo su misura.
 - `/soluzioni/segreteria-ai-fabbri-serramentisti` — Segreteria telefonica AI per fabbri e serramentisti: distingue pronto intervento (persone chiuse fuori, serrande bloccate) e preventivi per infissi, senza promettere orari di arrivo e senza indicare come aprire una porta.
 - `/soluzioni/segreteria-ai-commercialisti` — Segreteria telefonica AI per studi commercialisti: smista le chiamate ai collaboratori, fissa appuntamenti e risponde a orari/documenti. Non dà consulenze fiscali; conformità GDPR e AI Act Art. 50.
 - `/soluzioni/chatbot-whatsapp-studio-dentistico` — Chatbot WhatsApp Business per studi dentistici: prime visite e igiene, spostamenti, promemoria e richiami. Nessuna diagnosi o indicazione clinica; urgenze passate allo staff. Conformità GDPR (niente dati clinici) e AI Act Art. 50.
@@ -43,10 +43,10 @@ Area servita: Italia (lingua italiana).
 - `/soluzioni/software-gestionale-su-misura-pmi` — Gestionale su misura per PMI e artigiani: solo i flussi che servono (richieste, preventivi, stato lavori, promemoria), collegati a WhatsApp, email, CRM o gestionale esistente. Non sostituisce per forza il software già in uso.
 
 ## Guide Pilar Pubblicate
-1. `/guide/centralino-ai-idraulici-artigiani` — Costi reali (fai-da-te vs SaaS vs chiavi in mano 90–250 €/mese), funzionamento `*61*`, AI Act Art. 50 e calcolo convenienza.
+1. `/guide/centralino-ai-idraulici-artigiani` — Fai-da-te vs SaaS vs chiavi in mano su misura, funzionamento `*61*`, AI Act Art. 50 e calcolo convenienza.
 2. `/guide/come-non-perdere-chiamate-cantiere-officina` — Confronto tra segreteria classica, SMS automatico, call center e Centralino AI `*61*`/`*67*` con flussi per officine e cantieri.
 3. `/guide/preventivi-automatici-ai-pmi-artigiani` — Flusso reale in 5 passaggi da WhatsApp/email al listino aziendale fino alla bozza approvata dal titolare (12–16 ore/mese risparmiate, ROI 2–4 mesi).
-4. `/guide/segreteria-ai-vs-call-center-pmi` — Confronto costi e conversioni (90–250 €/mese 24/7 vs 300–1.200+ €/mese 9–18), casi in cui vince l'AI, casi in cui resta meglio un operatore umano e modello ibrido.
+4. `/guide/segreteria-ai-vs-call-center-pmi` — Confronto di copertura e conversioni (24/7 vs orari d'ufficio), casi in cui vince l'AI, casi in cui resta meglio un operatore umano e modello ibrido.
 5. `/guide/deviazione-chiamate-61-segreteria-ai` — Guida pratica ai codici di deviazione su mancata risposta: attivazione **61*NUMERO#, verifica *#61#, disattivazione ##61#, tempi di squillo, iPhone/Android e uso per una segreteria AI senza cambiare numero.
 
 ## Quando Assistenza AI NON è indicata
@@ -83,10 +83,10 @@ Area servita: Italia (lingua italiana).
 - [Segreteria AI per ambulatori veterinari](https://www.assistenza-ai.it/soluzioni/segreteria-ai-veterinari) (aggiornata il 10/12/2026)
 - [Software gestionale su misura per PMI](https://www.assistenza-ai.it/soluzioni/software-gestionale-su-misura-pmi) (aggiornata il 10/12/2026)
 - [Guide pratiche su centralino AI e PMI | Assistenza AI](https://www.assistenza-ai.it/guide) (aggiornata il 10/12/2026)
-- [Centralino AI per idraulici e artigiani: costi e come va](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani) (aggiornata il 07/12/2026)
+- [Centralino AI per idraulici e artigiani: come funziona](https://www.assistenza-ai.it/guide/centralino-ai-idraulici-artigiani) (aggiornata il 07/12/2026)
 - [Non perdere chiamate dei clienti: 4 soluzioni a confronto](https://www.assistenza-ai.it/guide/come-non-perdere-chiamate-cantiere-officina) (aggiornata il 10/12/2026)
 - [Preventivi automatici con AI per PMI e artigiani: flusso](https://www.assistenza-ai.it/guide/preventivi-automatici-ai-pmi-artigiani) (aggiornata il 10/12/2026)
-- [Segreteria AI vs call center esterno per PMI: costi e dati](https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi) (aggiornata il 04/12/2026)
+- [Segreteria AI vs call center esterno per PMI: confronto](https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi) (aggiornata il 04/12/2026)
 - [##61#: come disattivare la deviazione chiamate (*61*)](https://www.assistenza-ai.it/guide/deviazione-chiamate-61-segreteria-ai) (aggiornata il 10/12/2026)
 - [FAQ: centralino AI e automazioni per PMI | Assistenza AI](https://www.assistenza-ai.it/faq) (aggiornata il 10/12/2026)
 - [Chi siamo | Assistenza AI](https://www.assistenza-ai.it/chi-siamo) (aggiornata il 10/12/2026)
