@@ -10,10 +10,14 @@ const GPREV = "/guide/preventivi-automatici-ai-pmi-artigiani";
 const GCALL = "/guide/segreteria-ai-vs-call-center-pmi";
 const GMESS = "/guide/messaggio-segreteria-telefonica-professionale";
 const WMESS = "/soluzioni/messaggio-automatico-chiamata-persa-whatsapp";
+const GSCEG = "/guide/come-scegliere-segreteria-ai";
+const GFUORI = "/guide/messaggio-fuori-orario-whatsapp-business";
+const CVAI = "/soluzioni/centralino-virtuale-o-centralino-ai";
 const S = "/soluzioni/";
 
 export const CURATED_LINKS: Record<string, CuratedLink[]> = {
   "/guide/come-non-perdere-chiamate-cantiere-officina": [
+    { href: GFUORI, label: "Messaggio fuori orario su WhatsApp Business: esempi pronti" },
     { href: GMESS, label: "12 esempi di messaggio di segreteria telefonica professionale da copiare" },
     { href: WMESS, label: "Messaggio automatico su WhatsApp dopo una chiamata persa" },
     { href: G61, label: "Codici *61* e ##61#: attivare e disattivare la deviazione" },
@@ -24,6 +28,7 @@ export const CURATED_LINKS: Record<string, CuratedLink[]> = {
     { href: GCANT, label: "Quattro soluzioni per non perdere le chiamate dei clienti" },
   ],
   "/servizi/centralino-ai": [
+    { href: CVAI, label: "Centralino virtuale o centralino AI: le differenze" },
     { href: G61, label: "Guida ai codici: attivare *61* e disattivare la deviazione con ##61#" },
     { href: GCANT, label: "Quattro modi per non perdere le chiamate dei clienti, a confronto" },
     { href: `${S}quanto-costa-segretaria-ai`, label: "Quanto costa una segretaria AI al mese" },
@@ -59,22 +64,35 @@ export const CURATED_LINKS: Record<string, CuratedLink[]> = {
     { href: `${S}promemoria-appuntamenti-whatsapp`, label: "Promemoria appuntamenti WhatsApp contro i no-show" },
     { href: GMESS, label: "Messaggio di segreteria per uno studio medico: esempi pronti" },
   ],
+  "/guide/segreteria-ai-vs-call-center-pmi": [
+    { href: GSCEG, label: "Come scegliere una segreteria AI: le 8 domande da fare" },
+    { href: CVAI, label: "Centralino virtuale o centralino AI: le differenze" },
+  ],
+  "/servizi/automazione-whatsapp-ai": [
+    { href: GFUORI, label: "Messaggio fuori orario su WhatsApp Business: esempi e impostazione" },
+    { href: WMESS, label: "Messaggio automatico su WhatsApp dopo una chiamata persa" },
+  ],
   [`${S}segreteria-ai-gommisti-carrozzerie`]: [
     { href: GCANT, label: "Guida: gestire le chiamate quando sei sotto un ponte" },
     { href: G61, label: "Deviazione chiamate: cosa digitare e come disattivarla" },
     { href: `${S}quanto-costa-segretaria-ai`, label: "Quanto costa una segretaria AI" },
   ],
   [`${S}quanto-costa-segretaria-ai`]: [
+    { href: GSCEG, label: "Prima di firmare: 8 domande da fare al fornitore" },
+    { href: CVAI, label: "Centralino virtuale o centralino AI: differenze di costo e funzioni" },
     { href: GCALL, label: "Segreteria AI o call center esterno: il confronto" },
     { href: `${S}segreteria-telefonica-ai`, label: "Segreteria telefonica AI: come funziona" },
     { href: G61, label: "Costo della deviazione: cosa verificare con l'operatore" },
   ],
   [`${S}risponditore-automatico-whatsapp-officina`]: [
+    { href: GFUORI, label: "Messaggio fuori orario su WhatsApp Business: esempi da copiare" },
     { href: `${S}promemoria-appuntamenti-whatsapp`, label: "Promemoria appuntamenti su WhatsApp" },
     { href: `${S}segreteria-ai-gommisti-carrozzerie`, label: "Segreteria AI per gommisti e carrozzerie" },
     { href: GCANT, label: "Chiamate perse in officina: guida pratica" },
   ],
   [`${S}segreteria-telefonica-ai`]: [
+    { href: CVAI, label: "Centralino virtuale o centralino AI: cosa cambia" },
+    { href: GSCEG, label: "Come scegliere una segreteria AI: 8 domande da fare" },
     { href: G61, label: "Come attivare e disattivare la deviazione chiamate" },
     { href: `${S}quanto-costa-segretaria-ai`, label: "Quanto costa una segretaria AI" },
     { href: GCALL, label: "Confronto con un call center esterno" },

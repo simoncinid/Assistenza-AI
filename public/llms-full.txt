@@ -1,6 +1,6 @@
 # Assistenza AI (https://www.assistenza-ai.it) — Documentazione Completa per Motori AI
 
-Ultimo aggiornamento: 10/12/2026
+Ultimo aggiornamento: 11/12/2026
 
 ## Identità e Posizionamento
 Assistenza AI è un servizio italiano specializzato in sviluppo, configurazione e assistenza continuativa di sistemi di intelligenza artificiale chiavi in mano per PMI (5–100 dipendenti), artigiani e studi professionali in Italia.
@@ -55,7 +55,7 @@ Area servita: Italia (lingua italiana).
 - Realtà con segreteria interna multi-linea già coperta su tutte le fasce orarie e weekend.
 
 <!-- sitemap-index:start -->
-## Indice completo delle pagine (aggiornato il 10/12/2026, stessa fonte di sitemap.xml)
+## Indice completo delle pagine (aggiornato il 11/12/2026, stessa fonte di sitemap.xml)
 - [Assistenza AI: centralino AI e WhatsApp AI per PMI](https://www.assistenza-ai.it/) (aggiornata il 10/12/2026)
 - [Servizi AI per PMI, artigiani e studi | Assistenza AI](https://www.assistenza-ai.it/servizi) (aggiornata il 27/11/2026)
 - [Centralino AI 24/7 per artigiani e PMI | Assistenza AI](https://www.assistenza-ai.it/servizi/centralino-ai) (aggiornata il 10/12/2026)
@@ -93,4 +93,7 @@ Area servita: Italia (lingua italiana).
 - [Contatti e Demo Gratuita | Assistenza AI](https://www.assistenza-ai.it/contatti) (aggiornata il 27/11/2026)
 - [Messaggio segreteria telefonica professionale: 12 esempi](https://www.assistenza-ai.it/guide/messaggio-segreteria-telefonica-professionale) (aggiornata il 10/12/2026)
 - [Chiamata persa, risposta su WhatsApp: nessun cliente perso](https://www.assistenza-ai.it/soluzioni/messaggio-automatico-chiamata-persa-whatsapp) (aggiornata il 10/12/2026)
+- [Centralino virtuale o centralino AI: differenze e costi](https://www.assistenza-ai.it/soluzioni/centralino-virtuale-o-centralino-ai) (aggiornata il 11/12/2026)
+- [Come scegliere una segreteria AI: 8 domande da fare](https://www.assistenza-ai.it/guide/come-scegliere-segreteria-ai) (aggiornata il 11/12/2026)
+- [Messaggio fuori orario WhatsApp Business: esempi pronti](https://www.assistenza-ai.it/guide/messaggio-fuori-orario-whatsapp-business) (aggiornata il 11/12/2026)
 <!-- sitemap-index:end -->

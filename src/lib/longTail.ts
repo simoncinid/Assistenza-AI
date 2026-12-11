@@ -1747,6 +1747,215 @@ export const LONG_TAIL_PAGES: LongTailPage[] = [
         ]
       ]
     }
+  },
+  {
+    "url": "https://www.assistenza-ai.it/soluzioni/centralino-virtuale-o-centralino-ai",
+    "keyword": "centralino virtuale o centralino AI",
+    "intent": "informativo-commerciale",
+    "title": "Centralino virtuale o centralino AI: differenze e costi",
+    "metaDescription": "Centralino virtuale (VoIP) o centralino AI? Differenze pratiche su numero, risposta automatica, urgenze e costi per un'attività piccola.",
+    "eyebrow": "Centralino AI · Confronto",
+    "h1": "Centralino virtuale o centralino AI: cosa cambia per un'attività piccola",
+    "valueProp": "Il centralino virtuale smista le chiamate; il centralino AI risponde e raccoglie la richiesta.",
+    "formSector": "PMI",
+    "formNeed": "Centralino AI",
+    "simulatorKey": "pmi",
+    "heroExample": {
+      "tag": "URGENTE",
+      "tone": "urgente",
+      "strong": "Chiamata fuori orario: perdita d'acqua in cucina.",
+      "text": " Nome, numero e comune già raccolti. Il centralino AI ti ha mandato il riepilogo su WhatsApp.",
+      "time": "21:40"
+    },
+    "proof": STANDARD_PROOF,
+    "beforeAfter": {
+      "titleTop": "Un centralino che smista,",
+      "titleBottom": "ma nessuno risponde.",
+      "lede": "Il centralino virtuale instrada la chiamata; se non c'è nessuno, la chiamata resta comunque senza risposta.",
+      "beforeLabel": "Solo centralino virtuale",
+      "afterLabel": "Con il centralino AI",
+      "before": [
+        {
+          "time": "18:30",
+          "text": "Il cliente chiama; il menu vocale lo smista verso un interno."
+        },
+        {
+          "time": "18:31",
+          "text": "Nessuno è disponibile: la chiamata squilla a vuoto."
+        },
+        {
+          "time": "Sera",
+          "text": "Trovi una chiamata persa e non sai di cosa si trattasse."
+        }
+      ],
+      "beforeResult": "nessuna risposta",
+      "after": [
+        {
+          "time": "18:30",
+          "text": "Il cliente chiama; se nessuno risponde interviene il centralino AI."
+        },
+        {
+          "time": "18:31",
+          "text": "L'assistente capisce la richiesta e filtra l'urgenza."
+        },
+        {
+          "time": "18:33",
+          "text": "Ricevi il riepilogo su WhatsApp e richiami con la richiesta già chiara."
+        }
+      ],
+      "afterResult": "richiesta raccolta"
+    },
+    "stepsTitleTop": "Come funziona",
+    "stepsTitleBottom": "il centralino AI",
+    "stepsLede": "Si attiva sul numero che hai già, con la deviazione su mancata risposta.",
+    "steps": [
+      {
+        "title": "Il tuo numero resta lo stesso",
+        "text": "Attivi la deviazione su mancata risposta: i clienti chiamano come sempre."
+      },
+      {
+        "title": "L'assistente risponde",
+        "text": "Quando non puoi farlo, capisce la richiesta in italiano e filtra le urgenze."
+      },
+      {
+        "title": "Ricevi il riepilogo",
+        "text": "Nome, numero, motivo e urgenza su WhatsApp o email, pronti da richiamare."
+      }
+    ],
+    "roiExample": {
+      "lostPerWeek": 3,
+      "ticket": 150
+    },
+    "useCasesTitleTop": "Quando basta uno,",
+    "useCasesTitleBottom": "quando serve l'altro",
+    "useCasesLede": "Tre situazioni tipiche di un'attività piccola.",
+    "useCases": [
+      {
+        "when": "01 · Persone al telefono",
+        "tag": "VoIP",
+        "tone": "neutro",
+        "title": "Basta il centralino virtuale",
+        "text": "Hai sempre qualcuno che risponde e vuoi solo smistare le chiamate tra interni o reparti.",
+        "outcome": "Chiamate instradate"
+      },
+      {
+        "when": "02 · Nessuno disponibile",
+        "tag": "AI",
+        "tone": "urgente",
+        "title": "Serve il centralino AI",
+        "text": "Sei in cantiere, in seduta o fuori orario: l'assistente risponde e ti manda il riepilogo.",
+        "outcome": "Richiesta raccolta"
+      },
+      {
+        "when": "03 · Entrambi",
+        "tag": "Insieme",
+        "tone": "appuntamento",
+        "title": "Il virtuale smista, l'AI risponde",
+        "text": "Il centralino virtuale instrada le chiamate; quando nessuno è disponibile risponde l'AI.",
+        "outcome": "Nessuna chiamata a vuoto"
+      }
+    ],
+    "faqLede": "Le domande che ci fanno quando confrontano le due soluzioni.",
+    "faqs": [
+      {
+        "question": "Cos'è un centralino virtuale?",
+        "answer": "Un centralino in cloud che smista le chiamate (menu vocale, interni, code). Non risponde per te: le chiamate vanno comunque a una persona."
+      },
+      {
+        "question": "Cos'è un centralino AI?",
+        "answer": "Un assistente che risponde, capisce la richiesta, filtra le urgenze e invia un riepilogo. Si attiva sul numero esistente."
+      },
+      {
+        "question": "Posso usarli insieme?",
+        "answer": "Sì: il centralino virtuale smista, l'AI risponde quando nessuno è disponibile."
+      },
+      {
+        "question": "Quanto costa il centralino AI?",
+        "answer": "Fascia indicativa 90–250 €/mese per il chiavi in mano. Il costo dei centralini virtuali dipende dall'operatore e dal piano."
+      }
+    ],
+    "related": {
+      "settore": "https://www.assistenza-ai.it/settori/pmi",
+      "servizio": "https://www.assistenza-ai.it/servizi/centralino-ai",
+      "guida": "https://www.assistenza-ai.it/guide/segreteria-ai-vs-call-center-pmi"
+    },
+    "linkedFrom": [
+      "https://www.assistenza-ai.it/servizi/centralino-ai",
+      "https://www.assistenza-ai.it/soluzioni/segreteria-telefonica-ai",
+      "https://www.assistenza-ai.it/soluzioni/quanto-costa-segretaria-ai"
+    ],
+    "anchor": "Centralino virtuale o centralino AI: le differenze",
+    "breadcrumbParent": {
+      "name": "Soluzioni",
+      "path": "/soluzioni"
+    },
+    "breadcrumbName": "Virtuale o AI",
+    "leadBand": {
+      "heading": "Non sai quale dei due ti serve?",
+      "lede": "Demo di 15 minuti sul tuo caso. Se non fa per te, te lo diciamo noi."
+    },
+    "publishedAt": "2026-12-11",
+    "answer": "Un centralino virtuale è un centralino in cloud che smista le chiamate (menu vocale, interni, code) ma non risponde per te: le chiamate arrivano comunque a una persona. Un centralino AI risponde, capisce la richiesta, filtra le urgenze e invia un riepilogo, sul numero che hai già. Si possono usare insieme: il virtuale smista, l'AI risponde quando nessuno è disponibile.",
+    "updatedAt": "2026-12-11",
+    "comparison": {
+      "caption": "Centralino virtuale e centralino AI a confronto",
+      "headers": [
+        "Aspetto",
+        "Centralino virtuale",
+        "Centralino AI"
+      ],
+      "rows": [
+        [
+          "Smista le chiamate",
+          "Sì: menu vocale, interni, code",
+          "Non è il suo compito: risponde e raccoglie la richiesta"
+        ],
+        [
+          "Risponde alla chiamata",
+          "No: la chiamata arriva a una persona",
+          "Sì, in italiano, quando non puoi farlo"
+        ],
+        [
+          "Filtra le urgenze",
+          "No",
+          "Sì, e te le segnala"
+        ],
+        [
+          "Numero invariato",
+          "Dipende dal servizio e dall'operatore",
+          "Sì, con la deviazione su mancata risposta"
+        ],
+        [
+          "Chi risponde",
+          "Una persona",
+          "L'assistente AI"
+        ],
+        [
+          "Costo",
+          "Dipende dall'operatore e dal piano",
+          "Fascia indicativa 90–250 €/mese, chiavi in mano"
+        ]
+      ]
+    },
+    "topic": {
+      "heading": "Quando basta il centralino virtuale e quando serve l'AI",
+      "answer": "Se hai sempre qualcuno che risponde, il centralino virtuale basta per smistare le chiamate. Se nessuno è disponibile quando il cliente chiama, perché lavori in cantiere, sei in seduta o è fuori orario, serve un assistente che risponda: il centralino AI. Le due soluzioni non si escludono, e molte attività le usano insieme.",
+      "items": [
+        {
+          "label": "Basta il virtuale",
+          "text": "hai persone che rispondono negli orari di lavoro e vuoi solo instradare le chiamate."
+        },
+        {
+          "label": "Serve l'AI",
+          "text": "chi risponde non c'è sempre: l'assistente raccoglie la richiesta e ti segnala le urgenze."
+        },
+        {
+          "label": "Entrambi",
+          "text": "il virtuale smista, l'AI risponde quando nessuno è disponibile; vedi [Centralino AI](/servizi/centralino-ai)."
+        }
+      ],
+      "after": "Quando NON ti serve il centralino AI: rispondi sempre tu o qualcuno in ufficio, anche fuori orario."
+    }
   }
 ];
 

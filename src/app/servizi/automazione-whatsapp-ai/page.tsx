@@ -2,6 +2,7 @@ import { WhatsAppMockupCard } from "@/components/HeroVisuals";
 import type { Metadata } from "next";
 import { LeadBand } from "@/components/LeadBand";
 import { JsonLd } from "@/components/JsonLd";
+import { CuratedLinks } from "@/components/CuratedLinks";
 import { RelatedLongTail } from "@/components/longtail/RelatedLongTail";
 import { getServiceJsonLd } from "@/lib/site";
 
@@ -63,6 +64,7 @@ export default function AutomazioneWhatsappPage() {
         </div>
 
         <RelatedLongTail path="/servizi/automazione-whatsapp-ai" className="mt-10" />
+        <CuratedLinks path="/servizi/automazione-whatsapp-ai" className="mt-6" />
 
         <LeadBand defaultNeed="WhatsApp AI" title="Vuoi automatizzare WhatsApp nella tua azienda?" />
       </div>

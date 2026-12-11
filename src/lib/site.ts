@@ -833,4 +833,7 @@ export const LINK_LABELS: Record<string, string> = {
   "/soluzioni/software-gestionale-su-misura-pmi": "Software gestionale su misura per PMI",
   "/guide/messaggio-segreteria-telefonica-professionale": "Messaggio di segreteria telefonica professionale: 12 esempi",
   "/soluzioni/messaggio-automatico-chiamata-persa-whatsapp": "Messaggio automatico su WhatsApp dopo una chiamata persa",
+  "/soluzioni/centralino-virtuale-o-centralino-ai": "Centralino virtuale o centralino AI: differenze e costi",
+  "/guide/come-scegliere-segreteria-ai": "Come scegliere una segreteria AI: 8 domande da fare",
+  "/guide/messaggio-fuori-orario-whatsapp-business": "Messaggio fuori orario WhatsApp Business: esempi pronti",
 };

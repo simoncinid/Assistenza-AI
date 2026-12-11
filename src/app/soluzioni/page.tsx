@@ -31,6 +31,7 @@ const HUB_LINES: Record<string, { group: "mestiere" | "whatsapp" | "costi"; line
   "segreteria-telefonica-ai": { group: "costi", line: "Che cosa cambia rispetto alla segreteria classica e come si collega al numero che hai già." },
   "quanto-costa-segretaria-ai": { group: "costi", line: "Da cosa dipende il costo e come stimare se conviene nel tuo caso." },
   "software-gestionale-su-misura-pmi": { group: "costi", line: "Quando un gestionale su misura ha senso rispetto a un software standard." },
+  "centralino-virtuale-o-centralino-ai": { group: "costi", line: "Centralino virtuale (VoIP) o centralino AI: cosa fa ciascuno, quando basta uno e quando servono entrambi." },
   "messaggio-automatico-chiamata-persa-whatsapp": { group: "whatsapp", line: "Dopo una chiamata senza risposta, il cliente riceve un messaggio WhatsApp e può scrivere cosa gli serve." },
 };
 const GUIDE_LINES: Record<string, string> = {
@@ -39,6 +40,8 @@ const GUIDE_LINES: Record<string, string> = {
   "preventivi-automatici-ai-pmi-artigiani": "Dalla richiesta su WhatsApp o email alla bozza di preventivo da approvare.",
   "segreteria-ai-vs-call-center-pmi": "Dove conviene una segreteria AI e dove resta meglio una persona.",
   "centralino-ai-idraulici-artigiani": "Costi e funzionamento del centralino AI per chi lavora in cantiere.",
+  "come-scegliere-segreteria-ai": "8 domande da fare a qualsiasi fornitore prima di firmare, con cosa aspettarti e quando diffidare.",
+  "messaggio-fuori-orario-whatsapp-business": "5 messaggi da copiare, come impostarlo in WhatsApp Business e quando non basta più.",
   "messaggio-segreteria-telefonica-professionale": "12 testi di segreteria pronti da copiare, per artigiani, officine e studi.",
 };
 const GROUP_TITLES = { mestiere: "Segreteria e centralino per mestiere", whatsapp: "WhatsApp per prenotazioni e clienti", costi: "Costi, confronti e software" } as const;

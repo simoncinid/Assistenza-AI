@@ -994,6 +994,268 @@ export const GUIDES: GuideItem[] = [
     ],
     "defaultSector": "Artigiano",
     "defaultNeed": "Centralino AI"
+  },
+  {
+    "slug": "come-scegliere-segreteria-ai",
+    "metaTitle": "Come scegliere una segreteria AI: 8 domande da fare",
+    "metaDescription": "8 domande da fare a qualsiasi fornitore di segreteria AI: numero attuale, urgenze, GDPR e AI Act, riepilogo su WhatsApp, costi e come si disdice.",
+    "h1": "Come scegliere una segreteria AI: 8 domande da fare prima di firmare",
+    "keyword": "come scegliere una segreteria AI",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "readingTime": "5 min",
+    "inBreve": "Per scegliere una segreteria AI fai queste 8 domande a qualsiasi fornitore: se resta il numero attuale, come gestisce le urgenze, dove finiscono i dati, se dichiara di essere un'AI, che riepilogo ricevi, quanto costa, come si disdice e chi fa assistenza. Sotto trovi cosa aspettarti e quando diffidare.",
+    "sections": [
+      {
+        "heading": "Le 8 domande da fare al fornitore",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Valgono con qualsiasi fornitore, anche con noi. Per ogni domanda trovi cosa aspettarti e quando è meglio diffidare."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Domanda",
+              "Cosa aspettarti",
+              "Quando diffidare"
+            ],
+            "rows": [
+              [
+                "1. Il mio numero resta lo stesso?",
+                "Sì: si attiva con la deviazione su mancata risposta, senza cambiare numero né installare apparecchi.",
+                "Ti chiede di cambiare numero o di spostarlo su un'altra linea senza spiegare perché."
+              ],
+              [
+                "2. Come gestisce le urgenze?",
+                "Riconosce le urgenze con regole che decidi tu e te le segnala subito.",
+                "Tratta tutte le chiamate allo stesso modo."
+              ],
+              [
+                "3. Dove finiscono i dati (GDPR)?",
+                "Informativa chiara, solo i dati necessari, nessun uso dei dati dei tuoi clienti per addestrare modelli, e indicazione di dove sono conservati.",
+                "Risposte vaghe o nessun documento scritto."
+              ],
+              [
+                "4. Dichiara di essere un'AI?",
+                "Sì: all'inizio della chiamata si presenta come assistente virtuale (AI Act, Art. 50).",
+                "Finge di essere una persona."
+              ],
+              [
+                "5. Che riepilogo ricevo?",
+                "Una scheda con nome, numero, motivo e urgenza, su WhatsApp o email.",
+                "Ricevi solo una registrazione o una trascrizione grezza da rileggere."
+              ],
+              [
+                "6. Quanto costa davvero?",
+                "Canone, cosa include e quali costi extra esistono, per iscritto. Per il chiavi in mano la fascia indicativa è 90–250 €/mese.",
+                "Costi non scritti o che cambiano senza spiegazione."
+              ],
+              [
+                "7. Come si disdice?",
+                "Preavviso e condizioni chiari, e cosa succede al tuo numero: con la deviazione basta disattivarla.",
+                "Vincoli lunghi o procedure di disdetta poco chiare."
+              ],
+              [
+                "8. Chi fa assistenza?",
+                "Chi modifica orari, risposte e ferie, e in quanto tempo, in italiano.",
+                "Solo documentazione o ticket, senza tempi di risposta."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Self-service o chiavi in mano",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Cambia chi configura e mantiene la segreteria nel tempo."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Aspetto",
+              "Self-service",
+              "Chiavi in mano"
+            ],
+            "rows": [
+              [
+                "Chi configura",
+                "Tu, con i tuoi tempi",
+                "Il fornitore, sul tuo caso"
+              ],
+              [
+                "Chi aggiorna orari e risposte",
+                "Tu",
+                "Il fornitore, su tua richiesta"
+              ],
+              [
+                "Quando conviene",
+                "Hai tempo e voglia di configurarla",
+                "Vuoi averla pronta e mantenuta da altri"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Quando un'altra soluzione è meglio della nostra",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Rispondi sempre o hai qualcuno in ufficio che lo fa: non ti serve una segreteria AI.",
+              "Fai trattative lunghe o gestisci rapporti delicati al telefono: una persona resta più adatta; vedi il confronto con il [call center esterno](/guide/segreteria-ai-vs-call-center-pmi).",
+              "Hai solo bisogno di smistare le chiamate tra più interni: basta un centralino virtuale; vedi [centralino virtuale o centralino AI](/soluzioni/centralino-virtuale-o-centralino-ai)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Per i costi indicativi: [quanto costa una segretaria AI](/soluzioni/quanto-costa-segretaria-ai). Per capire come funziona sul tuo numero: [segreteria telefonica AI](/soluzioni/segreteria-telefonica-ai)."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quali domande fare a un fornitore di segreteria AI?",
+        "answer": "Se resta il numero attuale, come gestisce le urgenze, dove finiscono i dati (GDPR), se dichiara di essere un'AI (AI Act Art. 50), che riepilogo ricevi, quanto costa, come si disdice, chi fa assistenza."
+      },
+      {
+        "question": "Meglio un'app self-service o un servizio chiavi in mano?",
+        "answer": "Il self-service costa meno se hai tempo per configurarlo; il chiavi in mano è per chi vuole che la configurazione sia fatta e mantenuta da altri."
+      },
+      {
+        "question": "Quanto costa una segreteria AI?",
+        "answer": "Fascia indicativa 90–250 €/mese per il chiavi in mano; i dettagli sono nella pagina «Quanto costa una segretaria AI» di questo sito."
+      },
+      {
+        "question": "Posso provarla prima?",
+        "answer": "Sì: il simulatore sulla home e la demo gratuita di 15 minuti."
+      }
+    ],
+    "relatedPaths": [
+      "/soluzioni/segreteria-telefonica-ai",
+      "/soluzioni/quanto-costa-segretaria-ai",
+      "/guide/segreteria-ai-vs-call-center-pmi",
+      "/soluzioni/centralino-virtuale-o-centralino-ai",
+      "/#simulatore"
+    ],
+    "defaultSector": "PMI",
+    "defaultNeed": "Centralino AI"
+  },
+  {
+    "slug": "messaggio-fuori-orario-whatsapp-business",
+    "metaTitle": "Messaggio fuori orario WhatsApp Business: esempi pronti",
+    "metaDescription": "Messaggio fuori orario WhatsApp Business: esempi da copiare, come impostarlo e quando non basta più un messaggio automatico fisso. Guida passo passo.",
+    "h1": "Messaggio fuori orario su WhatsApp Business: esempi da copiare e come impostarlo",
+    "keyword": "messaggio fuori orario whatsapp business",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "readingTime": "5 min",
+    "inBreve": "Un messaggio fuori orario su WhatsApp Business dice quando sei chiuso, quando risponderai e cosa può fare il cliente nel frattempo. Qui trovi 5 esempi da copiare per officina, idraulico, studio, negozio e urgenze, come impostarlo nell'app e quando un messaggio fisso non basta più a raccogliere le richieste.",
+    "sections": [
+      {
+        "heading": "5 esempi da copiare",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sostituisci [nome], [giorno], [ora] e [giorni e orari] con i tuoi dati."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Per chi",
+              "Messaggio"
+            ],
+            "rows": [
+              [
+                "Officina",
+                "Ciao, l'officina [nome] è chiusa. Riapriamo [giorno] alle [ora]. Scrivi targa, tipo di intervento e quando puoi portare l'auto: ti rispondiamo alla riapertura."
+              ],
+              [
+                "Idraulico",
+                "Ciao, sono [nome attività]. Al momento non posso rispondere. Scrivi il comune e il problema, con una foto se puoi: ti rispondo appena possibile."
+              ],
+              [
+                "Studio",
+                "Buongiorno, lo studio [nome] è chiuso. Siamo aperti [giorni e orari]. Lasciate nome e motivo del messaggio: vi risponderemo alla riapertura."
+              ],
+              [
+                "Negozio",
+                "Ciao, grazie per averci scritto. Il negozio [nome] è chiuso e riapre [giorno] alle [ora]. Scrivici cosa cerchi: ti rispondiamo appena apriamo."
+              ],
+              [
+                "Urgenza",
+                "Ciao, siamo fuori orario. Se è un'urgenza scrivi «URGENTE», il comune e il problema: ti ricontattiamo con priorità appena possibile."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Come impostarlo, passo passo",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Apri WhatsApp Business e vai nelle impostazioni dell'attività, voce «Strumenti per l'azienda».",
+              "Scegli «Messaggio di assenza» e attiva l'invio.",
+              "Scrivi il testo: quando riapri, cosa può fare il cliente nel frattempo.",
+              "Imposta quando inviarlo: sempre, in un periodo scelto da te o fuori dall'orario di lavoro. Per quest'ultima opzione inserisci prima gli orari nel profilo dell'attività.",
+              "Scegli i destinatari e salva."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Il nome e la posizione delle voci possono cambiare con la versione e la lingua dell'app: se non trovi «Messaggio di assenza», cerca la parola «assenza» tra le impostazioni. Il messaggio risponde solo alle chat, non alle chiamate."
+          }
+        ]
+      },
+      {
+        "heading": "Quando un messaggio fisso non basta",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un messaggio fisso dice al cliente che sei chiuso, ma non raccoglie le informazioni che ti servono. Se per rispondere hai bisogno di zona, urgenza e foto, o di fissare un appuntamento, serve un assistente che continui la conversazione: [automazione WhatsApp AI](/servizi/automazione-whatsapp-ai)."
+          },
+          {
+            "type": "p",
+            "text": "Per le chiamate fuori orario, invece, serve una segreteria o un centralino AI: [Centralino AI](/servizi/centralino-ai)."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Come si imposta il messaggio di assenza su WhatsApp Business?",
+        "answer": "Dalle impostazioni, in «Strumenti per l'azienda», scegli «Messaggio di assenza», attiva l'invio, scrivi il testo e imposta quando inviarlo. Il nome delle voci può cambiare con la versione dell'app."
+      },
+      {
+        "question": "Il messaggio fuori orario funziona anche con i clienti che chiamano?",
+        "answer": "No, risponde solo alle chat. Per le chiamate serve una segreteria o un centralino AI."
+      },
+      {
+        "question": "Quando non basta un messaggio fisso?",
+        "answer": "Quando servono dati (zona, urgenza, foto) o la prenotazione di un appuntamento: lì entra l'automazione WhatsApp AI."
+      },
+      {
+        "question": "Posso avere WhatsApp Business sul numero fisso?",
+        "answer": "Dipende dal numero e da come è gestito: in demo verifichiamo il tuo caso."
+      }
+    ],
+    "relatedPaths": [
+      "/servizi/automazione-whatsapp-ai",
+      "/servizi/centralino-ai",
+      "/soluzioni/risponditore-automatico-whatsapp-officina",
+      "/guide/come-non-perdere-chiamate-cantiere-officina",
+      "/#simulatore"
+    ],
+    "defaultSector": "PMI",
+    "defaultNeed": "WhatsApp AI"
   }
 ];
 
